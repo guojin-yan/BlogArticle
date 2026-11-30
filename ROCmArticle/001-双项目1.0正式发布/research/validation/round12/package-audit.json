@@ -1,0 +1,14 @@
+{
+  "status": "PASS",
+  "zipCrcCheckedByFullExtraction": true,
+  "all5596PayloadFileSha256VerifiedByShippedProgram": true,
+  "checkedModuleRecords": 215,
+  "modulesOutsideRespectiveKits": [],
+  "libraryEnvironmentPathsUseWindowsSeparators": true,
+  "finalBatch4ShapeWarnings": 0,
+  "targetValidation": {
+    "9070XT": "NOT RUN; await returned ZIP",
+    "StrixHalo": "NOT RUN; await returned ZIP"
+  },
+  "scope": "Same physical W7900/Windows installation, sanitized PATH and relocated/extracted kits. Not a clean OS or target-device execution. Functional samples only; no new article performance table."
+}

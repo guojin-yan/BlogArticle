@@ -1,0 +1,95 @@
+{
+  "scope": "Importer fixtures derived from real smoke ZIP; no mutated file is device evidence.",
+  "sourceZipSha256": "c9df61339ca0b6e0267d384e24c5125fda380c741d324b981a4b4bb7bb3db4c4",
+  "passed": true,
+  "cases": [
+    {
+      "case": "real-smoke",
+      "passed": true,
+      "expectedAccepted": true,
+      "exitCode": 0,
+      "stdout": "Imported and verified: E:\\BlogArticle\\ROCmArticle\\001-双项目1.0正式发布\\portable-validation\\.tools\\import-fixtures-ucl1smr7\\real-smoke\nEligible for measured article table: False\n",
+      "stderr": ""
+    },
+    {
+      "case": "changed-file-with-old-hash",
+      "passed": true,
+      "expectedAccepted": false,
+      "exitCode": 1,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"E:\\BlogArticle\\ROCmArticle\\001-双项目1.0正式发布\\portable-validation\\import-results.py\", line 47, in <module>\n    if len(data) != item['bytes'] or hashlib.sha256(data).hexdigest() != item['sha256']: raise ValueError('Result hash mismatch: ' + item['path'])\n                                                                                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nValueError: Result hash mismatch: resnet152-b1-r1-cpu.json\n"
+    },
+    {
+      "case": "unsafe-path",
+      "passed": true,
+      "expectedAccepted": false,
+      "exitCode": 1,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"E:\\BlogArticle\\ROCmArticle\\001-双项目1.0正式发布\\portable-validation\\import-results.py\", line 27, in <module>\n    if path.is_absolute() or '..' in path.parts or '\\\\' in info.filename or ':' in info.filename: raise ValueError('Unsafe ZIP path')\n                                                                                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nValueError: Unsafe ZIP path\n"
+    },
+    {
+      "case": "windows-case-alias",
+      "passed": true,
+      "expectedAccepted": false,
+      "exitCode": 1,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"E:\\BlogArticle\\ROCmArticle\\001-双项目1.0正式发布\\portable-validation\\import-results.py\", line 24, in <module>\n    if len(names) != len({n.casefold() for n in names}): raise ValueError('Duplicate ZIP paths (including Windows case aliases)')\n                                                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nValueError: Duplicate ZIP paths (including Windows case aliases)\n"
+    },
+    {
+      "case": "noncanonical-path",
+      "passed": true,
+      "expectedAccepted": false,
+      "exitCode": 1,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"E:\\BlogArticle\\ROCmArticle\\001-双项目1.0正式发布\\portable-validation\\import-results.py\", line 27, in <module>\n    if path.is_absolute() or '..' in path.parts or '\\\\' in info.filename or ':' in info.filename: raise ValueError('Unsafe ZIP path')\n                                                                                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nValueError: Unsafe ZIP path\n"
+    },
+    {
+      "case": "duplicate-zip-name",
+      "passed": true,
+      "expectedAccepted": false,
+      "exitCode": 1,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"E:\\BlogArticle\\ROCmArticle\\001-双项目1.0正式发布\\portable-validation\\import-results.py\", line 24, in <module>\n    if len(names) != len({n.casefold() for n in names}): raise ValueError('Duplicate ZIP paths (including Windows case aliases)')\n                                                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nValueError: Duplicate ZIP paths (including Windows case aliases)\n"
+    },
+    {
+      "case": "missing-workload-with-valid-manifest",
+      "passed": true,
+      "expectedAccepted": true,
+      "exitCode": 0,
+      "stdout": "Imported and verified: E:\\BlogArticle\\ROCmArticle\\001-双项目1.0正式发布\\portable-validation\\.tools\\import-fixtures-ucl1smr7\\missing-workload-with-valid-manifest\nEligible for measured article table: False\n",
+      "stderr": ""
+    },
+    {
+      "case": "native-crash-checkpoint",
+      "passed": true,
+      "expectedAccepted": true,
+      "exitCode": 0,
+      "stdout": "Imported and verified: E:\\BlogArticle\\ROCmArticle\\001-双项目1.0正式发布\\portable-validation\\.tools\\import-fixtures-ucl1smr7\\native-crash-checkpoint\nEligible for measured article table: False\n",
+      "stderr": ""
+    },
+    {
+      "case": "metadata-name-mismatch",
+      "passed": true,
+      "expectedAccepted": false,
+      "exitCode": 1,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"E:\\BlogArticle\\ROCmArticle\\001-双项目1.0正式发布\\portable-validation\\import-results.py\", line 62, in <module>\n    if value['model'] != model or value['batch'] != int(batch) or value['backend'] != backend or int(round_number) > summary['rounds']: raise ValueError('Workload metadata/name mismatch: ' + name)\n                                                                                                                                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nValueError: Workload metadata/name mismatch: resnet152-b1-r1-cpu.json\n"
+    },
+    {
+      "case": "wrong-model-identity",
+      "passed": true,
+      "expectedAccepted": false,
+      "exitCode": 1,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"E:\\BlogArticle\\ROCmArticle\\001-双项目1.0正式发布\\portable-validation\\import-results.py\", line 66, in <module>\n    if value['modelSha256'] != expected_files.get(model_file, {}).get('sha256') or value['inputImageSha256'] != expected_files.get('inputs/astronaut.png', {}).get('sha256'): raise ValueError('Workload asset identity differs from bundle: ' + name)\n                                                                                                                                                                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nValueError: Workload asset identity differs from bundle: resnet152-b1-r1-cpu.json\n"
+    },
+    {
+      "case": "quick-flag-cannot-promote-to-formal",
+      "passed": true,
+      "expectedAccepted": true,
+      "exitCode": 0,
+      "stdout": "Imported and verified: E:\\BlogArticle\\ROCmArticle\\001-双项目1.0正式发布\\portable-validation\\.tools\\import-fixtures-ucl1smr7\\quick-flag-cannot-promote-to-formal\nEligible for measured article table: False\n",
+      "stderr": ""
+    }
+  ]
+}

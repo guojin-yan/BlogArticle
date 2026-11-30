@@ -1,0 +1,289 @@
+{
+  "importedAt": "2026-11-30T15:19:29.216737+00:00",
+  "returnedZipSha256": "c9df61339ca0b6e0267d384e24c5125fda380c741d324b981a4b4bb7bb3db4c4",
+  "hardwareArchitecture": "gfx1100",
+  "selectedDevice": {
+    "index": 0,
+    "name": "AMD Radeon PRO W7900",
+    "architecture": "gfx1100",
+    "totalGlobalMem": 51522830336,
+    "multiprocessorCount": 48,
+    "pciBus": 10,
+    "pciDevice": 0
+  },
+  "declaredStatus": "PASS",
+  "eligibleForMeasuredArticleTable": false,
+  "allReturnedFileHashesVerified": true,
+  "matchesKnownDeliveredBundle": true,
+  "expectedWorkloadRuns": 12,
+  "actualWorkloadRuns": 12,
+  "groups": [
+    {
+      "model": "resnet152",
+      "batch": 1,
+      "backend": "cpu",
+      "status": "PASS",
+      "rounds": 1,
+      "medianRoundP50Ms": 35.3551,
+      "medianRoundImagesPerSecond": 28.246699137816588
+    },
+    {
+      "model": "resnet152",
+      "batch": 1,
+      "backend": "gpu-host",
+      "status": "PASS",
+      "rounds": 1,
+      "medianRoundP50Ms": 20.6576,
+      "medianRoundImagesPerSecond": 48.2866294323102
+    },
+    {
+      "model": "resnet152",
+      "batch": 1,
+      "backend": "gpu-device",
+      "status": "PASS",
+      "rounds": 1,
+      "medianRoundP50Ms": 14.8868,
+      "medianRoundImagesPerSecond": 67.07387964263037
+    },
+    {
+      "model": "resnet152",
+      "batch": 4,
+      "backend": "cpu",
+      "status": "PASS",
+      "rounds": 1,
+      "medianRoundP50Ms": 115.4579,
+      "medianRoundImagesPerSecond": 34.35827897090083
+    },
+    {
+      "model": "resnet152",
+      "batch": 4,
+      "backend": "gpu-host",
+      "status": "PASS",
+      "rounds": 1,
+      "medianRoundP50Ms": 25.731,
+      "medianRoundImagesPerSecond": 155.5754346388705
+    },
+    {
+      "model": "resnet152",
+      "batch": 4,
+      "backend": "gpu-device",
+      "status": "PASS",
+      "rounds": 1,
+      "medianRoundP50Ms": 18.222,
+      "medianRoundImagesPerSecond": 219.8651859967863
+    },
+    {
+      "model": "yolox-x",
+      "batch": 1,
+      "backend": "cpu",
+      "status": "PASS",
+      "rounds": 1,
+      "medianRoundP50Ms": 411.4945,
+      "medianRoundImagesPerSecond": 2.4280488199682737
+    },
+    {
+      "model": "yolox-x",
+      "batch": 1,
+      "backend": "gpu-host",
+      "status": "PASS",
+      "rounds": 1,
+      "medianRoundP50Ms": 34.0772,
+      "medianRoundImagesPerSecond": 30.285868310987407
+    },
+    {
+      "model": "yolox-x",
+      "batch": 1,
+      "backend": "gpu-device",
+      "status": "PASS",
+      "rounds": 1,
+      "medianRoundP50Ms": 19.1999,
+      "medianRoundImagesPerSecond": 53.679938733296595
+    },
+    {
+      "model": "yolox-x",
+      "batch": 4,
+      "backend": "cpu",
+      "status": "PASS",
+      "rounds": 1,
+      "medianRoundP50Ms": 1930.7896,
+      "medianRoundImagesPerSecond": 2.05069358985824
+    },
+    {
+      "model": "yolox-x",
+      "batch": 4,
+      "backend": "gpu-host",
+      "status": "PASS",
+      "rounds": 1,
+      "medianRoundP50Ms": 87.9469,
+      "medianRoundImagesPerSecond": 45.87734691302802
+    },
+    {
+      "model": "yolox-x",
+      "batch": 4,
+      "backend": "gpu-device",
+      "status": "PASS",
+      "rounds": 1,
+      "medianRoundP50Ms": 57.1084,
+      "medianRoundImagesPerSecond": 71.1235445603824
+    }
+  ],
+  "runs": [
+    {
+      "file": "resnet152-b1-r1-cpu.json",
+      "model": "resnet152",
+      "batch": 1,
+      "backend": "cpu",
+      "passed": true,
+      "p50Ms": 35.3551,
+      "p95Ms": 35.8963,
+      "imagesPerSecond": 28.246699137816588,
+      "initializeMs": 940.6278,
+      "inputTensorSha256": "5ec97c6d867caa0b68dfe6a95ce6513f30fe17a3eec085b0ce647e6719c33e84",
+      "modelSha256": "40fb3f6dd313ba786a2c8077a0ef7d7b4afeda5d037365400d3a7fbc2b1bee64"
+    },
+    {
+      "file": "resnet152-b1-r1-gpu-device.json",
+      "model": "resnet152",
+      "batch": 1,
+      "backend": "gpu-device",
+      "passed": true,
+      "p50Ms": 14.8868,
+      "p95Ms": 14.965,
+      "imagesPerSecond": 67.07387964263037,
+      "initializeMs": 69431.8987,
+      "inputTensorSha256": "5ec97c6d867caa0b68dfe6a95ce6513f30fe17a3eec085b0ce647e6719c33e84",
+      "modelSha256": "40fb3f6dd313ba786a2c8077a0ef7d7b4afeda5d037365400d3a7fbc2b1bee64"
+    },
+    {
+      "file": "resnet152-b1-r1-gpu-host.json",
+      "model": "resnet152",
+      "batch": 1,
+      "backend": "gpu-host",
+      "passed": true,
+      "p50Ms": 20.6576,
+      "p95Ms": 20.8847,
+      "imagesPerSecond": 48.2866294323102,
+      "initializeMs": 44641.6204,
+      "inputTensorSha256": "5ec97c6d867caa0b68dfe6a95ce6513f30fe17a3eec085b0ce647e6719c33e84",
+      "modelSha256": "40fb3f6dd313ba786a2c8077a0ef7d7b4afeda5d037365400d3a7fbc2b1bee64"
+    },
+    {
+      "file": "resnet152-b4-r1-cpu.json",
+      "model": "resnet152",
+      "batch": 4,
+      "backend": "cpu",
+      "passed": true,
+      "p50Ms": 115.4579,
+      "p95Ms": 119.2498,
+      "imagesPerSecond": 34.35827897090083,
+      "initializeMs": 946.8668,
+      "inputTensorSha256": "921f2cd4c45246c449d96d5fd6a8165aa6a84863ef08b2c8fd6ddec17a897710",
+      "modelSha256": "81f9f1ad1300baa56967ab40b270f815fab1abee0817ab24869640366f589981"
+    },
+    {
+      "file": "resnet152-b4-r1-gpu-device.json",
+      "model": "resnet152",
+      "batch": 4,
+      "backend": "gpu-device",
+      "passed": true,
+      "p50Ms": 18.222,
+      "p95Ms": 18.4445,
+      "imagesPerSecond": 219.8651859967863,
+      "initializeMs": 57168.7919,
+      "inputTensorSha256": "921f2cd4c45246c449d96d5fd6a8165aa6a84863ef08b2c8fd6ddec17a897710",
+      "modelSha256": "81f9f1ad1300baa56967ab40b270f815fab1abee0817ab24869640366f589981"
+    },
+    {
+      "file": "resnet152-b4-r1-gpu-host.json",
+      "model": "resnet152",
+      "batch": 4,
+      "backend": "gpu-host",
+      "passed": true,
+      "p50Ms": 25.731,
+      "p95Ms": 26.171,
+      "imagesPerSecond": 155.5754346388705,
+      "initializeMs": 49420.7892,
+      "inputTensorSha256": "921f2cd4c45246c449d96d5fd6a8165aa6a84863ef08b2c8fd6ddec17a897710",
+      "modelSha256": "81f9f1ad1300baa56967ab40b270f815fab1abee0817ab24869640366f589981"
+    },
+    {
+      "file": "yolox-x-b1-r1-cpu.json",
+      "model": "yolox-x",
+      "batch": 1,
+      "backend": "cpu",
+      "passed": true,
+      "p50Ms": 411.4945,
+      "p95Ms": 412.6245,
+      "imagesPerSecond": 2.4280488199682737,
+      "initializeMs": 1083.976,
+      "inputTensorSha256": "13a98624c96c1a34ad7f5fa9d88eb103e415551f909666a62f42dd6d6e55cac7",
+      "modelSha256": "c892d7aaf1c4746d8a4d675bec669a4db4f434b4ee1efb654bc9b353379c7c55"
+    },
+    {
+      "file": "yolox-x-b1-r1-gpu-device.json",
+      "model": "yolox-x",
+      "batch": 1,
+      "backend": "gpu-device",
+      "passed": true,
+      "p50Ms": 19.1999,
+      "p95Ms": 20.5068,
+      "imagesPerSecond": 53.679938733296595,
+      "initializeMs": 35726.1118,
+      "inputTensorSha256": "13a98624c96c1a34ad7f5fa9d88eb103e415551f909666a62f42dd6d6e55cac7",
+      "modelSha256": "c892d7aaf1c4746d8a4d675bec669a4db4f434b4ee1efb654bc9b353379c7c55"
+    },
+    {
+      "file": "yolox-x-b1-r1-gpu-host.json",
+      "model": "yolox-x",
+      "batch": 1,
+      "backend": "gpu-host",
+      "passed": true,
+      "p50Ms": 34.0772,
+      "p95Ms": 34.8297,
+      "imagesPerSecond": 30.285868310987407,
+      "initializeMs": 34826.1753,
+      "inputTensorSha256": "13a98624c96c1a34ad7f5fa9d88eb103e415551f909666a62f42dd6d6e55cac7",
+      "modelSha256": "c892d7aaf1c4746d8a4d675bec669a4db4f434b4ee1efb654bc9b353379c7c55"
+    },
+    {
+      "file": "yolox-x-b4-r1-cpu.json",
+      "model": "yolox-x",
+      "batch": 4,
+      "backend": "cpu",
+      "passed": true,
+      "p50Ms": 1930.7896,
+      "p95Ms": 2018.3523,
+      "imagesPerSecond": 2.05069358985824,
+      "initializeMs": 1157.2161,
+      "inputTensorSha256": "4e1381c436a10876db12612fdba71f308d2af20ce7f32d8ca3266937152a1556",
+      "modelSha256": "c7c31c6a5b5073cbd77700db9883c1272743ae1676ada22941dfd36b9977e6c2"
+    },
+    {
+      "file": "yolox-x-b4-r1-gpu-device.json",
+      "model": "yolox-x",
+      "batch": 4,
+      "backend": "gpu-device",
+      "passed": true,
+      "p50Ms": 57.1084,
+      "p95Ms": 65.0645,
+      "imagesPerSecond": 71.1235445603824,
+      "initializeMs": 44499.8049,
+      "inputTensorSha256": "4e1381c436a10876db12612fdba71f308d2af20ce7f32d8ca3266937152a1556",
+      "modelSha256": "c7c31c6a5b5073cbd77700db9883c1272743ae1676ada22941dfd36b9977e6c2"
+    },
+    {
+      "file": "yolox-x-b4-r1-gpu-host.json",
+      "model": "yolox-x",
+      "batch": 4,
+      "backend": "gpu-host",
+      "passed": true,
+      "p50Ms": 87.9469,
+      "p95Ms": 88.8979,
+      "imagesPerSecond": 45.87734691302802,
+      "initializeMs": 45068.9425,
+      "inputTensorSha256": "4e1381c436a10876db12612fdba71f308d2af20ce7f32d8ca3266937152a1556",
+      "modelSha256": "c7c31c6a5b5073cbd77700db9883c1272743ae1676ada22941dfd36b9977e6c2"
+    }
+  ],
+  "meaning": "Numerical agreement and measurements are scoped to this returned run; no independent accuracy or production acceptance. File hashes detect changes; they do not authenticate an operator or prove execution independently."
+}

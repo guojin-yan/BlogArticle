@@ -1,0 +1,280 @@
+ROCm C# portable validation · local-w7900-smoke
+Result folder: E:\BlogArticle\ROCmArticle\.tools\portable-smoke\ROCm-DeviceValidation-Win64\results\local-w7900-smoke-20261130-230308-4f8075
+PASS: all bundle file SHA256 values match.
+  {
+      "os":  {
+                 "Caption":  "Microsoft Windows 11 专业版",
+                 "Version":  "10.0.26300",
+                 "BuildNumber":  "26300",
+                 "TotalVisibleMemorySize":  33438256,
+                 "FreePhysicalMemory":  17219540
+             },
+      "cpu":  [
+                  {
+                      "Name":  "AMD Ryzen 9 5900XT 16-Core Processor           ",
+                      "NumberOfCores":  16,
+                      "NumberOfLogicalProcessors":  32
+                  }
+              ],
+      "gpu":  [
+                  {
+                      "Name":  "AMD Radeon PRO W7900",
+                      "DriverVersion":  "32.0.21030.2001",
+                      "DriverDate":  "\/Date(1758758400000)\/",
+                      "PNPDeviceID":  "PCI\\VEN_1002\u0026DEV_7448\u0026SUBSYS_0E0E1002\u0026REV_00\\6\u002628CF2CBF\u00260\u002600000019",
+                      "AdapterRAM":  4293918720
+                  },
+                  {
+                      "Name":  "OrayIddDriver Device",
+                      "DriverVersion":  "15.18.16.379",
+                      "DriverDate":  "\/Date(1794355200000)\/",
+                      "PNPDeviceID":  "ROOT\\DISPLAY\\0000",
+                      "AdapterRAM":  null
+                  }
+              ],
+      "ram":  [
+                  {
+                      "Capacity":  17179869184,
+                      "Speed":  2666,
+                      "ConfiguredClockSpeed":  2666
+                  },
+                  {
+                      "Capacity":  17179869184,
+                      "Speed":  2666,
+                      "ConfiguredClockSpeed":  2666
+                  }
+              ],
+      "power":  "电源方案 GUID: 381b4222-f694-41f0-9685-ff5bb260df2e  (平衡)",
+      "battery":  [
+  
+                  ],
+      "topProcesses":  [
+                           {
+                               "ProcessName":  "msedgewebview2",
+                               "CPU":  20226.28125,
+                               "WorkingSet64":  73310208
+                           },
+                           {
+                               "ProcessName":  "ChatGPT",
+                               "CPU":  11582.328125,
+                               "WorkingSet64":  1185509376
+                           },
+                           {
+                               "ProcessName":  "Taskmgr",
+                               "CPU":  10236.890625,
+                               "WorkingSet64":  375586816
+                           },
+                           {
+                               "ProcessName":  "msedgewebview2",
+                               "CPU":  10221.609375,
+                               "WorkingSet64":  158175232
+                           },
+                           {
+                               "ProcessName":  "ChatGPT",
+                               "CPU":  4418.875,
+                               "WorkingSet64":  187514880
+                           },
+                           {
+                               "ProcessName":  "codex",
+                               "CPU":  3276.671875,
+                               "WorkingSet64":  266485760
+                           },
+                           {
+                               "ProcessName":  "aweseed",
+                               "CPU":  2484.203125,
+                               "WorkingSet64":  62779392
+                           },
+                           {
+                               "ProcessName":  "Weixin",
+                               "CPU":  2079.65625,
+                               "WorkingSet64":  305913856
+                           },
+                           {
+                               "ProcessName":  "AweSun",
+                               "CPU":  1828.140625,
+                               "WorkingSet64":  129048576
+                           },
+                           {
+                               "ProcessName":  "steam",
+                               "CPU":  1349.625,
+                               "WorkingSet64":  108941312
+                           },
+                           {
+                               "ProcessName":  "verge-mihomo",
+                               "CPU":  1324.484375,
+                               "WorkingSet64":  70074368
+                           },
+                           {
+                               "ProcessName":  "ChatGPT",
+                               "CPU":  1281.453125,
+                               "WorkingSet64":  327602176
+                           }
+                       ]
+  }
+  {"runtime":71626385,"driver":71626385,"devices":[{"index":0,"name":"AMD Radeon PRO W7900","architecture":"gfx1100","totalGlobalMem":51522830336,"multiprocessorCount":48,"pciBus":10,"pciDevice":0}]}
+Actual device: AMD Radeon PRO W7900 / gfx1100
+  {"runtime":71626385,"driver":71626385,"devices":[{"index":0,"name":"AMD Radeon PRO W7900","architecture":"gfx1100","totalGlobalMem":51522830336,"multiprocessorCount":48,"pciBus":10,"pciDevice":0}]}
+  PASS HIP: gfx1100, 65539 elements, 3 repetitions, maxAbs=0
+
+[resnet152-b1-reference] Independent process; compile may take several minutes.
+  PASS resnet152 b1 cpu: 1 samples, 1000 outputs, maxAbs=0
+
+[resnet152-b1-r1-gpu-device] Independent process; compile may take several minutes.
+  Compiling resnet152 batch=1 gpu-device on 0: AMD Radeon PRO W7900
+  ! Fatal error.
+  ! 0xC0000005
+  !    at JYPPX.ROCm.MIGraphXSharp.Interop.NativeMethods.ProgramCompile(IntPtr, IntPtr, IntPtr)
+  !    at JYPPX.ROCm.MIGraphXSharp.MIGraphXProgram+<>c__DisplayClass12_0.<Compile>b__0()
+  !    at JYPPX.ROCm.MIGraphXSharp.Interop.NativeResourceLock.Enter[[System.Int32, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]](JYPPX.ROCm.MIGraphXSharp.Interop.NativeResourceLockTarget[], Int32, System.Func`1<Int32>)
+  !    at JYPPX.ROCm.MIGraphXSharp.Interop.NativeResourceLock.Enter[[System.Int32, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]](JYPPX.ROCm.MIGraphXSharp.Interop.NativeResourceLockTarget[], Int32, System.Func`1<Int32>)
+  !    at JYPPX.ROCm.MIGraphXSharp.Interop.NativeResourceLock.Enter[[System.Int32, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]](JYPPX.ROCm.MIGraphXSharp.Interop.NativeResourceLockTarget[], Int32, System.Func`1<Int32>)
+  !    at JYPPX.ROCm.MIGraphXSharp.Interop.NativeResourceLock.Enter[[System.Int32, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]](JYPPX.ROCm.MIGraphXSharp.Interop.NativeResourceLockTarget[], Int32, System.Func`1<Int32>)
+  !    at JYPPX.ROCm.MIGraphXSharp.Interop.NativeResourceLock.With[[System.Int32, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]](System.Collections.Generic.IReadOnlyList`1<JYPPX.ROCm.MIGraphXSharp.Interop.NativeResourceLockTarget>, System.Func`1<Int32>)
+  !    at JYPPX.ROCm.MIGraphXSharp.MIGraphXProgram.Compile(JYPPX.ROCm.MIGraphXSharp.MIGraphXTarget, JYPPX.ROCm.MIGraphXSharp.MIGraphXCompileOptions)
+  !    at ModelRun.Run(System.Collections.Generic.Dictionary`2<System.String,System.String>, System.String)
+  !    at Program+<<Main>$>d__0.MoveNext()
+  !    at System.Runtime.CompilerServices.AsyncMethodBuilderCore.Start[[Program+<<Main>$>d__0, RocmValidation, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]](<<Main>$>d__0 ByRef)
+  !    at System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1[[System.Int32, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]].Start[[Program+<<Main>$>d__0, RocmValidation, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]](<<Main>$>d__0 ByRef)
+  !    at Program.<Main>$(System.String[])
+  !    at Program.<Main>(System.String[])
+
+[resnet152-b1-r1-cpu] Independent process; compile may take several minutes.
+  PASS resnet152 b1 cpu: 3 samples, 1000 outputs, maxAbs=0
+
+[resnet152-b1-r1-gpu-host] Independent process; compile may take several minutes.
+  Compiling resnet152 batch=1 gpu-host on 0: AMD Radeon PRO W7900
+  ! Fatal error.
+  ! 0xC0000005
+  !    at JYPPX.ROCm.MIGraphXSharp.Interop.NativeMethods.ProgramCompile(IntPtr, IntPtr, IntPtr)
+  !    at JYPPX.ROCm.MIGraphXSharp.MIGraphXProgram+<>c__DisplayClass12_0.<Compile>b__0()
+  !    at JYPPX.ROCm.MIGraphXSharp.Interop.NativeResourceLock.Enter[[System.Int32, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]](JYPPX.ROCm.MIGraphXSharp.Interop.NativeResourceLockTarget[], Int32, System.Func`1<Int32>)
+  !    at JYPPX.ROCm.MIGraphXSharp.Interop.NativeResourceLock.Enter[[System.Int32, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]](JYPPX.ROCm.MIGraphXSharp.Interop.NativeResourceLockTarget[], Int32, System.Func`1<Int32>)
+  !    at JYPPX.ROCm.MIGraphXSharp.Interop.NativeResourceLock.Enter[[System.Int32, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]](JYPPX.ROCm.MIGraphXSharp.Interop.NativeResourceLockTarget[], Int32, System.Func`1<Int32>)
+  !    at JYPPX.ROCm.MIGraphXSharp.Interop.NativeResourceLock.Enter[[System.Int32, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]](JYPPX.ROCm.MIGraphXSharp.Interop.NativeResourceLockTarget[], Int32, System.Func`1<Int32>)
+  !    at JYPPX.ROCm.MIGraphXSharp.Interop.NativeResourceLock.With[[System.Int32, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]](System.Collections.Generic.IReadOnlyList`1<JYPPX.ROCm.MIGraphXSharp.Interop.NativeResourceLockTarget>, System.Func`1<Int32>)
+  !    at JYPPX.ROCm.MIGraphXSharp.MIGraphXProgram.Compile(JYPPX.ROCm.MIGraphXSharp.MIGraphXTarget, JYPPX.ROCm.MIGraphXSharp.MIGraphXCompileOptions)
+  !    at ModelRun.Run(System.Collections.Generic.Dictionary`2<System.String,System.String>, System.String)
+  !    at Program+<<Main>$>d__0.MoveNext()
+  !    at System.Runtime.CompilerServices.AsyncMethodBuilderCore.Start[[Program+<<Main>$>d__0, RocmValidation, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]](<<Main>$>d__0 ByRef)
+  !    at System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1[[System.Int32, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]].Start[[Program+<<Main>$>d__0, RocmValidation, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]](<<Main>$>d__0 ByRef)
+  !    at Program.<Main>$(System.String[])
+  !    at Program.<Main>(System.String[])
+
+[resnet152-b4-reference] Independent process; compile may take several minutes.
+  PASS resnet152 b4 cpu: 1 samples, 4000 outputs, maxAbs=0
+
+[resnet152-b4-r1-gpu-device] Independent process; compile may take several minutes.
+  Compiling resnet152 batch=4 gpu-device on 0: AMD Radeon PRO W7900
+  ! Fatal error.
+  ! 0xC0000005
+  !    at JYPPX.ROCm.MIGraphXSharp.Interop.NativeMethods.ProgramCompile(IntPtr, IntPtr, IntPtr)
+  !    at JYPPX.ROCm.MIGraphXSharp.MIGraphXProgram+<>c__DisplayClass12_0.<Compile>b__0()
+  !    at JYPPX.ROCm.MIGraphXSharp.Interop.NativeResourceLock.Enter[[System.Int32, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]](JYPPX.ROCm.MIGraphXSharp.Interop.NativeResourceLockTarget[], Int32, System.Func`1<Int32>)
+  !    at JYPPX.ROCm.MIGraphXSharp.Interop.NativeResourceLock.Enter[[System.Int32, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]](JYPPX.ROCm.MIGraphXSharp.Interop.NativeResourceLockTarget[], Int32, System.Func`1<Int32>)
+  !    at JYPPX.ROCm.MIGraphXSharp.Interop.NativeResourceLock.Enter[[System.Int32, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]](JYPPX.ROCm.MIGraphXSharp.Interop.NativeResourceLockTarget[], Int32, System.Func`1<Int32>)
+  !    at JYPPX.ROCm.MIGraphXSharp.Interop.NativeResourceLock.Enter[[System.Int32, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]](JYPPX.ROCm.MIGraphXSharp.Interop.NativeResourceLockTarget[], Int32, System.Func`1<Int32>)
+  !    at JYPPX.ROCm.MIGraphXSharp.Interop.NativeResourceLock.With[[System.Int32, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]](System.Collections.Generic.IReadOnlyList`1<JYPPX.ROCm.MIGraphXSharp.Interop.NativeResourceLockTarget>, System.Func`1<Int32>)
+  !    at JYPPX.ROCm.MIGraphXSharp.MIGraphXProgram.Compile(JYPPX.ROCm.MIGraphXSharp.MIGraphXTarget, JYPPX.ROCm.MIGraphXSharp.MIGraphXCompileOptions)
+  !    at ModelRun.Run(System.Collections.Generic.Dictionary`2<System.String,System.String>, System.String)
+  !    at Program+<<Main>$>d__0.MoveNext()
+  !    at System.Runtime.CompilerServices.AsyncMethodBuilderCore.Start[[Program+<<Main>$>d__0, RocmValidation, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]](<<Main>$>d__0 ByRef)
+  !    at System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1[[System.Int32, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]].Start[[Program+<<Main>$>d__0, RocmValidation, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]](<<Main>$>d__0 ByRef)
+  !    at Program.<Main>$(System.String[])
+  !    at Program.<Main>(System.String[])
+
+[resnet152-b4-r1-cpu] Independent process; compile may take several minutes.
+  PASS resnet152 b4 cpu: 3 samples, 4000 outputs, maxAbs=0
+
+[resnet152-b4-r1-gpu-host] Independent process; compile may take several minutes.
+  Compiling resnet152 batch=4 gpu-host on 0: AMD Radeon PRO W7900
+  ! Fatal error.
+  ! 0xC0000005
+  !    at JYPPX.ROCm.MIGraphXSharp.Interop.NativeMethods.ProgramCompile(IntPtr, IntPtr, IntPtr)
+  !    at JYPPX.ROCm.MIGraphXSharp.MIGraphXProgram+<>c__DisplayClass12_0.<Compile>b__0()
+  !    at JYPPX.ROCm.MIGraphXSharp.Interop.NativeResourceLock.Enter[[System.Int32, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]](JYPPX.ROCm.MIGraphXSharp.Interop.NativeResourceLockTarget[], Int32, System.Func`1<Int32>)
+  !    at JYPPX.ROCm.MIGraphXSharp.Interop.NativeResourceLock.Enter[[System.Int32, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]](JYPPX.ROCm.MIGraphXSharp.Interop.NativeResourceLockTarget[], Int32, System.Func`1<Int32>)
+  !    at JYPPX.ROCm.MIGraphXSharp.Interop.NativeResourceLock.Enter[[System.Int32, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]](JYPPX.ROCm.MIGraphXSharp.Interop.NativeResourceLockTarget[], Int32, System.Func`1<Int32>)
+  !    at JYPPX.ROCm.MIGraphXSharp.Interop.NativeResourceLock.Enter[[System.Int32, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]](JYPPX.ROCm.MIGraphXSharp.Interop.NativeResourceLockTarget[], Int32, System.Func`1<Int32>)
+  !    at JYPPX.ROCm.MIGraphXSharp.Interop.NativeResourceLock.With[[System.Int32, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]](System.Collections.Generic.IReadOnlyList`1<JYPPX.ROCm.MIGraphXSharp.Interop.NativeResourceLockTarget>, System.Func`1<Int32>)
+  !    at JYPPX.ROCm.MIGraphXSharp.MIGraphXProgram.Compile(JYPPX.ROCm.MIGraphXSharp.MIGraphXTarget, JYPPX.ROCm.MIGraphXSharp.MIGraphXCompileOptions)
+  !    at ModelRun.Run(System.Collections.Generic.Dictionary`2<System.String,System.String>, System.String)
+  !    at Program+<<Main>$>d__0.MoveNext()
+  !    at System.Runtime.CompilerServices.AsyncMethodBuilderCore.Start[[Program+<<Main>$>d__0, RocmValidation, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]](<<Main>$>d__0 ByRef)
+  !    at System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1[[System.Int32, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]].Start[[Program+<<Main>$>d__0, RocmValidation, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]](<<Main>$>d__0 ByRef)
+  !    at Program.<Main>$(System.String[])
+  !    at Program.<Main>(System.String[])
+
+[yolox-x-b1-reference] Independent process; compile may take several minutes.
+  PASS yolox-x b1 cpu: 1 samples, 714000 outputs, maxAbs=0
+
+[yolox-x-b1-r1-gpu-device] Independent process; compile may take several minutes.
+  Compiling yolox-x batch=1 gpu-device on 0: AMD Radeon PRO W7900
+  PASS yolox-x b1 gpu-device: 3 samples, 714000 outputs, maxAbs=0.000106096
+
+[yolox-x-b1-r1-cpu] Independent process; compile may take several minutes.
+  PASS yolox-x b1 cpu: 3 samples, 714000 outputs, maxAbs=0
+
+[yolox-x-b1-r1-gpu-host] Independent process; compile may take several minutes.
+  Compiling yolox-x batch=1 gpu-host on 0: AMD Radeon PRO W7900
+  PASS yolox-x b1 gpu-host: 3 samples, 714000 outputs, maxAbs=0.000106096
+
+[yolox-x-b4-reference] Independent process; compile may take several minutes.
+  ! [0;93m2026-11-30 23:08:40.8859569 [W:onnxruntime:, graph.cc:120 onnxruntime::MergeShapeInfo] Error merging shape info for output. '899' source:{4,3,320,640} target:{1,3,320,640}. Falling back to lenient merge.[m
+  ! [0;93m2026-11-30 23:08:40.8863184 [W:onnxruntime:, graph.cc:120 onnxruntime::MergeShapeInfo] Error merging shape info for output. '909' source:{4,3,320,640} target:{1,3,320,640}. Falling back to lenient merge.[m
+  ! [0;93m2026-11-30 23:08:40.8865665 [W:onnxruntime:, graph.cc:120 onnxruntime::MergeShapeInfo] Error merging shape info for output. '919' source:{4,3,320,640} target:{1,3,320,640}. Falling back to lenient merge.[m
+  ! [0;93m2026-11-30 23:08:40.8868016 [W:onnxruntime:, graph.cc:120 onnxruntime::MergeShapeInfo] Error merging shape info for output. '929' source:{4,3,320,640} target:{1,3,320,640}. Falling back to lenient merge.[m
+  ! [0;93m2026-11-30 23:08:40.8895527 [W:onnxruntime:, graph.cc:120 onnxruntime::MergeShapeInfo] Error merging shape info for output. '1615' source:{4,85,100} target:{1,85,400}. Falling back to lenient merge.[m
+  ! [0;93m2026-11-30 23:08:40.8898873 [W:onnxruntime:, graph.cc:120 onnxruntime::MergeShapeInfo] Error merging shape info for output. '1607' source:{4,85,400} target:{1,85,1600}. Falling back to lenient merge.[m
+  ! [0;93m2026-11-30 23:08:40.8902297 [W:onnxruntime:, graph.cc:120 onnxruntime::MergeShapeInfo] Error merging shape info for output. '1599' source:{4,85,1600} target:{1,85,6400}. Falling back to lenient merge.[m
+  ! [0;93m2026-11-30 23:08:40.8904606 [W:onnxruntime:, graph.cc:120 onnxruntime::MergeShapeInfo] Error merging shape info for output. 'output' source:{1,8400,85} target:{4,8400,85}. Falling back to lenient merge.[m
+  ! [0;93m2026-11-30 23:08:40.8957504 [W:onnxruntime:, graph.cc:120 onnxruntime::MergeShapeInfo] Error merging shape info for output. '934' source:{4,3,320,320} target:{1,3,320,320}. Falling back to lenient merge.[m
+  ! [0;93m2026-11-30 23:08:40.8960509 [W:onnxruntime:, graph.cc:120 onnxruntime::MergeShapeInfo] Error merging shape info for output. '924' source:{4,3,320,320} target:{1,3,320,320}. Falling back to lenient merge.[m
+  ! [0;93m2026-11-30 23:08:40.8963533 [W:onnxruntime:, graph.cc:120 onnxruntime::MergeShapeInfo] Error merging shape info for output. '914' source:{4,3,320,320} target:{1,3,320,320}. Falling back to lenient merge.[m
+  ! [0;93m2026-11-30 23:08:40.8966176 [W:onnxruntime:, graph.cc:120 onnxruntime::MergeShapeInfo] Error merging shape info for output. '904' source:{4,3,320,320} target:{1,3,320,320}. Falling back to lenient merge.[m
+  ! [0;93m2026-11-30 23:08:40.8988083 [W:onnxruntime:, graph.cc:120 onnxruntime::MergeShapeInfo] Error merging shape info for output. '1616' source:{4,85,2100} target:{1,85,8400}. Falling back to lenient merge.[m
+  ! [0;93m2026-11-30 23:08:40.9011477 [W:onnxruntime:, graph.cc:120 onnxruntime::MergeShapeInfo] Error merging shape info for output. '935' source:{4,12,320,320} target:{1,12,320,320}. Falling back to lenient merge.[m
+  ! [0;93m2026-11-30 23:08:40.9031342 [W:onnxruntime:, graph.cc:120 onnxruntime::MergeShapeInfo] Error merging shape info for output. 'output' source:{4,2100,85} target:{4,8400,85}. Falling back to lenient merge.[m
+  ! [0;93m2026-11-30 23:08:41.0051032 [W:onnxruntime:, graph.cc:120 onnxruntime::MergeShapeInfo] Error merging shape info for output. '1618' source:{4,80,320,320} target:{1,80,320,320}. Falling back to lenient merge.[m
+  ! [0;93m2026-11-30 23:08:41.0105380 [W:onnxruntime:, graph.cc:120 onnxruntime::MergeShapeInfo] Error merging shape info for output. '939' source:{4,80,320,320} target:{1,80,320,320}. Falling back to lenient merge.[m
+  ! [0;93m2026-11-30 23:08:41.6009536 [W:onnxruntime:, graph.cc:120 onnxruntime::MergeShapeInfo] Error merging shape info for output. '1621' source:{4,160,160,160} target:{1,160,160,160}. Falling back to lenient merge.[m
+  ! [0;93m2026-11-30 23:08:43.5470372 [W:onnxruntime:, execution_frame.cc:874 onnxruntime::ExecutionFrame::VerifyOutputSizes] Expected shape from model of {4,2100,85} does not match actual shape of {4,8400,85} for output output[m
+  ! [0;93m2026-11-30 23:08:45.4931498 [W:onnxruntime:, execution_frame.cc:874 onnxruntime::ExecutionFrame::VerifyOutputSizes] Expected shape from model of {4,2100,85} does not match actual shape of {4,8400,85} for output output[m
+  PASS yolox-x b4 cpu: 1 samples, 2856000 outputs, maxAbs=0
+
+[yolox-x-b4-r1-gpu-device] Independent process; compile may take several minutes.
+  Compiling yolox-x batch=4 gpu-device on 0: AMD Radeon PRO W7900
+  PASS yolox-x b4 gpu-device: 3 samples, 2856000 outputs, maxAbs=0.000112057
+
+[yolox-x-b4-r1-cpu] Independent process; compile may take several minutes.
+  ! [0;93m2026-11-30 23:09:36.3216408 [W:onnxruntime:, graph.cc:120 onnxruntime::MergeShapeInfo] Error merging shape info for output. '899' source:{4,3,320,640} target:{1,3,320,640}. Falling back to lenient merge.[m
+  ! [0;93m2026-11-30 23:09:36.3221749 [W:onnxruntime:, graph.cc:120 onnxruntime::MergeShapeInfo] Error merging shape info for output. '909' source:{4,3,320,640} target:{1,3,320,640}. Falling back to lenient merge.[m
+  ! [0;93m2026-11-30 23:09:36.3224766 [W:onnxruntime:, graph.cc:120 onnxruntime::MergeShapeInfo] Error merging shape info for output. '919' source:{4,3,320,640} target:{1,3,320,640}. Falling back to lenient merge.[m
+  ! [0;93m2026-11-30 23:09:36.3229275 [W:onnxruntime:, graph.cc:120 onnxruntime::MergeShapeInfo] Error merging shape info for output. '929' source:{4,3,320,640} target:{1,3,320,640}. Falling back to lenient merge.[m
+  ! [0;93m2026-11-30 23:09:36.3261155 [W:onnxruntime:, graph.cc:120 onnxruntime::MergeShapeInfo] Error merging shape info for output. '1615' source:{4,85,100} target:{1,85,400}. Falling back to lenient merge.[m
+  ! [0;93m2026-11-30 23:09:36.3265420 [W:onnxruntime:, graph.cc:120 onnxruntime::MergeShapeInfo] Error merging shape info for output. '1607' source:{4,85,400} target:{1,85,1600}. Falling back to lenient merge.[m
+  ! [0;93m2026-11-30 23:09:36.3269230 [W:onnxruntime:, graph.cc:120 onnxruntime::MergeShapeInfo] Error merging shape info for output. '1599' source:{4,85,1600} target:{1,85,6400}. Falling back to lenient merge.[m
+  ! [0;93m2026-11-30 23:09:36.3271859 [W:onnxruntime:, graph.cc:120 onnxruntime::MergeShapeInfo] Error merging shape info for output. 'output' source:{1,8400,85} target:{4,8400,85}. Falling back to lenient merge.[m
+  ! [0;93m2026-11-30 23:09:36.3329579 [W:onnxruntime:, graph.cc:120 onnxruntime::MergeShapeInfo] Error merging shape info for output. '934' source:{4,3,320,320} target:{1,3,320,320}. Falling back to lenient merge.[m
+  ! [0;93m2026-11-30 23:09:36.3333087 [W:onnxruntime:, graph.cc:120 onnxruntime::MergeShapeInfo] Error merging shape info for output. '924' source:{4,3,320,320} target:{1,3,320,320}. Falling back to lenient merge.[m
+  ! [0;93m2026-11-30 23:09:36.3336217 [W:onnxruntime:, graph.cc:120 onnxruntime::MergeShapeInfo] Error merging shape info for output. '914' source:{4,3,320,320} target:{1,3,320,320}. Falling back to lenient merge.[m
+  ! [0;93m2026-11-30 23:09:36.3338997 [W:onnxruntime:, graph.cc:120 onnxruntime::MergeShapeInfo] Error merging shape info for output. '904' source:{4,3,320,320} target:{1,3,320,320}. Falling back to lenient merge.[m
+  ! [0;93m2026-11-30 23:09:36.3360790 [W:onnxruntime:, graph.cc:120 onnxruntime::MergeShapeInfo] Error merging shape info for output. '1616' source:{4,85,2100} target:{1,85,8400}. Falling back to lenient merge.[m
+  ! [0;93m2026-11-30 23:09:36.3386627 [W:onnxruntime:, graph.cc:120 onnxruntime::MergeShapeInfo] Error merging shape info for output. '935' source:{4,12,320,320} target:{1,12,320,320}. Falling back to lenient merge.[m
+  ! [0;93m2026-11-30 23:09:36.3408698 [W:onnxruntime:, graph.cc:120 onnxruntime::MergeShapeInfo] Error merging shape info for output. 'output' source:{4,2100,85} target:{4,8400,85}. Falling back to lenient merge.[m
+  ! [0;93m2026-11-30 23:09:36.4463637 [W:onnxruntime:, graph.cc:120 onnxruntime::MergeShapeInfo] Error merging shape info for output. '1618' source:{4,80,320,320} target:{1,80,320,320}. Falling back to lenient merge.[m
+  ! [0;93m2026-11-30 23:09:36.4519277 [W:onnxruntime:, graph.cc:120 onnxruntime::MergeShapeInfo] Error merging shape info for output. '939' source:{4,80,320,320} target:{1,80,320,320}. Falling back to lenient merge.[m
+  ! [0;93m2026-11-30 23:09:37.0960832 [W:onnxruntime:, graph.cc:120 onnxruntime::MergeShapeInfo] Error merging shape info for output. '1621' source:{4,160,160,160} target:{1,160,160,160}. Falling back to lenient merge.[m
+  ! [0;93m2026-11-30 23:09:39.4709116 [W:onnxruntime:, execution_frame.cc:874 onnxruntime::ExecutionFrame::VerifyOutputSizes] Expected shape from model of {4,2100,85} does not match actual shape of {4,8400,85} for output output[m
+  ! [0;93m2026-11-30 23:09:41.6285135 [W:onnxruntime:, execution_frame.cc:874 onnxruntime::ExecutionFrame::VerifyOutputSizes] Expected shape from model of {4,2100,85} does not match actual shape of {4,8400,85} for output output[m
+  ! [0;93m2026-11-30 23:09:43.7974314 [W:onnxruntime:, execution_frame.cc:874 onnxruntime::ExecutionFrame::VerifyOutputSizes] Expected shape from model of {4,2100,85} does not match actual shape of {4,8400,85} for output output[m
+  ! [0;93m2026-11-30 23:09:45.9842467 [W:onnxruntime:, execution_frame.cc:874 onnxruntime::ExecutionFrame::VerifyOutputSizes] Expected shape from model of {4,2100,85} does not match actual shape of {4,8400,85} for output output[m
+  ! [0;93m2026-11-30 23:09:48.1610936 [W:onnxruntime:, execution_frame.cc:874 onnxruntime::ExecutionFrame::VerifyOutputSizes] Expected shape from model of {4,2100,85} does not match actual shape of {4,8400,85} for output output[m
+  PASS yolox-x b4 cpu: 3 samples, 2856000 outputs, maxAbs=0
+
+[yolox-x-b4-r1-gpu-host] Independent process; compile may take several minutes.
+  Compiling yolox-x batch=4 gpu-host on 0: AMD Radeon PRO W7900
+  ! MIOpen: Error [EvaluateInvokers] jyppx:C:/home/runner/_work/rockrel/rockrel/rocm-libraries/projects/miopen/src/conv/solver_finders.cpp:535: Invalid elapsed time detected in EvaluateInvokers, failed condition: elapsed <= 0
+  PASS yolox-x b4 gpu-host: 3 samples, 2856000 outputs, maxAbs=0.000112057
+
+Return result ZIP: E:\BlogArticle\ROCmArticle\.tools\portable-smoke\ROCm-DeviceValidation-Win64\results\local-w7900-smoke-20261130-230308-4f8075.zip
+Status: COMPLETED_WITH_FAILURES

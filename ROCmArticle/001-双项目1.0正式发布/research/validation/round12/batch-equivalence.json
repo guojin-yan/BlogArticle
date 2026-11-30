@@ -1,0 +1,73 @@
+{
+  "scope": "Actual C# CPU original batch1 vs final batch4 outputs; NASA photo repeated. ResNet graph unchanged from normalized-path run; final YOLOX metadata-clean graph from extracted delivery ZIP.",
+  "atol": 0.001,
+  "rtol": 0.001,
+  "models": [
+    {
+      "model": "resnet152",
+      "batch4ModelSha256": "81f9f1ad1300baa56967ab40b270f815fab1abee0817ab24869640366f589981",
+      "referenceBatch1Sha256": "47d3a9826073796f38cc7771fce282b2e54579648d8e0a720ddf3e4cf7f5de29",
+      "referenceBatch4Sha256": "16d726a2f3392b1ad2f5ee40177bcf7cbb17e6acc5921309d62128bf5aa8b932",
+      "items": [
+        {
+          "item": 0,
+          "compared": 1000,
+          "maxAbs": 0.0,
+          "failedElements": 0
+        },
+        {
+          "item": 1,
+          "compared": 1000,
+          "maxAbs": 0.0,
+          "failedElements": 0
+        },
+        {
+          "item": 2,
+          "compared": 1000,
+          "maxAbs": 0.0,
+          "failedElements": 0
+        },
+        {
+          "item": 3,
+          "compared": 1000,
+          "maxAbs": 0.0,
+          "failedElements": 0
+        }
+      ],
+      "passed": true
+    },
+    {
+      "model": "yolox-x",
+      "batch4ModelSha256": "9adb224893e1f377e6a5a9984ebd90a180ba0b47464c4c2892204e12594d2788",
+      "referenceBatch1Sha256": "0071afffe6b7351220ce4c9ba3bbbd92cd9a818717fb3b16634752522f11bbb3",
+      "referenceBatch4Sha256": "fc618374fd90654280dba046e223130f385dcadb6cdb0d39f2f80e3b983c0030",
+      "items": [
+        {
+          "item": 0,
+          "compared": 714000,
+          "maxAbs": 0.0,
+          "failedElements": 0
+        },
+        {
+          "item": 1,
+          "compared": 714000,
+          "maxAbs": 0.0,
+          "failedElements": 0
+        },
+        {
+          "item": 2,
+          "compared": 714000,
+          "maxAbs": 0.0,
+          "failedElements": 0
+        },
+        {
+          "item": 3,
+          "compared": 714000,
+          "maxAbs": 0.0,
+          "failedElements": 0
+        }
+      ],
+      "passed": true
+    }
+  ]
+}

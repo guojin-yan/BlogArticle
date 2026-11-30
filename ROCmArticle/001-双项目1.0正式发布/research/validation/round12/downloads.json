@@ -1,0 +1,56 @@
+[
+  {
+    "name": "gfx1201.whl",
+    "url": "https://stable.repo.amd.com/rocm/whl-next/rocm-sdk-device-gfx1201/rocm_sdk_device_gfx1201-10.1.0-py3-none-win_amd64.whl",
+    "bytes": 314133708,
+    "sha256": "56085e8f865b6b96c230fe8d1731074103553d0d958a31be13907d01e558fd0e"
+  },
+  {
+    "name": "gfx1151.whl",
+    "url": "https://stable.repo.amd.com/rocm/whl-next/rocm-sdk-device-gfx1151/rocm_sdk_device_gfx1151-10.1.0-py3-none-win_amd64.whl",
+    "bytes": 147106791,
+    "sha256": "fae4c7c597a632dbc73ad6f986c0554fce951e4d85900ff7c61102004a06fcda"
+  },
+  {
+    "name": "yolox_x.onnx",
+    "url": "https://github.com/Megvii-BaseDetection/YOLOX/releases/download/0.1.1rc0/yolox_x.onnx",
+    "bytes": 396142663,
+    "sha256": "c892d7aaf1c4746d8a4d675bec669a4db4f434b4ee1efb654bc9b353379c7c55"
+  },
+  {
+    "name": "resnet152-v2-7.onnx",
+    "url": "https://media.githubusercontent.com/media/onnx/models/refs/heads/main/validated/vision/classification/resnet/model/resnet152-v2-7.onnx",
+    "bytes": 241503848,
+    "sha256": "40fb3f6dd313ba786a2c8077a0ef7d7b4afeda5d037365400d3a7fbc2b1bee64"
+  },
+  {
+    "name": "imagenet-synset.txt",
+    "url": "https://raw.githubusercontent.com/onnx/models/main/validated/vision/classification/synset.txt",
+    "bytes": 31675,
+    "sha256": "acf75ef0abe89694b19056e0796401068b459c457baa30335f240c7692857355"
+  },
+  {
+    "name": "YOLOX-LICENSE",
+    "url": "https://raw.githubusercontent.com/Megvii-BaseDetection/YOLOX/0.1.1rc0/LICENSE",
+    "bytes": 11352,
+    "sha256": "577c03d505ec80f667ebf96ebd0cc4f6825c817ca1088ee348c48aaabd51bd92"
+  },
+  {
+    "name": "ONNX-MODELS-LICENSE",
+    "url": "https://raw.githubusercontent.com/onnx/models/main/LICENSE",
+    "bytes": 11358,
+    "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+  },
+  {
+    "name": "RESNET-MODEL-README.md",
+    "url": "https://raw.githubusercontent.com/onnx/models/main/validated/vision/classification/resnet/README.md",
+    "bytes": 13082,
+    "sha256": "47b24abde8f2c6719e1a833603479fd32d4e6798b4110a7eb582f6d6dd6f01e0"
+  },
+  {
+    "name": "resnet-lfs-pointer.txt",
+    "url": "https://raw.githubusercontent.com/onnx/models/main/validated/vision/classification/resnet/model/resnet152-v2-7.onnx",
+    "bytes": 134,
+    "sha256": "1d8015c0bbad89d05fb7cf40d2f16639af56818576eb4ff75dd2ee3332e47858"
+  }
+]

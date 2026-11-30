@@ -1,0 +1,12 @@
+{
+  "bootstrapExit": 1,
+  "zipCreated": true,
+  "importStatus": {
+    "returnedZipSha256": "f1e98a9752cc8e06145ee77daa15bc777a1fcd1f8797db2180d486b966d73d7f",
+    "eligibleForMeasuredArticleTable": false,
+    "status": "FAILED_TO_START",
+    "allReturnedFileHashesVerified": false,
+    "meaning": "Bootstrap diagnostic only; no workload ran."
+  },
+  "scope": "Controlled missing-application test only; no model execution."
+}

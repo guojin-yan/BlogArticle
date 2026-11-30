@@ -1,0 +1,6170 @@
+{
+  "status": "PASS",
+  "kit": "E:\\BlogArticle\\ROCmArticle\\.tools\\portable-final-extracted\\ROCm-DeviceValidation-Win64",
+  "checkedFiles": 263,
+  "importEdges": 880,
+  "missing": [],
+  "edges": [
+    {
+      "importer": "rocm/lib/llvm/bin/clang.exe",
+      "machine": "0x8664",
+      "import": "VERSION.dll",
+      "kind": "normal",
+      "resolved": "C:\\WINDOWS\\System32\\VERSION.dll"
+    },
+    {
+      "importer": "rocm/lib/llvm/bin/clang.exe",
+      "machine": "0x8664",
+      "import": "ADVAPI32.dll",
+      "kind": "normal",
+      "resolved": "C:\\WINDOWS\\System32\\ADVAPI32.dll"
+    },
+    {
+      "importer": "rocm/lib/llvm/bin/clang.exe",
+      "machine": "0x8664",
+      "import": "ntdll.dll",
+      "kind": "normal",
+      "resolved": "C:\\WINDOWS\\System32\\ntdll.dll"
+    },
+    {
+      "importer": "rocm/lib/llvm/bin/clang.exe",
+      "machine": "0x8664",
+      "import": "KERNEL32.dll",
+      "kind": "normal",
+      "resolved": "C:\\WINDOWS\\System32\\KERNEL32.dll"
+    },
+    {
+      "importer": "rocm/lib/llvm/bin/clang.exe",
+      "machine": "0x8664",
+      "import": "OLEAUT32.dll",
+      "kind": "normal",
+      "resolved": "C:\\WINDOWS\\System32\\OLEAUT32.dll"
+    },
+    {
+      "importer": "rocm/lib/llvm/bin/clang.exe",
+      "machine": "0x8664",
+      "import": "MSVCP140.dll",
+      "kind": "normal",
+      "resolved": "E:\\BlogArticle\\ROCmArticle\\.tools\\portable-final-extracted\\ROCm-DeviceValidation-Win64\\app\\MSVCP140.dll"
+    },
+    {
+      "importer": "rocm/lib/llvm/bin/clang.exe",
+      "machine": "0x8664",
+      "import": "VCRUNTIME140.dll",
+      "kind": "normal",
+      "resolved": "E:\\BlogArticle\\ROCmArticle\\.tools\\portable-final-extracted\\ROCm-DeviceValidation-Win64\\app\\VCRUNTIME140.dll"
+    },
+    {
+      "importer": "rocm/lib/llvm/bin/clang.exe",
+      "machine": "0x8664",
+      "import": "VCRUNTIME140_1.dll",
+      "kind": "normal",
+      "resolved": "E:\\BlogArticle\\ROCmArticle\\.tools\\portable-final-extracted\\ROCm-DeviceValidation-Win64\\app\\VCRUNTIME140_1.dll"
+    },
+    {
+      "importer": "rocm/lib/llvm/bin/clang.exe",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-runtime-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "rocm/lib/llvm/bin/clang.exe",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-heap-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "rocm/lib/llvm/bin/clang.exe",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-environment-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "rocm/lib/llvm/bin/clang.exe",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-string-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "rocm/lib/llvm/bin/clang.exe",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-stdio-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "rocm/lib/llvm/bin/clang.exe",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-math-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "rocm/lib/llvm/bin/clang.exe",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-convert-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "rocm/lib/llvm/bin/clang.exe",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-utility-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "rocm/lib/llvm/bin/clang.exe",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-time-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "rocm/lib/llvm/bin/clang.exe",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-filesystem-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "rocm/lib/llvm/bin/clang.exe",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-locale-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "rocm/lib/llvm/bin/clang.exe",
+      "machine": "0x8664",
+      "import": "SHELL32.dll",
+      "kind": "delay",
+      "resolved": "C:\\WINDOWS\\System32\\SHELL32.dll"
+    },
+    {
+      "importer": "rocm/lib/llvm/bin/clang.exe",
+      "machine": "0x8664",
+      "import": "ole32.dll",
+      "kind": "delay",
+      "resolved": "C:\\WINDOWS\\System32\\ole32.dll"
+    },
+    {
+      "importer": "app/vcruntime140_1.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-runtime-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "app/vcruntime140_1.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-heap-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "app/vcruntime140_1.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-string-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "app/vcruntime140_1.dll",
+      "machine": "0x8664",
+      "import": "VCRUNTIME140.dll",
+      "kind": "normal",
+      "resolved": "E:\\BlogArticle\\ROCmArticle\\.tools\\portable-final-extracted\\ROCm-DeviceValidation-Win64\\app\\VCRUNTIME140.dll"
+    },
+    {
+      "importer": "app/vcruntime140_1.dll",
+      "machine": "0x8664",
+      "import": "KERNEL32.dll",
+      "kind": "normal",
+      "resolved": "C:\\WINDOWS\\System32\\KERNEL32.dll"
+    },
+    {
+      "importer": "app/vcruntime140.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-runtime-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "app/vcruntime140.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-heap-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "app/vcruntime140.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-string-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "app/vcruntime140.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-stdio-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "app/vcruntime140.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-convert-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "app/vcruntime140.dll",
+      "machine": "0x8664",
+      "import": "KERNEL32.dll",
+      "kind": "normal",
+      "resolved": "C:\\WINDOWS\\System32\\KERNEL32.dll"
+    },
+    {
+      "importer": "app/msvcp140.dll",
+      "machine": "0x8664",
+      "import": "VCRUNTIME140.dll",
+      "kind": "normal",
+      "resolved": "E:\\BlogArticle\\ROCmArticle\\.tools\\portable-final-extracted\\ROCm-DeviceValidation-Win64\\app\\VCRUNTIME140.dll"
+    },
+    {
+      "importer": "app/msvcp140.dll",
+      "machine": "0x8664",
+      "import": "VCRUNTIME140_1.dll",
+      "kind": "normal",
+      "resolved": "E:\\BlogArticle\\ROCmArticle\\.tools\\portable-final-extracted\\ROCm-DeviceValidation-Win64\\app\\VCRUNTIME140_1.dll"
+    },
+    {
+      "importer": "app/msvcp140.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-heap-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "app/msvcp140.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-runtime-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "app/msvcp140.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-string-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "app/msvcp140.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-locale-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "app/msvcp140.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-stdio-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "app/msvcp140.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-filesystem-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "app/msvcp140.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-time-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "app/msvcp140.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-environment-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "app/msvcp140.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-math-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "app/msvcp140.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-convert-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "app/msvcp140.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-utility-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "app/msvcp140.dll",
+      "machine": "0x8664",
+      "import": "KERNEL32.dll",
+      "kind": "normal",
+      "resolved": "C:\\WINDOWS\\System32\\KERNEL32.dll"
+    },
+    {
+      "importer": "native/migraphx-hiprtc-driver.exe",
+      "machine": "0x8664",
+      "import": "migraphx_gpu.dll",
+      "kind": "normal",
+      "resolved": "E:\\BlogArticle\\ROCmArticle\\.tools\\portable-final-extracted\\ROCm-DeviceValidation-Win64\\native\\migraphx_gpu.dll"
+    },
+    {
+      "importer": "native/migraphx-hiprtc-driver.exe",
+      "machine": "0x8664",
+      "import": "migraphx.dll",
+      "kind": "normal",
+      "resolved": "E:\\BlogArticle\\ROCmArticle\\.tools\\portable-final-extracted\\ROCm-DeviceValidation-Win64\\native\\migraphx.dll"
+    },
+    {
+      "importer": "native/migraphx-hiprtc-driver.exe",
+      "machine": "0x8664",
+      "import": "MSVCP140.dll",
+      "kind": "normal",
+      "resolved": "E:\\BlogArticle\\ROCmArticle\\.tools\\portable-final-extracted\\ROCm-DeviceValidation-Win64\\native\\MSVCP140.dll"
+    },
+    {
+      "importer": "native/migraphx-hiprtc-driver.exe",
+      "machine": "0x8664",
+      "import": "KERNEL32.dll",
+      "kind": "normal",
+      "resolved": "C:\\WINDOWS\\System32\\KERNEL32.dll"
+    },
+    {
+      "importer": "native/migraphx-hiprtc-driver.exe",
+      "machine": "0x8664",
+      "import": "VCRUNTIME140.dll",
+      "kind": "normal",
+      "resolved": "E:\\BlogArticle\\ROCmArticle\\.tools\\portable-final-extracted\\ROCm-DeviceValidation-Win64\\native\\VCRUNTIME140.dll"
+    },
+    {
+      "importer": "native/migraphx-hiprtc-driver.exe",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-stdio-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "native/migraphx-hiprtc-driver.exe",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-runtime-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "native/migraphx-hiprtc-driver.exe",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-heap-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "native/migraphx-hiprtc-driver.exe",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-math-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "native/migraphx-hiprtc-driver.exe",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-locale-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "native/migraphx-hiprtc-driver.exe",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-string-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "native/vcruntime140.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-runtime-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "native/vcruntime140.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-heap-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "native/vcruntime140.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-string-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "native/vcruntime140.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-stdio-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "native/vcruntime140.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-convert-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "native/vcruntime140.dll",
+      "machine": "0x8664",
+      "import": "KERNEL32.dll",
+      "kind": "normal",
+      "resolved": "C:\\WINDOWS\\System32\\KERNEL32.dll"
+    },
+    {
+      "importer": "native/msvcp140.dll",
+      "machine": "0x8664",
+      "import": "VCRUNTIME140.dll",
+      "kind": "normal",
+      "resolved": "E:\\BlogArticle\\ROCmArticle\\.tools\\portable-final-extracted\\ROCm-DeviceValidation-Win64\\native\\VCRUNTIME140.dll"
+    },
+    {
+      "importer": "native/msvcp140.dll",
+      "machine": "0x8664",
+      "import": "VCRUNTIME140_1.dll",
+      "kind": "normal",
+      "resolved": "E:\\BlogArticle\\ROCmArticle\\.tools\\portable-final-extracted\\ROCm-DeviceValidation-Win64\\native\\VCRUNTIME140_1.dll"
+    },
+    {
+      "importer": "native/msvcp140.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-heap-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "native/msvcp140.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-runtime-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "native/msvcp140.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-string-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "native/msvcp140.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-locale-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "native/msvcp140.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-stdio-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "native/msvcp140.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-filesystem-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "native/msvcp140.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-time-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "native/msvcp140.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-environment-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "native/msvcp140.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-math-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "native/msvcp140.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-convert-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "native/msvcp140.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-utility-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "native/msvcp140.dll",
+      "machine": "0x8664",
+      "import": "KERNEL32.dll",
+      "kind": "normal",
+      "resolved": "C:\\WINDOWS\\System32\\KERNEL32.dll"
+    },
+    {
+      "importer": "native/vcruntime140_1.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-runtime-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "native/vcruntime140_1.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-heap-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "native/vcruntime140_1.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-string-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "native/vcruntime140_1.dll",
+      "machine": "0x8664",
+      "import": "VCRUNTIME140.dll",
+      "kind": "normal",
+      "resolved": "E:\\BlogArticle\\ROCmArticle\\.tools\\portable-final-extracted\\ROCm-DeviceValidation-Win64\\native\\VCRUNTIME140.dll"
+    },
+    {
+      "importer": "native/vcruntime140_1.dll",
+      "machine": "0x8664",
+      "import": "KERNEL32.dll",
+      "kind": "normal",
+      "resolved": "C:\\WINDOWS\\System32\\KERNEL32.dll"
+    },
+    {
+      "importer": "native/migraphx.dll",
+      "machine": "0x8664",
+      "import": "KERNEL32.dll",
+      "kind": "normal",
+      "resolved": "C:\\WINDOWS\\System32\\KERNEL32.dll"
+    },
+    {
+      "importer": "native/migraphx.dll",
+      "machine": "0x8664",
+      "import": "MSVCP140.dll",
+      "kind": "normal",
+      "resolved": "E:\\BlogArticle\\ROCmArticle\\.tools\\portable-final-extracted\\ROCm-DeviceValidation-Win64\\native\\MSVCP140.dll"
+    },
+    {
+      "importer": "native/migraphx.dll",
+      "machine": "0x8664",
+      "import": "MSVCP140_1.dll",
+      "kind": "normal",
+      "resolved": "E:\\BlogArticle\\ROCmArticle\\.tools\\portable-final-extracted\\ROCm-DeviceValidation-Win64\\native\\MSVCP140_1.dll"
+    },
+    {
+      "importer": "native/migraphx.dll",
+      "machine": "0x8664",
+      "import": "MSVCP140_ATOMIC_WAIT.dll",
+      "kind": "normal",
+      "resolved": "E:\\BlogArticle\\ROCmArticle\\.tools\\portable-final-extracted\\ROCm-DeviceValidation-Win64\\native\\MSVCP140_ATOMIC_WAIT.dll"
+    },
+    {
+      "importer": "native/migraphx.dll",
+      "machine": "0x8664",
+      "import": "VCRUNTIME140.dll",
+      "kind": "normal",
+      "resolved": "E:\\BlogArticle\\ROCmArticle\\.tools\\portable-final-extracted\\ROCm-DeviceValidation-Win64\\native\\VCRUNTIME140.dll"
+    },
+    {
+      "importer": "native/migraphx.dll",
+      "machine": "0x8664",
+      "import": "VCRUNTIME140_1.dll",
+      "kind": "normal",
+      "resolved": "E:\\BlogArticle\\ROCmArticle\\.tools\\portable-final-extracted\\ROCm-DeviceValidation-Win64\\native\\VCRUNTIME140_1.dll"
+    },
+    {
+      "importer": "native/migraphx.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-locale-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "native/migraphx.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-stdio-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "native/migraphx.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-runtime-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "native/migraphx.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-math-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "native/migraphx.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-time-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "native/migraphx.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-filesystem-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "native/migraphx.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-heap-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "native/migraphx.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-environment-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "native/migraphx.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-string-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "native/migraphx.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-convert-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "native/msvcp140_atomic_wait.dll",
+      "machine": "0x8664",
+      "import": "MSVCP140.dll",
+      "kind": "normal",
+      "resolved": "E:\\BlogArticle\\ROCmArticle\\.tools\\portable-final-extracted\\ROCm-DeviceValidation-Win64\\native\\MSVCP140.dll"
+    },
+    {
+      "importer": "native/msvcp140_atomic_wait.dll",
+      "machine": "0x8664",
+      "import": "VCRUNTIME140_1.dll",
+      "kind": "normal",
+      "resolved": "E:\\BlogArticle\\ROCmArticle\\.tools\\portable-final-extracted\\ROCm-DeviceValidation-Win64\\native\\VCRUNTIME140_1.dll"
+    },
+    {
+      "importer": "native/msvcp140_atomic_wait.dll",
+      "machine": "0x8664",
+      "import": "VCRUNTIME140.dll",
+      "kind": "normal",
+      "resolved": "E:\\BlogArticle\\ROCmArticle\\.tools\\portable-final-extracted\\ROCm-DeviceValidation-Win64\\native\\VCRUNTIME140.dll"
+    },
+    {
+      "importer": "native/msvcp140_atomic_wait.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-heap-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "native/msvcp140_atomic_wait.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-locale-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "native/msvcp140_atomic_wait.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-runtime-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "native/msvcp140_atomic_wait.dll",
+      "machine": "0x8664",
+      "import": "ADVAPI32.dll",
+      "kind": "normal",
+      "resolved": "C:\\WINDOWS\\System32\\ADVAPI32.dll"
+    },
+    {
+      "importer": "native/msvcp140_atomic_wait.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-core-synch-l1-2-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "native/msvcp140_atomic_wait.dll",
+      "machine": "0x8664",
+      "import": "KERNEL32.dll",
+      "kind": "normal",
+      "resolved": "C:\\WINDOWS\\System32\\KERNEL32.dll"
+    },
+    {
+      "importer": "native/msvcp140_1.dll",
+      "machine": "0x8664",
+      "import": "MSVCP140.dll",
+      "kind": "normal",
+      "resolved": "E:\\BlogArticle\\ROCmArticle\\.tools\\portable-final-extracted\\ROCm-DeviceValidation-Win64\\native\\MSVCP140.dll"
+    },
+    {
+      "importer": "native/msvcp140_1.dll",
+      "machine": "0x8664",
+      "import": "VCRUNTIME140.dll",
+      "kind": "normal",
+      "resolved": "E:\\BlogArticle\\ROCmArticle\\.tools\\portable-final-extracted\\ROCm-DeviceValidation-Win64\\native\\VCRUNTIME140.dll"
+    },
+    {
+      "importer": "native/msvcp140_1.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-heap-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "native/msvcp140_1.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-runtime-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "native/msvcp140_1.dll",
+      "machine": "0x8664",
+      "import": "KERNEL32.dll",
+      "kind": "normal",
+      "resolved": "C:\\WINDOWS\\System32\\KERNEL32.dll"
+    },
+    {
+      "importer": "native/migraphx_gpu.dll",
+      "machine": "0x8664",
+      "import": "MIOpen.dll",
+      "kind": "normal",
+      "resolved": "E:\\BlogArticle\\ROCmArticle\\.tools\\portable-final-extracted\\ROCm-DeviceValidation-Win64\\rocm\\bin\\MIOpen.dll"
+    },
+    {
+      "importer": "native/migraphx_gpu.dll",
+      "machine": "0x8664",
+      "import": "rocblas.dll",
+      "kind": "normal",
+      "resolved": "E:\\BlogArticle\\ROCmArticle\\.tools\\portable-final-extracted\\ROCm-DeviceValidation-Win64\\rocm\\bin\\rocblas.dll"
+    },
+    {
+      "importer": "native/migraphx_gpu.dll",
+      "machine": "0x8664",
+      "import": "libhipblaslt.dll",
+      "kind": "normal",
+      "resolved": "E:\\BlogArticle\\ROCmArticle\\.tools\\portable-final-extracted\\ROCm-DeviceValidation-Win64\\rocm\\bin\\libhipblaslt.dll"
+    },
+    {
+      "importer": "native/migraphx_gpu.dll",
+      "machine": "0x8664",
+      "import": "migraphx_device.dll",
+      "kind": "normal",
+      "resolved": "E:\\BlogArticle\\ROCmArticle\\.tools\\portable-final-extracted\\ROCm-DeviceValidation-Win64\\native\\migraphx_device.dll"
+    },
+    {
+      "importer": "native/migraphx_gpu.dll",
+      "machine": "0x8664",
+      "import": "hiprtc0716.dll",
+      "kind": "normal",
+      "resolved": "E:\\BlogArticle\\ROCmArticle\\.tools\\portable-final-extracted\\ROCm-DeviceValidation-Win64\\rocm\\bin\\hiprtc0716.dll"
+    },
+    {
+      "importer": "native/migraphx_gpu.dll",
+      "machine": "0x8664",
+      "import": "amdhip64_7.dll",
+      "kind": "normal",
+      "resolved": "E:\\BlogArticle\\ROCmArticle\\.tools\\portable-final-extracted\\ROCm-DeviceValidation-Win64\\rocm\\bin\\amdhip64_7.dll"
+    },
+    {
+      "importer": "native/migraphx_gpu.dll",
+      "machine": "0x8664",
+      "import": "migraphx.dll",
+      "kind": "normal",
+      "resolved": "E:\\BlogArticle\\ROCmArticle\\.tools\\portable-final-extracted\\ROCm-DeviceValidation-Win64\\native\\migraphx.dll"
+    },
+    {
+      "importer": "native/migraphx_gpu.dll",
+      "machine": "0x8664",
+      "import": "MSVCP140.dll",
+      "kind": "normal",
+      "resolved": "E:\\BlogArticle\\ROCmArticle\\.tools\\portable-final-extracted\\ROCm-DeviceValidation-Win64\\native\\MSVCP140.dll"
+    },
+    {
+      "importer": "native/migraphx_gpu.dll",
+      "machine": "0x8664",
+      "import": "MSVCP140_1.dll",
+      "kind": "normal",
+      "resolved": "E:\\BlogArticle\\ROCmArticle\\.tools\\portable-final-extracted\\ROCm-DeviceValidation-Win64\\native\\MSVCP140_1.dll"
+    },
+    {
+      "importer": "native/migraphx_gpu.dll",
+      "machine": "0x8664",
+      "import": "KERNEL32.dll",
+      "kind": "normal",
+      "resolved": "C:\\WINDOWS\\System32\\KERNEL32.dll"
+    },
+    {
+      "importer": "native/migraphx_gpu.dll",
+      "machine": "0x8664",
+      "import": "VCRUNTIME140.dll",
+      "kind": "normal",
+      "resolved": "E:\\BlogArticle\\ROCmArticle\\.tools\\portable-final-extracted\\ROCm-DeviceValidation-Win64\\native\\VCRUNTIME140.dll"
+    },
+    {
+      "importer": "native/migraphx_gpu.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-locale-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "native/migraphx_gpu.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-stdio-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "native/migraphx_gpu.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-runtime-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "native/migraphx_gpu.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-filesystem-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "native/migraphx_gpu.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-heap-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "native/migraphx_gpu.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-string-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "native/migraphx_gpu.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-math-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "native/migraphx_gpu.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-convert-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "rocm/bin/amdhip64_7.dll",
+      "machine": "0x8664",
+      "import": "rocm_kpack.dll",
+      "kind": "normal",
+      "resolved": "E:\\BlogArticle\\ROCmArticle\\.tools\\portable-final-extracted\\ROCm-DeviceValidation-Win64\\rocm\\bin\\rocm_kpack.dll"
+    },
+    {
+      "importer": "rocm/bin/amdhip64_7.dll",
+      "machine": "0x8664",
+      "import": "SETUPAPI.dll",
+      "kind": "normal",
+      "resolved": "C:\\WINDOWS\\System32\\SETUPAPI.dll"
+    },
+    {
+      "importer": "rocm/bin/amdhip64_7.dll",
+      "machine": "0x8664",
+      "import": "KERNEL32.dll",
+      "kind": "normal",
+      "resolved": "C:\\WINDOWS\\System32\\KERNEL32.dll"
+    },
+    {
+      "importer": "rocm/bin/amdhip64_7.dll",
+      "machine": "0x8664",
+      "import": "USER32.dll",
+      "kind": "normal",
+      "resolved": "C:\\WINDOWS\\System32\\USER32.dll"
+    },
+    {
+      "importer": "rocm/bin/amdhip64_7.dll",
+      "machine": "0x8664",
+      "import": "GDI32.dll",
+      "kind": "normal",
+      "resolved": "C:\\WINDOWS\\System32\\GDI32.dll"
+    },
+    {
+      "importer": "rocm/bin/amdhip64_7.dll",
+      "machine": "0x8664",
+      "import": "ADVAPI32.dll",
+      "kind": "normal",
+      "resolved": "C:\\WINDOWS\\System32\\ADVAPI32.dll"
+    },
+    {
+      "importer": "rocm/bin/rocm_kpack.dll",
+      "machine": "0x8664",
+      "import": "KERNEL32.dll",
+      "kind": "normal",
+      "resolved": "C:\\WINDOWS\\System32\\KERNEL32.dll"
+    },
+    {
+      "importer": "rocm/bin/rocm_kpack.dll",
+      "machine": "0x8664",
+      "import": "MSVCP140.dll",
+      "kind": "normal",
+      "resolved": "E:\\BlogArticle\\ROCmArticle\\.tools\\portable-final-extracted\\ROCm-DeviceValidation-Win64\\rocm\\bin\\MSVCP140.dll"
+    },
+    {
+      "importer": "rocm/bin/rocm_kpack.dll",
+      "machine": "0x8664",
+      "import": "VCRUNTIME140.dll",
+      "kind": "normal",
+      "resolved": "E:\\BlogArticle\\ROCmArticle\\.tools\\portable-final-extracted\\ROCm-DeviceValidation-Win64\\rocm\\bin\\VCRUNTIME140.dll"
+    },
+    {
+      "importer": "rocm/bin/rocm_kpack.dll",
+      "machine": "0x8664",
+      "import": "VCRUNTIME140_1.dll",
+      "kind": "normal",
+      "resolved": "E:\\BlogArticle\\ROCmArticle\\.tools\\portable-final-extracted\\ROCm-DeviceValidation-Win64\\rocm\\bin\\VCRUNTIME140_1.dll"
+    },
+    {
+      "importer": "rocm/bin/rocm_kpack.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-runtime-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "rocm/bin/rocm_kpack.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-heap-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "rocm/bin/rocm_kpack.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-string-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "rocm/bin/rocm_kpack.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-stdio-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "rocm/bin/rocm_kpack.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-environment-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "rocm/bin/rocm_kpack.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-math-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "rocm/bin/rocm_kpack.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-locale-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "rocm/bin/vcruntime140_1.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-runtime-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "rocm/bin/vcruntime140_1.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-heap-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "rocm/bin/vcruntime140_1.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-string-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "rocm/bin/vcruntime140_1.dll",
+      "machine": "0x8664",
+      "import": "VCRUNTIME140.dll",
+      "kind": "normal",
+      "resolved": "E:\\BlogArticle\\ROCmArticle\\.tools\\portable-final-extracted\\ROCm-DeviceValidation-Win64\\rocm\\bin\\VCRUNTIME140.dll"
+    },
+    {
+      "importer": "rocm/bin/vcruntime140_1.dll",
+      "machine": "0x8664",
+      "import": "KERNEL32.dll",
+      "kind": "normal",
+      "resolved": "C:\\WINDOWS\\System32\\KERNEL32.dll"
+    },
+    {
+      "importer": "rocm/bin/vcruntime140.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-runtime-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "rocm/bin/vcruntime140.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-heap-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "rocm/bin/vcruntime140.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-string-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "rocm/bin/vcruntime140.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-stdio-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "rocm/bin/vcruntime140.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-convert-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "rocm/bin/vcruntime140.dll",
+      "machine": "0x8664",
+      "import": "KERNEL32.dll",
+      "kind": "normal",
+      "resolved": "C:\\WINDOWS\\System32\\KERNEL32.dll"
+    },
+    {
+      "importer": "rocm/bin/msvcp140.dll",
+      "machine": "0x8664",
+      "import": "VCRUNTIME140.dll",
+      "kind": "normal",
+      "resolved": "E:\\BlogArticle\\ROCmArticle\\.tools\\portable-final-extracted\\ROCm-DeviceValidation-Win64\\rocm\\bin\\VCRUNTIME140.dll"
+    },
+    {
+      "importer": "rocm/bin/msvcp140.dll",
+      "machine": "0x8664",
+      "import": "VCRUNTIME140_1.dll",
+      "kind": "normal",
+      "resolved": "E:\\BlogArticle\\ROCmArticle\\.tools\\portable-final-extracted\\ROCm-DeviceValidation-Win64\\rocm\\bin\\VCRUNTIME140_1.dll"
+    },
+    {
+      "importer": "rocm/bin/msvcp140.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-heap-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "rocm/bin/msvcp140.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-runtime-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "rocm/bin/msvcp140.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-string-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "rocm/bin/msvcp140.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-locale-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "rocm/bin/msvcp140.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-stdio-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "rocm/bin/msvcp140.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-filesystem-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "rocm/bin/msvcp140.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-time-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "rocm/bin/msvcp140.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-environment-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "rocm/bin/msvcp140.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-math-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "rocm/bin/msvcp140.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-convert-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "rocm/bin/msvcp140.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-utility-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "rocm/bin/msvcp140.dll",
+      "machine": "0x8664",
+      "import": "KERNEL32.dll",
+      "kind": "normal",
+      "resolved": "C:\\WINDOWS\\System32\\KERNEL32.dll"
+    },
+    {
+      "importer": "rocm/bin/hiprtc0716.dll",
+      "machine": "0x8664",
+      "import": "KERNEL32.dll",
+      "kind": "normal",
+      "resolved": "C:\\WINDOWS\\System32\\KERNEL32.dll"
+    },
+    {
+      "importer": "native/migraphx_device.dll",
+      "machine": "0x8664",
+      "import": "migraphx.dll",
+      "kind": "normal",
+      "resolved": "E:\\BlogArticle\\ROCmArticle\\.tools\\portable-final-extracted\\ROCm-DeviceValidation-Win64\\native\\migraphx.dll"
+    },
+    {
+      "importer": "native/migraphx_device.dll",
+      "machine": "0x8664",
+      "import": "amdhip64_7.dll",
+      "kind": "normal",
+      "resolved": "E:\\BlogArticle\\ROCmArticle\\.tools\\portable-final-extracted\\ROCm-DeviceValidation-Win64\\rocm\\bin\\amdhip64_7.dll"
+    },
+    {
+      "importer": "native/migraphx_device.dll",
+      "machine": "0x8664",
+      "import": "MSVCP140.dll",
+      "kind": "normal",
+      "resolved": "E:\\BlogArticle\\ROCmArticle\\.tools\\portable-final-extracted\\ROCm-DeviceValidation-Win64\\native\\MSVCP140.dll"
+    },
+    {
+      "importer": "native/migraphx_device.dll",
+      "machine": "0x8664",
+      "import": "KERNEL32.dll",
+      "kind": "normal",
+      "resolved": "C:\\WINDOWS\\System32\\KERNEL32.dll"
+    },
+    {
+      "importer": "native/migraphx_device.dll",
+      "machine": "0x8664",
+      "import": "VCRUNTIME140.dll",
+      "kind": "normal",
+      "resolved": "E:\\BlogArticle\\ROCmArticle\\.tools\\portable-final-extracted\\ROCm-DeviceValidation-Win64\\native\\VCRUNTIME140.dll"
+    },
+    {
+      "importer": "native/migraphx_device.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-heap-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "native/migraphx_device.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-runtime-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "native/migraphx_device.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-string-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "rocm/bin/libhipblaslt.dll",
+      "machine": "0x8664",
+      "import": "amdhip64_7.dll",
+      "kind": "normal",
+      "resolved": "E:\\BlogArticle\\ROCmArticle\\.tools\\portable-final-extracted\\ROCm-DeviceValidation-Win64\\rocm\\bin\\amdhip64_7.dll"
+    },
+    {
+      "importer": "rocm/bin/libhipblaslt.dll",
+      "machine": "0x8664",
+      "import": "KERNEL32.dll",
+      "kind": "normal",
+      "resolved": "C:\\WINDOWS\\System32\\KERNEL32.dll"
+    },
+    {
+      "importer": "rocm/bin/libhipblaslt.dll",
+      "machine": "0x8664",
+      "import": "MSVCP140.dll",
+      "kind": "normal",
+      "resolved": "E:\\BlogArticle\\ROCmArticle\\.tools\\portable-final-extracted\\ROCm-DeviceValidation-Win64\\rocm\\bin\\MSVCP140.dll"
+    },
+    {
+      "importer": "rocm/bin/libhipblaslt.dll",
+      "machine": "0x8664",
+      "import": "origami.dll",
+      "kind": "normal",
+      "resolved": "E:\\BlogArticle\\ROCmArticle\\.tools\\portable-final-extracted\\ROCm-DeviceValidation-Win64\\rocm\\bin\\origami.dll"
+    },
+    {
+      "importer": "rocm/bin/libhipblaslt.dll",
+      "machine": "0x8664",
+      "import": "SHLWAPI.dll",
+      "kind": "normal",
+      "resolved": "C:\\WINDOWS\\System32\\SHLWAPI.dll"
+    },
+    {
+      "importer": "rocm/bin/libhipblaslt.dll",
+      "machine": "0x8664",
+      "import": "VCRUNTIME140.dll",
+      "kind": "normal",
+      "resolved": "E:\\BlogArticle\\ROCmArticle\\.tools\\portable-final-extracted\\ROCm-DeviceValidation-Win64\\rocm\\bin\\VCRUNTIME140.dll"
+    },
+    {
+      "importer": "rocm/bin/libhipblaslt.dll",
+      "machine": "0x8664",
+      "import": "VCRUNTIME140_1.dll",
+      "kind": "normal",
+      "resolved": "E:\\BlogArticle\\ROCmArticle\\.tools\\portable-final-extracted\\ROCm-DeviceValidation-Win64\\rocm\\bin\\VCRUNTIME140_1.dll"
+    },
+    {
+      "importer": "rocm/bin/libhipblaslt.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-locale-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "rocm/bin/libhipblaslt.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-stdio-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "rocm/bin/libhipblaslt.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-filesystem-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "rocm/bin/libhipblaslt.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-runtime-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "rocm/bin/libhipblaslt.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-math-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "rocm/bin/libhipblaslt.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-time-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "rocm/bin/libhipblaslt.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-convert-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "rocm/bin/libhipblaslt.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-heap-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "rocm/bin/libhipblaslt.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-environment-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "rocm/bin/libhipblaslt.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-string-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "rocm/bin/libhipblaslt.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-utility-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "rocm/bin/origami.dll",
+      "machine": "0x8664",
+      "import": "amdhip64_7.dll",
+      "kind": "normal",
+      "resolved": "E:\\BlogArticle\\ROCmArticle\\.tools\\portable-final-extracted\\ROCm-DeviceValidation-Win64\\rocm\\bin\\amdhip64_7.dll"
+    },
+    {
+      "importer": "rocm/bin/origami.dll",
+      "machine": "0x8664",
+      "import": "MSVCP140.dll",
+      "kind": "normal",
+      "resolved": "E:\\BlogArticle\\ROCmArticle\\.tools\\portable-final-extracted\\ROCm-DeviceValidation-Win64\\rocm\\bin\\MSVCP140.dll"
+    },
+    {
+      "importer": "rocm/bin/origami.dll",
+      "machine": "0x8664",
+      "import": "KERNEL32.dll",
+      "kind": "normal",
+      "resolved": "C:\\WINDOWS\\System32\\KERNEL32.dll"
+    },
+    {
+      "importer": "rocm/bin/origami.dll",
+      "machine": "0x8664",
+      "import": "VCRUNTIME140.dll",
+      "kind": "normal",
+      "resolved": "E:\\BlogArticle\\ROCmArticle\\.tools\\portable-final-extracted\\ROCm-DeviceValidation-Win64\\rocm\\bin\\VCRUNTIME140.dll"
+    },
+    {
+      "importer": "rocm/bin/origami.dll",
+      "machine": "0x8664",
+      "import": "VCRUNTIME140_1.dll",
+      "kind": "normal",
+      "resolved": "E:\\BlogArticle\\ROCmArticle\\.tools\\portable-final-extracted\\ROCm-DeviceValidation-Win64\\rocm\\bin\\VCRUNTIME140_1.dll"
+    },
+    {
+      "importer": "rocm/bin/origami.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-stdio-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "rocm/bin/origami.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-runtime-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "rocm/bin/origami.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-filesystem-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "rocm/bin/origami.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-heap-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "rocm/bin/origami.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-environment-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "rocm/bin/origami.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-convert-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "rocm/bin/origami.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-string-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "rocm/bin/origami.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-math-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "rocm/bin/rocblas.dll",
+      "machine": "0x8664",
+      "import": "libhipblaslt.dll",
+      "kind": "normal",
+      "resolved": "E:\\BlogArticle\\ROCmArticle\\.tools\\portable-final-extracted\\ROCm-DeviceValidation-Win64\\rocm\\bin\\libhipblaslt.dll"
+    },
+    {
+      "importer": "rocm/bin/rocblas.dll",
+      "machine": "0x8664",
+      "import": "amdhip64_7.dll",
+      "kind": "normal",
+      "resolved": "E:\\BlogArticle\\ROCmArticle\\.tools\\portable-final-extracted\\ROCm-DeviceValidation-Win64\\rocm\\bin\\amdhip64_7.dll"
+    },
+    {
+      "importer": "rocm/bin/rocblas.dll",
+      "machine": "0x8664",
+      "import": "KERNEL32.dll",
+      "kind": "normal",
+      "resolved": "C:\\WINDOWS\\System32\\KERNEL32.dll"
+    },
+    {
+      "importer": "rocm/bin/rocblas.dll",
+      "machine": "0x8664",
+      "import": "MSVCP140.dll",
+      "kind": "normal",
+      "resolved": "E:\\BlogArticle\\ROCmArticle\\.tools\\portable-final-extracted\\ROCm-DeviceValidation-Win64\\rocm\\bin\\MSVCP140.dll"
+    },
+    {
+      "importer": "rocm/bin/rocblas.dll",
+      "machine": "0x8664",
+      "import": "SHLWAPI.dll",
+      "kind": "normal",
+      "resolved": "C:\\WINDOWS\\System32\\SHLWAPI.dll"
+    },
+    {
+      "importer": "rocm/bin/rocblas.dll",
+      "machine": "0x8664",
+      "import": "VCRUNTIME140.dll",
+      "kind": "normal",
+      "resolved": "E:\\BlogArticle\\ROCmArticle\\.tools\\portable-final-extracted\\ROCm-DeviceValidation-Win64\\rocm\\bin\\VCRUNTIME140.dll"
+    },
+    {
+      "importer": "rocm/bin/rocblas.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-locale-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "rocm/bin/rocblas.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-stdio-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "rocm/bin/rocblas.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-filesystem-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "rocm/bin/rocblas.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-runtime-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "rocm/bin/rocblas.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-math-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "rocm/bin/rocblas.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-convert-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "rocm/bin/rocblas.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-heap-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "rocm/bin/rocblas.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-environment-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "rocm/bin/rocblas.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-string-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "rocm/bin/rocblas.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-utility-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "rocm/bin/MIOpen.dll",
+      "machine": "0x8664",
+      "import": "hiprtc0716.dll",
+      "kind": "normal",
+      "resolved": "E:\\BlogArticle\\ROCmArticle\\.tools\\portable-final-extracted\\ROCm-DeviceValidation-Win64\\rocm\\bin\\hiprtc0716.dll"
+    },
+    {
+      "importer": "rocm/bin/MIOpen.dll",
+      "machine": "0x8664",
+      "import": "amd_comgr.dll",
+      "kind": "normal",
+      "resolved": "E:\\BlogArticle\\ROCmArticle\\.tools\\portable-final-extracted\\ROCm-DeviceValidation-Win64\\rocm\\bin\\amd_comgr.dll"
+    },
+    {
+      "importer": "rocm/bin/MIOpen.dll",
+      "machine": "0x8664",
+      "import": "rocblas.dll",
+      "kind": "normal",
+      "resolved": "E:\\BlogArticle\\ROCmArticle\\.tools\\portable-final-extracted\\ROCm-DeviceValidation-Win64\\rocm\\bin\\rocblas.dll"
+    },
+    {
+      "importer": "rocm/bin/MIOpen.dll",
+      "machine": "0x8664",
+      "import": "amdhip64_7.dll",
+      "kind": "normal",
+      "resolved": "E:\\BlogArticle\\ROCmArticle\\.tools\\portable-final-extracted\\ROCm-DeviceValidation-Win64\\rocm\\bin\\amdhip64_7.dll"
+    },
+    {
+      "importer": "rocm/bin/MIOpen.dll",
+      "machine": "0x8664",
+      "import": "KERNEL32.dll",
+      "kind": "normal",
+      "resolved": "C:\\WINDOWS\\System32\\KERNEL32.dll"
+    },
+    {
+      "importer": "rocm/bin/MIOpen.dll",
+      "machine": "0x8664",
+      "import": "MSVCP140.dll",
+      "kind": "normal",
+      "resolved": "E:\\BlogArticle\\ROCmArticle\\.tools\\portable-final-extracted\\ROCm-DeviceValidation-Win64\\rocm\\bin\\MSVCP140.dll"
+    },
+    {
+      "importer": "rocm/bin/MIOpen.dll",
+      "machine": "0x8664",
+      "import": "WS2_32.dll",
+      "kind": "normal",
+      "resolved": "C:\\WINDOWS\\System32\\WS2_32.dll"
+    },
+    {
+      "importer": "rocm/bin/MIOpen.dll",
+      "machine": "0x8664",
+      "import": "ntdll.dll",
+      "kind": "normal",
+      "resolved": "C:\\WINDOWS\\System32\\ntdll.dll"
+    },
+    {
+      "importer": "rocm/bin/MIOpen.dll",
+      "machine": "0x8664",
+      "import": "VCRUNTIME140.dll",
+      "kind": "normal",
+      "resolved": "E:\\BlogArticle\\ROCmArticle\\.tools\\portable-final-extracted\\ROCm-DeviceValidation-Win64\\rocm\\bin\\VCRUNTIME140.dll"
+    },
+    {
+      "importer": "rocm/bin/MIOpen.dll",
+      "machine": "0x8664",
+      "import": "VCRUNTIME140_1.dll",
+      "kind": "normal",
+      "resolved": "E:\\BlogArticle\\ROCmArticle\\.tools\\portable-final-extracted\\ROCm-DeviceValidation-Win64\\rocm\\bin\\VCRUNTIME140_1.dll"
+    },
+    {
+      "importer": "rocm/bin/MIOpen.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-locale-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "rocm/bin/MIOpen.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-stdio-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "rocm/bin/MIOpen.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-runtime-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "rocm/bin/MIOpen.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-math-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "rocm/bin/MIOpen.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-time-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "rocm/bin/MIOpen.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-filesystem-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "rocm/bin/MIOpen.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-heap-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "rocm/bin/MIOpen.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-convert-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "rocm/bin/MIOpen.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-environment-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "rocm/bin/MIOpen.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-string-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "rocm/bin/amd_comgr.dll",
+      "machine": "0x8664",
+      "import": "VERSION.dll",
+      "kind": "normal",
+      "resolved": "C:\\WINDOWS\\System32\\VERSION.dll"
+    },
+    {
+      "importer": "rocm/bin/amd_comgr.dll",
+      "machine": "0x8664",
+      "import": "ADVAPI32.dll",
+      "kind": "normal",
+      "resolved": "C:\\WINDOWS\\System32\\ADVAPI32.dll"
+    },
+    {
+      "importer": "rocm/bin/amd_comgr.dll",
+      "machine": "0x8664",
+      "import": "ntdll.dll",
+      "kind": "normal",
+      "resolved": "C:\\WINDOWS\\System32\\ntdll.dll"
+    },
+    {
+      "importer": "rocm/bin/amd_comgr.dll",
+      "machine": "0x8664",
+      "import": "KERNEL32.dll",
+      "kind": "normal",
+      "resolved": "C:\\WINDOWS\\System32\\KERNEL32.dll"
+    },
+    {
+      "importer": "rocm/bin/amd_comgr.dll",
+      "machine": "0x8664",
+      "import": "OLEAUT32.dll",
+      "kind": "normal",
+      "resolved": "C:\\WINDOWS\\System32\\OLEAUT32.dll"
+    },
+    {
+      "importer": "rocm/bin/amd_comgr.dll",
+      "machine": "0x8664",
+      "import": "MSVCP140.dll",
+      "kind": "normal",
+      "resolved": "E:\\BlogArticle\\ROCmArticle\\.tools\\portable-final-extracted\\ROCm-DeviceValidation-Win64\\rocm\\bin\\MSVCP140.dll"
+    },
+    {
+      "importer": "rocm/bin/amd_comgr.dll",
+      "machine": "0x8664",
+      "import": "VCRUNTIME140.dll",
+      "kind": "normal",
+      "resolved": "E:\\BlogArticle\\ROCmArticle\\.tools\\portable-final-extracted\\ROCm-DeviceValidation-Win64\\rocm\\bin\\VCRUNTIME140.dll"
+    },
+    {
+      "importer": "rocm/bin/amd_comgr.dll",
+      "machine": "0x8664",
+      "import": "VCRUNTIME140_1.dll",
+      "kind": "normal",
+      "resolved": "E:\\BlogArticle\\ROCmArticle\\.tools\\portable-final-extracted\\ROCm-DeviceValidation-Win64\\rocm\\bin\\VCRUNTIME140_1.dll"
+    },
+    {
+      "importer": "rocm/bin/amd_comgr.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-string-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "rocm/bin/amd_comgr.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-runtime-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "rocm/bin/amd_comgr.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-heap-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "rocm/bin/amd_comgr.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-utility-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "rocm/bin/amd_comgr.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-stdio-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "rocm/bin/amd_comgr.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-environment-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "rocm/bin/amd_comgr.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-math-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "rocm/bin/amd_comgr.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-convert-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "rocm/bin/amd_comgr.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-time-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "rocm/bin/amd_comgr.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-filesystem-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "rocm/bin/amd_comgr.dll",
+      "machine": "0x8664",
+      "import": "SHELL32.dll",
+      "kind": "delay",
+      "resolved": "C:\\WINDOWS\\System32\\SHELL32.dll"
+    },
+    {
+      "importer": "rocm/bin/amd_comgr.dll",
+      "machine": "0x8664",
+      "import": "ole32.dll",
+      "kind": "delay",
+      "resolved": "C:\\WINDOWS\\System32\\ole32.dll"
+    },
+    {
+      "importer": "native/hip-probe.exe",
+      "machine": "0x8664",
+      "import": "amdhip64_7.dll",
+      "kind": "normal",
+      "resolved": "E:\\BlogArticle\\ROCmArticle\\.tools\\portable-final-extracted\\ROCm-DeviceValidation-Win64\\rocm\\bin\\amdhip64_7.dll"
+    },
+    {
+      "importer": "native/hip-probe.exe",
+      "machine": "0x8664",
+      "import": "MSVCP140.dll",
+      "kind": "normal",
+      "resolved": "E:\\BlogArticle\\ROCmArticle\\.tools\\portable-final-extracted\\ROCm-DeviceValidation-Win64\\native\\MSVCP140.dll"
+    },
+    {
+      "importer": "native/hip-probe.exe",
+      "machine": "0x8664",
+      "import": "KERNEL32.dll",
+      "kind": "normal",
+      "resolved": "C:\\WINDOWS\\System32\\KERNEL32.dll"
+    },
+    {
+      "importer": "native/hip-probe.exe",
+      "machine": "0x8664",
+      "import": "VCRUNTIME140.dll",
+      "kind": "normal",
+      "resolved": "E:\\BlogArticle\\ROCmArticle\\.tools\\portable-final-extracted\\ROCm-DeviceValidation-Win64\\native\\VCRUNTIME140.dll"
+    },
+    {
+      "importer": "native/hip-probe.exe",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-runtime-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "native/hip-probe.exe",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-stdio-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "native/hip-probe.exe",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-math-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "native/hip-probe.exe",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-heap-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "native/hip-probe.exe",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-locale-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "native/hip-probe.exe",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-string-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "app/RocmValidation.exe",
+      "machine": "0x8664",
+      "import": "SHELL32.dll",
+      "kind": "normal",
+      "resolved": "C:\\WINDOWS\\System32\\SHELL32.dll"
+    },
+    {
+      "importer": "app/RocmValidation.exe",
+      "machine": "0x8664",
+      "import": "ADVAPI32.dll",
+      "kind": "normal",
+      "resolved": "C:\\WINDOWS\\System32\\ADVAPI32.dll"
+    },
+    {
+      "importer": "app/RocmValidation.exe",
+      "machine": "0x8664",
+      "import": "KERNEL32.dll",
+      "kind": "normal",
+      "resolved": "C:\\WINDOWS\\System32\\KERNEL32.dll"
+    },
+    {
+      "importer": "app/RocmValidation.exe",
+      "machine": "0x8664",
+      "import": "USER32.dll",
+      "kind": "normal",
+      "resolved": "C:\\WINDOWS\\System32\\USER32.dll"
+    },
+    {
+      "importer": "app/RocmValidation.exe",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-runtime-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "app/RocmValidation.exe",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-heap-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "app/RocmValidation.exe",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-time-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "app/RocmValidation.exe",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-stdio-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "app/RocmValidation.exe",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-locale-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "app/RocmValidation.exe",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-string-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "app/RocmValidation.exe",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-convert-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "app/RocmValidation.exe",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-math-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "rocm/bin/vcruntime140_threads.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-runtime-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "rocm/bin/vcruntime140_threads.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-heap-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "rocm/bin/vcruntime140_threads.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-time-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "rocm/bin/vcruntime140_threads.dll",
+      "machine": "0x8664",
+      "import": "VCRUNTIME140.dll",
+      "kind": "normal",
+      "resolved": "E:\\BlogArticle\\ROCmArticle\\.tools\\portable-final-extracted\\ROCm-DeviceValidation-Win64\\rocm\\bin\\VCRUNTIME140.dll"
+    },
+    {
+      "importer": "rocm/bin/vcruntime140_threads.dll",
+      "machine": "0x8664",
+      "import": "KERNEL32.dll",
+      "kind": "normal",
+      "resolved": "C:\\WINDOWS\\System32\\KERNEL32.dll"
+    },
+    {
+      "importer": "rocm/bin/vccorlib140.dll",
+      "machine": "0x8664",
+      "import": "KERNEL32.dll",
+      "kind": "normal",
+      "resolved": "C:\\WINDOWS\\System32\\KERNEL32.dll"
+    },
+    {
+      "importer": "rocm/bin/vccorlib140.dll",
+      "machine": "0x8664",
+      "import": "VCRUNTIME140_1.dll",
+      "kind": "normal",
+      "resolved": "E:\\BlogArticle\\ROCmArticle\\.tools\\portable-final-extracted\\ROCm-DeviceValidation-Win64\\rocm\\bin\\VCRUNTIME140_1.dll"
+    },
+    {
+      "importer": "rocm/bin/vccorlib140.dll",
+      "machine": "0x8664",
+      "import": "VCRUNTIME140.dll",
+      "kind": "normal",
+      "resolved": "E:\\BlogArticle\\ROCmArticle\\.tools\\portable-final-extracted\\ROCm-DeviceValidation-Win64\\rocm\\bin\\VCRUNTIME140.dll"
+    },
+    {
+      "importer": "rocm/bin/vccorlib140.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-stdio-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "rocm/bin/vccorlib140.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-heap-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "rocm/bin/vccorlib140.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-string-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "rocm/bin/vccorlib140.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-runtime-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "rocm/bin/vccorlib140.dll",
+      "machine": "0x8664",
+      "import": "MSVCP140.dll",
+      "kind": "normal",
+      "resolved": "E:\\BlogArticle\\ROCmArticle\\.tools\\portable-final-extracted\\ROCm-DeviceValidation-Win64\\rocm\\bin\\MSVCP140.dll"
+    },
+    {
+      "importer": "rocm/bin/vccorlib140.dll",
+      "machine": "0x8664",
+      "import": "ole32.dll",
+      "kind": "normal",
+      "resolved": "C:\\WINDOWS\\System32\\ole32.dll"
+    },
+    {
+      "importer": "rocm/bin/vccorlib140.dll",
+      "machine": "0x8664",
+      "import": "OLEAUT32.dll",
+      "kind": "normal",
+      "resolved": "C:\\WINDOWS\\System32\\OLEAUT32.dll"
+    },
+    {
+      "importer": "rocm/bin/vccorlib140.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-core-winrt-string-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "rocm/bin/vccorlib140.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-core-winrt-error-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "rocm/bin/vccorlib140.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-core-winrt-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "rocm/bin/vccorlib140.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-math-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "rocm/bin/rocsparse.dll",
+      "machine": "0x8664",
+      "import": "rocblas.dll",
+      "kind": "normal",
+      "resolved": "E:\\BlogArticle\\ROCmArticle\\.tools\\portable-final-extracted\\ROCm-DeviceValidation-Win64\\rocm\\bin\\rocblas.dll"
+    },
+    {
+      "importer": "rocm/bin/rocsparse.dll",
+      "machine": "0x8664",
+      "import": "amdhip64_7.dll",
+      "kind": "normal",
+      "resolved": "E:\\BlogArticle\\ROCmArticle\\.tools\\portable-final-extracted\\ROCm-DeviceValidation-Win64\\rocm\\bin\\amdhip64_7.dll"
+    },
+    {
+      "importer": "rocm/bin/rocsparse.dll",
+      "machine": "0x8664",
+      "import": "MSVCP140.dll",
+      "kind": "normal",
+      "resolved": "E:\\BlogArticle\\ROCmArticle\\.tools\\portable-final-extracted\\ROCm-DeviceValidation-Win64\\rocm\\bin\\MSVCP140.dll"
+    },
+    {
+      "importer": "rocm/bin/rocsparse.dll",
+      "machine": "0x8664",
+      "import": "KERNEL32.dll",
+      "kind": "normal",
+      "resolved": "C:\\WINDOWS\\System32\\KERNEL32.dll"
+    },
+    {
+      "importer": "rocm/bin/rocsparse.dll",
+      "machine": "0x8664",
+      "import": "VCRUNTIME140.dll",
+      "kind": "normal",
+      "resolved": "E:\\BlogArticle\\ROCmArticle\\.tools\\portable-final-extracted\\ROCm-DeviceValidation-Win64\\rocm\\bin\\VCRUNTIME140.dll"
+    },
+    {
+      "importer": "rocm/bin/rocsparse.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-stdio-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "rocm/bin/rocsparse.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-runtime-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "rocm/bin/rocsparse.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-filesystem-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "rocm/bin/rocsparse.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-convert-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "rocm/bin/rocsparse.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-heap-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "rocm/bin/rocsparse.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-environment-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "rocm/bin/rocsparse.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-string-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "rocm/bin/rocsparse.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-math-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "rocm/bin/rocsolver.dll",
+      "machine": "0x8664",
+      "import": "rocblas.dll",
+      "kind": "normal",
+      "resolved": "E:\\BlogArticle\\ROCmArticle\\.tools\\portable-final-extracted\\ROCm-DeviceValidation-Win64\\rocm\\bin\\rocblas.dll"
+    },
+    {
+      "importer": "rocm/bin/rocsolver.dll",
+      "machine": "0x8664",
+      "import": "amdhip64_7.dll",
+      "kind": "normal",
+      "resolved": "E:\\BlogArticle\\ROCmArticle\\.tools\\portable-final-extracted\\ROCm-DeviceValidation-Win64\\rocm\\bin\\amdhip64_7.dll"
+    },
+    {
+      "importer": "rocm/bin/rocsolver.dll",
+      "machine": "0x8664",
+      "import": "KERNEL32.dll",
+      "kind": "normal",
+      "resolved": "C:\\WINDOWS\\System32\\KERNEL32.dll"
+    },
+    {
+      "importer": "rocm/bin/rocsolver.dll",
+      "machine": "0x8664",
+      "import": "MSVCP140.dll",
+      "kind": "normal",
+      "resolved": "E:\\BlogArticle\\ROCmArticle\\.tools\\portable-final-extracted\\ROCm-DeviceValidation-Win64\\rocm\\bin\\MSVCP140.dll"
+    },
+    {
+      "importer": "rocm/bin/rocsolver.dll",
+      "machine": "0x8664",
+      "import": "VCRUNTIME140.dll",
+      "kind": "normal",
+      "resolved": "E:\\BlogArticle\\ROCmArticle\\.tools\\portable-final-extracted\\ROCm-DeviceValidation-Win64\\rocm\\bin\\VCRUNTIME140.dll"
+    },
+    {
+      "importer": "rocm/bin/rocsolver.dll",
+      "machine": "0x8664",
+      "import": "VCRUNTIME140_1.dll",
+      "kind": "normal",
+      "resolved": "E:\\BlogArticle\\ROCmArticle\\.tools\\portable-final-extracted\\ROCm-DeviceValidation-Win64\\rocm\\bin\\VCRUNTIME140_1.dll"
+    },
+    {
+      "importer": "rocm/bin/rocsolver.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-stdio-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "rocm/bin/rocsolver.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-heap-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "rocm/bin/rocsolver.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-math-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "rocm/bin/rocsolver.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-runtime-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "rocm/bin/rocsolver.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-filesystem-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "rocm/bin/rocsolver.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-environment-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "rocm/bin/rocsolver.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-locale-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "rocm/bin/rocsolver.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-convert-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "rocm/bin/rocsolver.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-string-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "rocm/bin/rocrand.dll",
+      "machine": "0x8664",
+      "import": "amdhip64_7.dll",
+      "kind": "normal",
+      "resolved": "E:\\BlogArticle\\ROCmArticle\\.tools\\portable-final-extracted\\ROCm-DeviceValidation-Win64\\rocm\\bin\\amdhip64_7.dll"
+    },
+    {
+      "importer": "rocm/bin/rocrand.dll",
+      "machine": "0x8664",
+      "import": "MSVCP140.dll",
+      "kind": "normal",
+      "resolved": "E:\\BlogArticle\\ROCmArticle\\.tools\\portable-final-extracted\\ROCm-DeviceValidation-Win64\\rocm\\bin\\MSVCP140.dll"
+    },
+    {
+      "importer": "rocm/bin/rocrand.dll",
+      "machine": "0x8664",
+      "import": "KERNEL32.dll",
+      "kind": "normal",
+      "resolved": "C:\\WINDOWS\\System32\\KERNEL32.dll"
+    },
+    {
+      "importer": "rocm/bin/rocrand.dll",
+      "machine": "0x8664",
+      "import": "VCRUNTIME140.dll",
+      "kind": "normal",
+      "resolved": "E:\\BlogArticle\\ROCmArticle\\.tools\\portable-final-extracted\\ROCm-DeviceValidation-Win64\\rocm\\bin\\VCRUNTIME140.dll"
+    },
+    {
+      "importer": "rocm/bin/rocrand.dll",
+      "machine": "0x8664",
+      "import": "VCRUNTIME140_1.dll",
+      "kind": "normal",
+      "resolved": "E:\\BlogArticle\\ROCmArticle\\.tools\\portable-final-extracted\\ROCm-DeviceValidation-Win64\\rocm\\bin\\VCRUNTIME140_1.dll"
+    },
+    {
+      "importer": "rocm/bin/rocrand.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-stdio-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "rocm/bin/rocrand.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-runtime-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "rocm/bin/rocrand.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-math-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "rocm/bin/rocrand.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-heap-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "rocm/bin/rocm-openblas64.dll",
+      "machine": "0x8664",
+      "import": "KERNEL32.dll",
+      "kind": "normal",
+      "resolved": "C:\\WINDOWS\\System32\\KERNEL32.dll"
+    },
+    {
+      "importer": "rocm/bin/rocm-openblas64.dll",
+      "machine": "0x8664",
+      "import": "VCRUNTIME140.dll",
+      "kind": "normal",
+      "resolved": "E:\\BlogArticle\\ROCmArticle\\.tools\\portable-final-extracted\\ROCm-DeviceValidation-Win64\\rocm\\bin\\VCRUNTIME140.dll"
+    },
+    {
+      "importer": "rocm/bin/rocm-openblas64.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-math-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "rocm/bin/rocm-openblas64.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-stdio-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "rocm/bin/rocm-openblas64.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-heap-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "rocm/bin/rocm-openblas64.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-runtime-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "rocm/bin/rocm-openblas64.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-string-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "rocm/bin/rocm-openblas64.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-convert-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "rocm/bin/rocm-openblas64.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-environment-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "rocm/bin/rocm-openblas.dll",
+      "machine": "0x8664",
+      "import": "KERNEL32.dll",
+      "kind": "normal",
+      "resolved": "C:\\WINDOWS\\System32\\KERNEL32.dll"
+    },
+    {
+      "importer": "rocm/bin/rocm-openblas.dll",
+      "machine": "0x8664",
+      "import": "VCRUNTIME140.dll",
+      "kind": "normal",
+      "resolved": "E:\\BlogArticle\\ROCmArticle\\.tools\\portable-final-extracted\\ROCm-DeviceValidation-Win64\\rocm\\bin\\VCRUNTIME140.dll"
+    },
+    {
+      "importer": "rocm/bin/rocm-openblas.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-math-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "rocm/bin/rocm-openblas.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-stdio-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "rocm/bin/rocm-openblas.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-heap-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "rocm/bin/rocm-openblas.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-runtime-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "rocm/bin/rocm-openblas.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-string-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "rocm/bin/rocm-openblas.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-convert-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "rocm/bin/rocm-openblas.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-environment-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "rocm/bin/rocfft.dll",
+      "machine": "0x8664",
+      "import": "amdhip64_7.dll",
+      "kind": "normal",
+      "resolved": "E:\\BlogArticle\\ROCmArticle\\.tools\\portable-final-extracted\\ROCm-DeviceValidation-Win64\\rocm\\bin\\amdhip64_7.dll"
+    },
+    {
+      "importer": "rocm/bin/rocfft.dll",
+      "machine": "0x8664",
+      "import": "hiprtc0716.dll",
+      "kind": "normal",
+      "resolved": "E:\\BlogArticle\\ROCmArticle\\.tools\\portable-final-extracted\\ROCm-DeviceValidation-Win64\\rocm\\bin\\hiprtc0716.dll"
+    },
+    {
+      "importer": "rocm/bin/rocfft.dll",
+      "machine": "0x8664",
+      "import": "KERNEL32.dll",
+      "kind": "normal",
+      "resolved": "C:\\WINDOWS\\System32\\KERNEL32.dll"
+    },
+    {
+      "importer": "rocm/bin/rocfft.dll",
+      "machine": "0x8664",
+      "import": "MSVCP140.dll",
+      "kind": "normal",
+      "resolved": "E:\\BlogArticle\\ROCmArticle\\.tools\\portable-final-extracted\\ROCm-DeviceValidation-Win64\\rocm\\bin\\MSVCP140.dll"
+    },
+    {
+      "importer": "rocm/bin/rocfft.dll",
+      "machine": "0x8664",
+      "import": "MSVCP140_ATOMIC_WAIT.dll",
+      "kind": "normal",
+      "resolved": "E:\\BlogArticle\\ROCmArticle\\.tools\\portable-final-extracted\\ROCm-DeviceValidation-Win64\\rocm\\bin\\MSVCP140_ATOMIC_WAIT.dll"
+    },
+    {
+      "importer": "rocm/bin/rocfft.dll",
+      "machine": "0x8664",
+      "import": "VCRUNTIME140.dll",
+      "kind": "normal",
+      "resolved": "E:\\BlogArticle\\ROCmArticle\\.tools\\portable-final-extracted\\ROCm-DeviceValidation-Win64\\rocm\\bin\\VCRUNTIME140.dll"
+    },
+    {
+      "importer": "rocm/bin/rocfft.dll",
+      "machine": "0x8664",
+      "import": "VCRUNTIME140_1.dll",
+      "kind": "normal",
+      "resolved": "E:\\BlogArticle\\ROCmArticle\\.tools\\portable-final-extracted\\ROCm-DeviceValidation-Win64\\rocm\\bin\\VCRUNTIME140_1.dll"
+    },
+    {
+      "importer": "rocm/bin/rocfft.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-locale-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "rocm/bin/rocfft.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-stdio-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "rocm/bin/rocfft.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-heap-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "rocm/bin/rocfft.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-runtime-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "rocm/bin/rocfft.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-math-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "rocm/bin/rocfft.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-time-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "rocm/bin/rocfft.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-filesystem-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "rocm/bin/rocfft.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-convert-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "rocm/bin/rocfft.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-environment-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "rocm/bin/rocfft.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-string-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "rocm/bin/msvcp140_atomic_wait.dll",
+      "machine": "0x8664",
+      "import": "MSVCP140.dll",
+      "kind": "normal",
+      "resolved": "E:\\BlogArticle\\ROCmArticle\\.tools\\portable-final-extracted\\ROCm-DeviceValidation-Win64\\rocm\\bin\\MSVCP140.dll"
+    },
+    {
+      "importer": "rocm/bin/msvcp140_atomic_wait.dll",
+      "machine": "0x8664",
+      "import": "VCRUNTIME140_1.dll",
+      "kind": "normal",
+      "resolved": "E:\\BlogArticle\\ROCmArticle\\.tools\\portable-final-extracted\\ROCm-DeviceValidation-Win64\\rocm\\bin\\VCRUNTIME140_1.dll"
+    },
+    {
+      "importer": "rocm/bin/msvcp140_atomic_wait.dll",
+      "machine": "0x8664",
+      "import": "VCRUNTIME140.dll",
+      "kind": "normal",
+      "resolved": "E:\\BlogArticle\\ROCmArticle\\.tools\\portable-final-extracted\\ROCm-DeviceValidation-Win64\\rocm\\bin\\VCRUNTIME140.dll"
+    },
+    {
+      "importer": "rocm/bin/msvcp140_atomic_wait.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-heap-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "rocm/bin/msvcp140_atomic_wait.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-locale-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "rocm/bin/msvcp140_atomic_wait.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-runtime-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "rocm/bin/msvcp140_atomic_wait.dll",
+      "machine": "0x8664",
+      "import": "ADVAPI32.dll",
+      "kind": "normal",
+      "resolved": "C:\\WINDOWS\\System32\\ADVAPI32.dll"
+    },
+    {
+      "importer": "rocm/bin/msvcp140_atomic_wait.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-core-synch-l1-2-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "rocm/bin/msvcp140_atomic_wait.dll",
+      "machine": "0x8664",
+      "import": "KERNEL32.dll",
+      "kind": "normal",
+      "resolved": "C:\\WINDOWS\\System32\\KERNEL32.dll"
+    },
+    {
+      "importer": "rocm/bin/msvcp140_codecvt_ids.dll",
+      "machine": "0x8664",
+      "import": "VCRUNTIME140.dll",
+      "kind": "normal",
+      "resolved": "E:\\BlogArticle\\ROCmArticle\\.tools\\portable-final-extracted\\ROCm-DeviceValidation-Win64\\rocm\\bin\\VCRUNTIME140.dll"
+    },
+    {
+      "importer": "rocm/bin/msvcp140_codecvt_ids.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-runtime-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "rocm/bin/msvcp140_codecvt_ids.dll",
+      "machine": "0x8664",
+      "import": "KERNEL32.dll",
+      "kind": "normal",
+      "resolved": "C:\\WINDOWS\\System32\\KERNEL32.dll"
+    },
+    {
+      "importer": "rocm/bin/msvcp140_2.dll",
+      "machine": "0x8664",
+      "import": "MSVCP140.dll",
+      "kind": "normal",
+      "resolved": "E:\\BlogArticle\\ROCmArticle\\.tools\\portable-final-extracted\\ROCm-DeviceValidation-Win64\\rocm\\bin\\MSVCP140.dll"
+    },
+    {
+      "importer": "rocm/bin/msvcp140_2.dll",
+      "machine": "0x8664",
+      "import": "VCRUNTIME140.dll",
+      "kind": "normal",
+      "resolved": "E:\\BlogArticle\\ROCmArticle\\.tools\\portable-final-extracted\\ROCm-DeviceValidation-Win64\\rocm\\bin\\VCRUNTIME140.dll"
+    },
+    {
+      "importer": "rocm/bin/msvcp140_2.dll",
+      "machine": "0x8664",
+      "import": "VCRUNTIME140_1.dll",
+      "kind": "normal",
+      "resolved": "E:\\BlogArticle\\ROCmArticle\\.tools\\portable-final-extracted\\ROCm-DeviceValidation-Win64\\rocm\\bin\\VCRUNTIME140_1.dll"
+    },
+    {
+      "importer": "rocm/bin/msvcp140_2.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-runtime-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "rocm/bin/msvcp140_2.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-math-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "rocm/bin/msvcp140_2.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-heap-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "rocm/bin/msvcp140_2.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-stdio-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "rocm/bin/msvcp140_2.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-string-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "rocm/bin/msvcp140_2.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-locale-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "rocm/bin/msvcp140_2.dll",
+      "machine": "0x8664",
+      "import": "KERNEL32.dll",
+      "kind": "normal",
+      "resolved": "C:\\WINDOWS\\System32\\KERNEL32.dll"
+    },
+    {
+      "importer": "rocm/bin/msvcp140_1.dll",
+      "machine": "0x8664",
+      "import": "MSVCP140.dll",
+      "kind": "normal",
+      "resolved": "E:\\BlogArticle\\ROCmArticle\\.tools\\portable-final-extracted\\ROCm-DeviceValidation-Win64\\rocm\\bin\\MSVCP140.dll"
+    },
+    {
+      "importer": "rocm/bin/msvcp140_1.dll",
+      "machine": "0x8664",
+      "import": "VCRUNTIME140.dll",
+      "kind": "normal",
+      "resolved": "E:\\BlogArticle\\ROCmArticle\\.tools\\portable-final-extracted\\ROCm-DeviceValidation-Win64\\rocm\\bin\\VCRUNTIME140.dll"
+    },
+    {
+      "importer": "rocm/bin/msvcp140_1.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-heap-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "rocm/bin/msvcp140_1.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-runtime-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "rocm/bin/msvcp140_1.dll",
+      "machine": "0x8664",
+      "import": "KERNEL32.dll",
+      "kind": "normal",
+      "resolved": "C:\\WINDOWS\\System32\\KERNEL32.dll"
+    },
+    {
+      "importer": "rocm/bin/MIOpenCKGroupedConv_gfx1201.dll",
+      "machine": "0x8664",
+      "import": "MIOpen.dll",
+      "kind": "normal",
+      "resolved": "E:\\BlogArticle\\ROCmArticle\\.tools\\portable-final-extracted\\ROCm-DeviceValidation-Win64\\rocm\\bin\\MIOpen.dll"
+    },
+    {
+      "importer": "rocm/bin/MIOpenCKGroupedConv_gfx1201.dll",
+      "machine": "0x8664",
+      "import": "amdhip64_7.dll",
+      "kind": "normal",
+      "resolved": "E:\\BlogArticle\\ROCmArticle\\.tools\\portable-final-extracted\\ROCm-DeviceValidation-Win64\\rocm\\bin\\amdhip64_7.dll"
+    },
+    {
+      "importer": "rocm/bin/MIOpenCKGroupedConv_gfx1201.dll",
+      "machine": "0x8664",
+      "import": "MSVCP140.dll",
+      "kind": "normal",
+      "resolved": "E:\\BlogArticle\\ROCmArticle\\.tools\\portable-final-extracted\\ROCm-DeviceValidation-Win64\\rocm\\bin\\MSVCP140.dll"
+    },
+    {
+      "importer": "rocm/bin/MIOpenCKGroupedConv_gfx1201.dll",
+      "machine": "0x8664",
+      "import": "KERNEL32.dll",
+      "kind": "normal",
+      "resolved": "C:\\WINDOWS\\System32\\KERNEL32.dll"
+    },
+    {
+      "importer": "rocm/bin/MIOpenCKGroupedConv_gfx1201.dll",
+      "machine": "0x8664",
+      "import": "VCRUNTIME140.dll",
+      "kind": "normal",
+      "resolved": "E:\\BlogArticle\\ROCmArticle\\.tools\\portable-final-extracted\\ROCm-DeviceValidation-Win64\\rocm\\bin\\VCRUNTIME140.dll"
+    },
+    {
+      "importer": "rocm/bin/MIOpenCKGroupedConv_gfx1201.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-stdio-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "rocm/bin/MIOpenCKGroupedConv_gfx1201.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-runtime-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "rocm/bin/MIOpenCKGroupedConv_gfx1201.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-heap-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "rocm/bin/MIOpenCKGroupedConv_gfx1201.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-environment-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "rocm/bin/MIOpenCKGroupedConv_gfx1201.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-string-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "rocm/bin/MIOpenCKGroupedConv_gfx1201.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-convert-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "rocm/bin/MIOpenCKGroupedConv_gfx1201.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-math-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "rocm/bin/MIOpenCKGroupedConv_gfx1151.dll",
+      "machine": "0x8664",
+      "import": "MIOpen.dll",
+      "kind": "normal",
+      "resolved": "E:\\BlogArticle\\ROCmArticle\\.tools\\portable-final-extracted\\ROCm-DeviceValidation-Win64\\rocm\\bin\\MIOpen.dll"
+    },
+    {
+      "importer": "rocm/bin/MIOpenCKGroupedConv_gfx1151.dll",
+      "machine": "0x8664",
+      "import": "amdhip64_7.dll",
+      "kind": "normal",
+      "resolved": "E:\\BlogArticle\\ROCmArticle\\.tools\\portable-final-extracted\\ROCm-DeviceValidation-Win64\\rocm\\bin\\amdhip64_7.dll"
+    },
+    {
+      "importer": "rocm/bin/MIOpenCKGroupedConv_gfx1151.dll",
+      "machine": "0x8664",
+      "import": "MSVCP140.dll",
+      "kind": "normal",
+      "resolved": "E:\\BlogArticle\\ROCmArticle\\.tools\\portable-final-extracted\\ROCm-DeviceValidation-Win64\\rocm\\bin\\MSVCP140.dll"
+    },
+    {
+      "importer": "rocm/bin/MIOpenCKGroupedConv_gfx1151.dll",
+      "machine": "0x8664",
+      "import": "KERNEL32.dll",
+      "kind": "normal",
+      "resolved": "C:\\WINDOWS\\System32\\KERNEL32.dll"
+    },
+    {
+      "importer": "rocm/bin/MIOpenCKGroupedConv_gfx1151.dll",
+      "machine": "0x8664",
+      "import": "VCRUNTIME140.dll",
+      "kind": "normal",
+      "resolved": "E:\\BlogArticle\\ROCmArticle\\.tools\\portable-final-extracted\\ROCm-DeviceValidation-Win64\\rocm\\bin\\VCRUNTIME140.dll"
+    },
+    {
+      "importer": "rocm/bin/MIOpenCKGroupedConv_gfx1151.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-stdio-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "rocm/bin/MIOpenCKGroupedConv_gfx1151.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-runtime-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "rocm/bin/MIOpenCKGroupedConv_gfx1151.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-heap-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "rocm/bin/MIOpenCKGroupedConv_gfx1151.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-environment-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "rocm/bin/MIOpenCKGroupedConv_gfx1151.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-string-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "rocm/bin/MIOpenCKGroupedConv_gfx1151.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-convert-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "rocm/bin/MIOpenCKGroupedConv_gfx1151.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-math-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "rocm/bin/MIOpenCKGroupedConv_gfx1100.dll",
+      "machine": "0x8664",
+      "import": "MIOpen.dll",
+      "kind": "normal",
+      "resolved": "E:\\BlogArticle\\ROCmArticle\\.tools\\portable-final-extracted\\ROCm-DeviceValidation-Win64\\rocm\\bin\\MIOpen.dll"
+    },
+    {
+      "importer": "rocm/bin/MIOpenCKGroupedConv_gfx1100.dll",
+      "machine": "0x8664",
+      "import": "amdhip64_7.dll",
+      "kind": "normal",
+      "resolved": "E:\\BlogArticle\\ROCmArticle\\.tools\\portable-final-extracted\\ROCm-DeviceValidation-Win64\\rocm\\bin\\amdhip64_7.dll"
+    },
+    {
+      "importer": "rocm/bin/MIOpenCKGroupedConv_gfx1100.dll",
+      "machine": "0x8664",
+      "import": "MSVCP140.dll",
+      "kind": "normal",
+      "resolved": "E:\\BlogArticle\\ROCmArticle\\.tools\\portable-final-extracted\\ROCm-DeviceValidation-Win64\\rocm\\bin\\MSVCP140.dll"
+    },
+    {
+      "importer": "rocm/bin/MIOpenCKGroupedConv_gfx1100.dll",
+      "machine": "0x8664",
+      "import": "KERNEL32.dll",
+      "kind": "normal",
+      "resolved": "C:\\WINDOWS\\System32\\KERNEL32.dll"
+    },
+    {
+      "importer": "rocm/bin/MIOpenCKGroupedConv_gfx1100.dll",
+      "machine": "0x8664",
+      "import": "VCRUNTIME140.dll",
+      "kind": "normal",
+      "resolved": "E:\\BlogArticle\\ROCmArticle\\.tools\\portable-final-extracted\\ROCm-DeviceValidation-Win64\\rocm\\bin\\VCRUNTIME140.dll"
+    },
+    {
+      "importer": "rocm/bin/MIOpenCKGroupedConv_gfx1100.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-stdio-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "rocm/bin/MIOpenCKGroupedConv_gfx1100.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-runtime-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "rocm/bin/MIOpenCKGroupedConv_gfx1100.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-heap-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "rocm/bin/MIOpenCKGroupedConv_gfx1100.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-environment-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "rocm/bin/MIOpenCKGroupedConv_gfx1100.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-string-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "rocm/bin/MIOpenCKGroupedConv_gfx1100.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-convert-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "rocm/bin/MIOpenCKGroupedConv_gfx1100.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-math-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "rocm/bin/hipsparse.dll",
+      "machine": "0x8664",
+      "import": "rocsparse.dll",
+      "kind": "normal",
+      "resolved": "E:\\BlogArticle\\ROCmArticle\\.tools\\portable-final-extracted\\ROCm-DeviceValidation-Win64\\rocm\\bin\\rocsparse.dll"
+    },
+    {
+      "importer": "rocm/bin/hipsparse.dll",
+      "machine": "0x8664",
+      "import": "amdhip64_7.dll",
+      "kind": "normal",
+      "resolved": "E:\\BlogArticle\\ROCmArticle\\.tools\\portable-final-extracted\\ROCm-DeviceValidation-Win64\\rocm\\bin\\amdhip64_7.dll"
+    },
+    {
+      "importer": "rocm/bin/hipsparse.dll",
+      "machine": "0x8664",
+      "import": "MSVCP140.dll",
+      "kind": "normal",
+      "resolved": "E:\\BlogArticle\\ROCmArticle\\.tools\\portable-final-extracted\\ROCm-DeviceValidation-Win64\\rocm\\bin\\MSVCP140.dll"
+    },
+    {
+      "importer": "rocm/bin/hipsparse.dll",
+      "machine": "0x8664",
+      "import": "KERNEL32.dll",
+      "kind": "normal",
+      "resolved": "C:\\WINDOWS\\System32\\KERNEL32.dll"
+    },
+    {
+      "importer": "rocm/bin/hipsparse.dll",
+      "machine": "0x8664",
+      "import": "VCRUNTIME140.dll",
+      "kind": "normal",
+      "resolved": "E:\\BlogArticle\\ROCmArticle\\.tools\\portable-final-extracted\\ROCm-DeviceValidation-Win64\\rocm\\bin\\VCRUNTIME140.dll"
+    },
+    {
+      "importer": "rocm/bin/hipsparse.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-stdio-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "rocm/bin/hipsparse.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-runtime-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "rocm/bin/hipsparse.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-heap-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "rocm/bin/hipsolver.dll",
+      "machine": "0x8664",
+      "import": "rocsolver.dll",
+      "kind": "normal",
+      "resolved": "E:\\BlogArticle\\ROCmArticle\\.tools\\portable-final-extracted\\ROCm-DeviceValidation-Win64\\rocm\\bin\\rocsolver.dll"
+    },
+    {
+      "importer": "rocm/bin/hipsolver.dll",
+      "machine": "0x8664",
+      "import": "rocblas.dll",
+      "kind": "normal",
+      "resolved": "E:\\BlogArticle\\ROCmArticle\\.tools\\portable-final-extracted\\ROCm-DeviceValidation-Win64\\rocm\\bin\\rocblas.dll"
+    },
+    {
+      "importer": "rocm/bin/hipsolver.dll",
+      "machine": "0x8664",
+      "import": "amdhip64_7.dll",
+      "kind": "normal",
+      "resolved": "E:\\BlogArticle\\ROCmArticle\\.tools\\portable-final-extracted\\ROCm-DeviceValidation-Win64\\rocm\\bin\\amdhip64_7.dll"
+    },
+    {
+      "importer": "rocm/bin/hipsolver.dll",
+      "machine": "0x8664",
+      "import": "KERNEL32.dll",
+      "kind": "normal",
+      "resolved": "C:\\WINDOWS\\System32\\KERNEL32.dll"
+    },
+    {
+      "importer": "rocm/bin/hipsolver.dll",
+      "machine": "0x8664",
+      "import": "MSVCP140.dll",
+      "kind": "normal",
+      "resolved": "E:\\BlogArticle\\ROCmArticle\\.tools\\portable-final-extracted\\ROCm-DeviceValidation-Win64\\rocm\\bin\\MSVCP140.dll"
+    },
+    {
+      "importer": "rocm/bin/hipsolver.dll",
+      "machine": "0x8664",
+      "import": "VCRUNTIME140.dll",
+      "kind": "normal",
+      "resolved": "E:\\BlogArticle\\ROCmArticle\\.tools\\portable-final-extracted\\ROCm-DeviceValidation-Win64\\rocm\\bin\\VCRUNTIME140.dll"
+    },
+    {
+      "importer": "rocm/bin/hipsolver.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-math-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "rocm/bin/hipsolver.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-stdio-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "rocm/bin/hipsolver.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-runtime-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "rocm/bin/hipsolver.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-convert-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "rocm/bin/hipsolver.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-heap-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "rocm/bin/hipsolver.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-environment-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "rocm/bin/hiprtc-builtins0716.dll",
+      "machine": "0x8664",
+      "import": "KERNEL32.dll",
+      "kind": "normal",
+      "resolved": "C:\\WINDOWS\\System32\\KERNEL32.dll"
+    },
+    {
+      "importer": "rocm/bin/hiprand.dll",
+      "machine": "0x8664",
+      "import": "rocrand.dll",
+      "kind": "normal",
+      "resolved": "E:\\BlogArticle\\ROCmArticle\\.tools\\portable-final-extracted\\ROCm-DeviceValidation-Win64\\rocm\\bin\\rocrand.dll"
+    },
+    {
+      "importer": "rocm/bin/hiprand.dll",
+      "machine": "0x8664",
+      "import": "KERNEL32.dll",
+      "kind": "normal",
+      "resolved": "C:\\WINDOWS\\System32\\KERNEL32.dll"
+    },
+    {
+      "importer": "rocm/bin/hiprand.dll",
+      "machine": "0x8664",
+      "import": "VCRUNTIME140.dll",
+      "kind": "normal",
+      "resolved": "E:\\BlogArticle\\ROCmArticle\\.tools\\portable-final-extracted\\ROCm-DeviceValidation-Win64\\rocm\\bin\\VCRUNTIME140.dll"
+    },
+    {
+      "importer": "rocm/bin/hiprand.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-runtime-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "rocm/bin/hiprand.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-heap-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "rocm/bin/hipfftw.dll",
+      "machine": "0x8664",
+      "import": "rocfft.dll",
+      "kind": "normal",
+      "resolved": "E:\\BlogArticle\\ROCmArticle\\.tools\\portable-final-extracted\\ROCm-DeviceValidation-Win64\\rocm\\bin\\rocfft.dll"
+    },
+    {
+      "importer": "rocm/bin/hipfftw.dll",
+      "machine": "0x8664",
+      "import": "amdhip64_7.dll",
+      "kind": "normal",
+      "resolved": "E:\\BlogArticle\\ROCmArticle\\.tools\\portable-final-extracted\\ROCm-DeviceValidation-Win64\\rocm\\bin\\amdhip64_7.dll"
+    },
+    {
+      "importer": "rocm/bin/hipfftw.dll",
+      "machine": "0x8664",
+      "import": "KERNEL32.dll",
+      "kind": "normal",
+      "resolved": "C:\\WINDOWS\\System32\\KERNEL32.dll"
+    },
+    {
+      "importer": "rocm/bin/hipfftw.dll",
+      "machine": "0x8664",
+      "import": "MSVCP140.dll",
+      "kind": "normal",
+      "resolved": "E:\\BlogArticle\\ROCmArticle\\.tools\\portable-final-extracted\\ROCm-DeviceValidation-Win64\\rocm\\bin\\MSVCP140.dll"
+    },
+    {
+      "importer": "rocm/bin/hipfftw.dll",
+      "machine": "0x8664",
+      "import": "VCRUNTIME140.dll",
+      "kind": "normal",
+      "resolved": "E:\\BlogArticle\\ROCmArticle\\.tools\\portable-final-extracted\\ROCm-DeviceValidation-Win64\\rocm\\bin\\VCRUNTIME140.dll"
+    },
+    {
+      "importer": "rocm/bin/hipfftw.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-heap-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "rocm/bin/hipfftw.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-runtime-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "rocm/bin/hipfftw.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-convert-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "rocm/bin/hipfftw.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-math-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "rocm/bin/hipfftw.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-string-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "rocm/bin/hipfft.dll",
+      "machine": "0x8664",
+      "import": "rocfft.dll",
+      "kind": "normal",
+      "resolved": "E:\\BlogArticle\\ROCmArticle\\.tools\\portable-final-extracted\\ROCm-DeviceValidation-Win64\\rocm\\bin\\rocfft.dll"
+    },
+    {
+      "importer": "rocm/bin/hipfft.dll",
+      "machine": "0x8664",
+      "import": "amdhip64_7.dll",
+      "kind": "normal",
+      "resolved": "E:\\BlogArticle\\ROCmArticle\\.tools\\portable-final-extracted\\ROCm-DeviceValidation-Win64\\rocm\\bin\\amdhip64_7.dll"
+    },
+    {
+      "importer": "rocm/bin/hipfft.dll",
+      "machine": "0x8664",
+      "import": "KERNEL32.dll",
+      "kind": "normal",
+      "resolved": "C:\\WINDOWS\\System32\\KERNEL32.dll"
+    },
+    {
+      "importer": "rocm/bin/hipfft.dll",
+      "machine": "0x8664",
+      "import": "MSVCP140.dll",
+      "kind": "normal",
+      "resolved": "E:\\BlogArticle\\ROCmArticle\\.tools\\portable-final-extracted\\ROCm-DeviceValidation-Win64\\rocm\\bin\\MSVCP140.dll"
+    },
+    {
+      "importer": "rocm/bin/hipfft.dll",
+      "machine": "0x8664",
+      "import": "VCRUNTIME140.dll",
+      "kind": "normal",
+      "resolved": "E:\\BlogArticle\\ROCmArticle\\.tools\\portable-final-extracted\\ROCm-DeviceValidation-Win64\\rocm\\bin\\VCRUNTIME140.dll"
+    },
+    {
+      "importer": "rocm/bin/hipfft.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-runtime-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "rocm/bin/hipfft.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-environment-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "rocm/bin/hipfft.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-convert-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "rocm/bin/hipfft.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-heap-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "rocm/bin/hipfft.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-string-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "rocm/bin/hipdnn_backend.dll",
+      "machine": "0x8664",
+      "import": "KERNEL32.dll",
+      "kind": "normal",
+      "resolved": "C:\\WINDOWS\\System32\\KERNEL32.dll"
+    },
+    {
+      "importer": "rocm/bin/hipdnn_backend.dll",
+      "machine": "0x8664",
+      "import": "MSVCP140.dll",
+      "kind": "normal",
+      "resolved": "E:\\BlogArticle\\ROCmArticle\\.tools\\portable-final-extracted\\ROCm-DeviceValidation-Win64\\rocm\\bin\\MSVCP140.dll"
+    },
+    {
+      "importer": "rocm/bin/hipdnn_backend.dll",
+      "machine": "0x8664",
+      "import": "amdhip64_7.dll",
+      "kind": "normal",
+      "resolved": "E:\\BlogArticle\\ROCmArticle\\.tools\\portable-final-extracted\\ROCm-DeviceValidation-Win64\\rocm\\bin\\amdhip64_7.dll"
+    },
+    {
+      "importer": "rocm/bin/hipdnn_backend.dll",
+      "machine": "0x8664",
+      "import": "VCRUNTIME140.dll",
+      "kind": "normal",
+      "resolved": "E:\\BlogArticle\\ROCmArticle\\.tools\\portable-final-extracted\\ROCm-DeviceValidation-Win64\\rocm\\bin\\VCRUNTIME140.dll"
+    },
+    {
+      "importer": "rocm/bin/hipdnn_backend.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-locale-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "rocm/bin/hipdnn_backend.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-stdio-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "rocm/bin/hipdnn_backend.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-runtime-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "rocm/bin/hipdnn_backend.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-math-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "rocm/bin/hipdnn_backend.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-time-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "rocm/bin/hipdnn_backend.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-filesystem-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "rocm/bin/hipdnn_backend.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-heap-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "rocm/bin/hipdnn_backend.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-string-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "rocm/bin/hipdnn_backend.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-utility-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "rocm/bin/hipdnn_backend.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-convert-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "rocm/bin/hipblas.dll",
+      "machine": "0x8664",
+      "import": "rocsolver.dll",
+      "kind": "normal",
+      "resolved": "E:\\BlogArticle\\ROCmArticle\\.tools\\portable-final-extracted\\ROCm-DeviceValidation-Win64\\rocm\\bin\\rocsolver.dll"
+    },
+    {
+      "importer": "rocm/bin/hipblas.dll",
+      "machine": "0x8664",
+      "import": "rocblas.dll",
+      "kind": "normal",
+      "resolved": "E:\\BlogArticle\\ROCmArticle\\.tools\\portable-final-extracted\\ROCm-DeviceValidation-Win64\\rocm\\bin\\rocblas.dll"
+    },
+    {
+      "importer": "rocm/bin/hipblas.dll",
+      "machine": "0x8664",
+      "import": "MSVCP140.dll",
+      "kind": "normal",
+      "resolved": "E:\\BlogArticle\\ROCmArticle\\.tools\\portable-final-extracted\\ROCm-DeviceValidation-Win64\\rocm\\bin\\MSVCP140.dll"
+    },
+    {
+      "importer": "rocm/bin/hipblas.dll",
+      "machine": "0x8664",
+      "import": "KERNEL32.dll",
+      "kind": "normal",
+      "resolved": "C:\\WINDOWS\\System32\\KERNEL32.dll"
+    },
+    {
+      "importer": "rocm/bin/hipblas.dll",
+      "machine": "0x8664",
+      "import": "VCRUNTIME140.dll",
+      "kind": "normal",
+      "resolved": "E:\\BlogArticle\\ROCmArticle\\.tools\\portable-final-extracted\\ROCm-DeviceValidation-Win64\\rocm\\bin\\VCRUNTIME140.dll"
+    },
+    {
+      "importer": "rocm/bin/hipblas.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-heap-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "rocm/bin/hipblas.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-runtime-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "rocm/bin/concrt140.dll",
+      "machine": "0x8664",
+      "import": "MSVCP140.dll",
+      "kind": "normal",
+      "resolved": "E:\\BlogArticle\\ROCmArticle\\.tools\\portable-final-extracted\\ROCm-DeviceValidation-Win64\\rocm\\bin\\MSVCP140.dll"
+    },
+    {
+      "importer": "rocm/bin/concrt140.dll",
+      "machine": "0x8664",
+      "import": "VCRUNTIME140_1.dll",
+      "kind": "normal",
+      "resolved": "E:\\BlogArticle\\ROCmArticle\\.tools\\portable-final-extracted\\ROCm-DeviceValidation-Win64\\rocm\\bin\\VCRUNTIME140_1.dll"
+    },
+    {
+      "importer": "rocm/bin/concrt140.dll",
+      "machine": "0x8664",
+      "import": "VCRUNTIME140.dll",
+      "kind": "normal",
+      "resolved": "E:\\BlogArticle\\ROCmArticle\\.tools\\portable-final-extracted\\ROCm-DeviceValidation-Win64\\rocm\\bin\\VCRUNTIME140.dll"
+    },
+    {
+      "importer": "rocm/bin/concrt140.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-heap-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "rocm/bin/concrt140.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-math-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "rocm/bin/concrt140.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-runtime-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "rocm/bin/concrt140.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-string-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "rocm/bin/concrt140.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-stdio-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "rocm/bin/concrt140.dll",
+      "machine": "0x8664",
+      "import": "KERNEL32.dll",
+      "kind": "normal",
+      "resolved": "C:\\WINDOWS\\System32\\KERNEL32.dll"
+    },
+    {
+      "importer": "rocm/bin/cltrace.dll",
+      "machine": "0x8664",
+      "import": "KERNEL32.dll",
+      "kind": "normal",
+      "resolved": "C:\\WINDOWS\\System32\\KERNEL32.dll"
+    },
+    {
+      "importer": "rocm/bin/amdocl64.dll",
+      "machine": "0x8664",
+      "import": "SETUPAPI.dll",
+      "kind": "normal",
+      "resolved": "C:\\WINDOWS\\System32\\SETUPAPI.dll"
+    },
+    {
+      "importer": "rocm/bin/amdocl64.dll",
+      "machine": "0x8664",
+      "import": "KERNEL32.dll",
+      "kind": "normal",
+      "resolved": "C:\\WINDOWS\\System32\\KERNEL32.dll"
+    },
+    {
+      "importer": "rocm/bin/amdocl64.dll",
+      "machine": "0x8664",
+      "import": "USER32.dll",
+      "kind": "normal",
+      "resolved": "C:\\WINDOWS\\System32\\USER32.dll"
+    },
+    {
+      "importer": "rocm/bin/amdocl64.dll",
+      "machine": "0x8664",
+      "import": "GDI32.dll",
+      "kind": "normal",
+      "resolved": "C:\\WINDOWS\\System32\\GDI32.dll"
+    },
+    {
+      "importer": "rocm/bin/amdocl64.dll",
+      "machine": "0x8664",
+      "import": "ADVAPI32.dll",
+      "kind": "normal",
+      "resolved": "C:\\WINDOWS\\System32\\ADVAPI32.dll"
+    },
+    {
+      "importer": "native/vcruntime140_threads.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-runtime-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "native/vcruntime140_threads.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-heap-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "native/vcruntime140_threads.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-time-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "native/vcruntime140_threads.dll",
+      "machine": "0x8664",
+      "import": "VCRUNTIME140.dll",
+      "kind": "normal",
+      "resolved": "E:\\BlogArticle\\ROCmArticle\\.tools\\portable-final-extracted\\ROCm-DeviceValidation-Win64\\native\\VCRUNTIME140.dll"
+    },
+    {
+      "importer": "native/vcruntime140_threads.dll",
+      "machine": "0x8664",
+      "import": "KERNEL32.dll",
+      "kind": "normal",
+      "resolved": "C:\\WINDOWS\\System32\\KERNEL32.dll"
+    },
+    {
+      "importer": "native/vccorlib140.dll",
+      "machine": "0x8664",
+      "import": "KERNEL32.dll",
+      "kind": "normal",
+      "resolved": "C:\\WINDOWS\\System32\\KERNEL32.dll"
+    },
+    {
+      "importer": "native/vccorlib140.dll",
+      "machine": "0x8664",
+      "import": "VCRUNTIME140_1.dll",
+      "kind": "normal",
+      "resolved": "E:\\BlogArticle\\ROCmArticle\\.tools\\portable-final-extracted\\ROCm-DeviceValidation-Win64\\native\\VCRUNTIME140_1.dll"
+    },
+    {
+      "importer": "native/vccorlib140.dll",
+      "machine": "0x8664",
+      "import": "VCRUNTIME140.dll",
+      "kind": "normal",
+      "resolved": "E:\\BlogArticle\\ROCmArticle\\.tools\\portable-final-extracted\\ROCm-DeviceValidation-Win64\\native\\VCRUNTIME140.dll"
+    },
+    {
+      "importer": "native/vccorlib140.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-stdio-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "native/vccorlib140.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-heap-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "native/vccorlib140.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-string-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "native/vccorlib140.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-runtime-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "native/vccorlib140.dll",
+      "machine": "0x8664",
+      "import": "MSVCP140.dll",
+      "kind": "normal",
+      "resolved": "E:\\BlogArticle\\ROCmArticle\\.tools\\portable-final-extracted\\ROCm-DeviceValidation-Win64\\native\\MSVCP140.dll"
+    },
+    {
+      "importer": "native/vccorlib140.dll",
+      "machine": "0x8664",
+      "import": "ole32.dll",
+      "kind": "normal",
+      "resolved": "C:\\WINDOWS\\System32\\ole32.dll"
+    },
+    {
+      "importer": "native/vccorlib140.dll",
+      "machine": "0x8664",
+      "import": "OLEAUT32.dll",
+      "kind": "normal",
+      "resolved": "C:\\WINDOWS\\System32\\OLEAUT32.dll"
+    },
+    {
+      "importer": "native/vccorlib140.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-core-winrt-string-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "native/vccorlib140.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-core-winrt-error-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "native/vccorlib140.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-core-winrt-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "native/vccorlib140.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-math-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "native/msvcp140_codecvt_ids.dll",
+      "machine": "0x8664",
+      "import": "VCRUNTIME140.dll",
+      "kind": "normal",
+      "resolved": "E:\\BlogArticle\\ROCmArticle\\.tools\\portable-final-extracted\\ROCm-DeviceValidation-Win64\\native\\VCRUNTIME140.dll"
+    },
+    {
+      "importer": "native/msvcp140_codecvt_ids.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-runtime-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "native/msvcp140_codecvt_ids.dll",
+      "machine": "0x8664",
+      "import": "KERNEL32.dll",
+      "kind": "normal",
+      "resolved": "C:\\WINDOWS\\System32\\KERNEL32.dll"
+    },
+    {
+      "importer": "native/msvcp140_2.dll",
+      "machine": "0x8664",
+      "import": "MSVCP140.dll",
+      "kind": "normal",
+      "resolved": "E:\\BlogArticle\\ROCmArticle\\.tools\\portable-final-extracted\\ROCm-DeviceValidation-Win64\\native\\MSVCP140.dll"
+    },
+    {
+      "importer": "native/msvcp140_2.dll",
+      "machine": "0x8664",
+      "import": "VCRUNTIME140.dll",
+      "kind": "normal",
+      "resolved": "E:\\BlogArticle\\ROCmArticle\\.tools\\portable-final-extracted\\ROCm-DeviceValidation-Win64\\native\\VCRUNTIME140.dll"
+    },
+    {
+      "importer": "native/msvcp140_2.dll",
+      "machine": "0x8664",
+      "import": "VCRUNTIME140_1.dll",
+      "kind": "normal",
+      "resolved": "E:\\BlogArticle\\ROCmArticle\\.tools\\portable-final-extracted\\ROCm-DeviceValidation-Win64\\native\\VCRUNTIME140_1.dll"
+    },
+    {
+      "importer": "native/msvcp140_2.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-runtime-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "native/msvcp140_2.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-math-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "native/msvcp140_2.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-heap-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "native/msvcp140_2.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-stdio-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "native/msvcp140_2.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-string-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "native/msvcp140_2.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-locale-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "native/msvcp140_2.dll",
+      "machine": "0x8664",
+      "import": "KERNEL32.dll",
+      "kind": "normal",
+      "resolved": "C:\\WINDOWS\\System32\\KERNEL32.dll"
+    },
+    {
+      "importer": "native/migraphx_ref.dll",
+      "machine": "0x8664",
+      "import": "migraphx.dll",
+      "kind": "normal",
+      "resolved": "E:\\BlogArticle\\ROCmArticle\\.tools\\portable-final-extracted\\ROCm-DeviceValidation-Win64\\native\\migraphx.dll"
+    },
+    {
+      "importer": "native/migraphx_ref.dll",
+      "machine": "0x8664",
+      "import": "MSVCP140.dll",
+      "kind": "normal",
+      "resolved": "E:\\BlogArticle\\ROCmArticle\\.tools\\portable-final-extracted\\ROCm-DeviceValidation-Win64\\native\\MSVCP140.dll"
+    },
+    {
+      "importer": "native/migraphx_ref.dll",
+      "machine": "0x8664",
+      "import": "MSVCP140_ATOMIC_WAIT.dll",
+      "kind": "normal",
+      "resolved": "E:\\BlogArticle\\ROCmArticle\\.tools\\portable-final-extracted\\ROCm-DeviceValidation-Win64\\native\\MSVCP140_ATOMIC_WAIT.dll"
+    },
+    {
+      "importer": "native/migraphx_ref.dll",
+      "machine": "0x8664",
+      "import": "KERNEL32.dll",
+      "kind": "normal",
+      "resolved": "C:\\WINDOWS\\System32\\KERNEL32.dll"
+    },
+    {
+      "importer": "native/migraphx_ref.dll",
+      "machine": "0x8664",
+      "import": "VCRUNTIME140.dll",
+      "kind": "normal",
+      "resolved": "E:\\BlogArticle\\ROCmArticle\\.tools\\portable-final-extracted\\ROCm-DeviceValidation-Win64\\native\\VCRUNTIME140.dll"
+    },
+    {
+      "importer": "native/migraphx_ref.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-runtime-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "native/migraphx_ref.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-string-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "native/migraphx_ref.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-heap-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "native/migraphx_ref.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-math-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "native/migraphx_onnx.dll",
+      "machine": "0x8664",
+      "import": "migraphx.dll",
+      "kind": "normal",
+      "resolved": "E:\\BlogArticle\\ROCmArticle\\.tools\\portable-final-extracted\\ROCm-DeviceValidation-Win64\\native\\migraphx.dll"
+    },
+    {
+      "importer": "native/migraphx_onnx.dll",
+      "machine": "0x8664",
+      "import": "MSVCP140.dll",
+      "kind": "normal",
+      "resolved": "E:\\BlogArticle\\ROCmArticle\\.tools\\portable-final-extracted\\ROCm-DeviceValidation-Win64\\native\\MSVCP140.dll"
+    },
+    {
+      "importer": "native/migraphx_onnx.dll",
+      "machine": "0x8664",
+      "import": "KERNEL32.dll",
+      "kind": "normal",
+      "resolved": "C:\\WINDOWS\\System32\\KERNEL32.dll"
+    },
+    {
+      "importer": "native/migraphx_onnx.dll",
+      "machine": "0x8664",
+      "import": "dbghelp.dll",
+      "kind": "normal",
+      "resolved": "C:\\WINDOWS\\System32\\dbghelp.dll"
+    },
+    {
+      "importer": "native/migraphx_onnx.dll",
+      "machine": "0x8664",
+      "import": "VCRUNTIME140.dll",
+      "kind": "normal",
+      "resolved": "E:\\BlogArticle\\ROCmArticle\\.tools\\portable-final-extracted\\ROCm-DeviceValidation-Win64\\native\\VCRUNTIME140.dll"
+    },
+    {
+      "importer": "native/migraphx_onnx.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-locale-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "native/migraphx_onnx.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-stdio-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "native/migraphx_onnx.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-math-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "native/migraphx_onnx.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-environment-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "native/migraphx_onnx.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-runtime-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "native/migraphx_onnx.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-filesystem-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "native/migraphx_onnx.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-heap-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "native/migraphx_onnx.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-string-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "native/migraphx_onnx.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-convert-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "native/migraphx_c.dll",
+      "machine": "0x8664",
+      "import": "migraphx_onnx.dll",
+      "kind": "normal",
+      "resolved": "E:\\BlogArticle\\ROCmArticle\\.tools\\portable-final-extracted\\ROCm-DeviceValidation-Win64\\native\\migraphx_onnx.dll"
+    },
+    {
+      "importer": "native/migraphx_c.dll",
+      "machine": "0x8664",
+      "import": "migraphx.dll",
+      "kind": "normal",
+      "resolved": "E:\\BlogArticle\\ROCmArticle\\.tools\\portable-final-extracted\\ROCm-DeviceValidation-Win64\\native\\migraphx.dll"
+    },
+    {
+      "importer": "native/migraphx_c.dll",
+      "machine": "0x8664",
+      "import": "MSVCP140.dll",
+      "kind": "normal",
+      "resolved": "E:\\BlogArticle\\ROCmArticle\\.tools\\portable-final-extracted\\ROCm-DeviceValidation-Win64\\native\\MSVCP140.dll"
+    },
+    {
+      "importer": "native/migraphx_c.dll",
+      "machine": "0x8664",
+      "import": "KERNEL32.dll",
+      "kind": "normal",
+      "resolved": "C:\\WINDOWS\\System32\\KERNEL32.dll"
+    },
+    {
+      "importer": "native/migraphx_c.dll",
+      "machine": "0x8664",
+      "import": "VCRUNTIME140.dll",
+      "kind": "normal",
+      "resolved": "E:\\BlogArticle\\ROCmArticle\\.tools\\portable-final-extracted\\ROCm-DeviceValidation-Win64\\native\\VCRUNTIME140.dll"
+    },
+    {
+      "importer": "native/migraphx_c.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-stdio-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "native/migraphx_c.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-math-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "native/migraphx_c.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-heap-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "native/migraphx_c.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-runtime-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "native/migraphx_c.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-string-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "native/concrt140.dll",
+      "machine": "0x8664",
+      "import": "MSVCP140.dll",
+      "kind": "normal",
+      "resolved": "E:\\BlogArticle\\ROCmArticle\\.tools\\portable-final-extracted\\ROCm-DeviceValidation-Win64\\native\\MSVCP140.dll"
+    },
+    {
+      "importer": "native/concrt140.dll",
+      "machine": "0x8664",
+      "import": "VCRUNTIME140_1.dll",
+      "kind": "normal",
+      "resolved": "E:\\BlogArticle\\ROCmArticle\\.tools\\portable-final-extracted\\ROCm-DeviceValidation-Win64\\native\\VCRUNTIME140_1.dll"
+    },
+    {
+      "importer": "native/concrt140.dll",
+      "machine": "0x8664",
+      "import": "VCRUNTIME140.dll",
+      "kind": "normal",
+      "resolved": "E:\\BlogArticle\\ROCmArticle\\.tools\\portable-final-extracted\\ROCm-DeviceValidation-Win64\\native\\VCRUNTIME140.dll"
+    },
+    {
+      "importer": "native/concrt140.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-heap-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "native/concrt140.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-math-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "native/concrt140.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-runtime-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "native/concrt140.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-string-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "native/concrt140.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-stdio-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "native/concrt140.dll",
+      "machine": "0x8664",
+      "import": "KERNEL32.dll",
+      "kind": "normal",
+      "resolved": "C:\\WINDOWS\\System32\\KERNEL32.dll"
+    },
+    {
+      "importer": "app/WindowsBase.dll",
+      "machine": "0x14c",
+      "import": "mscoree.dll",
+      "kind": "normal",
+      "resolved": "C:\\WINDOWS\\System32\\mscoree.dll"
+    },
+    {
+      "importer": "app/vcruntime140_threads.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-runtime-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "app/vcruntime140_threads.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-heap-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "app/vcruntime140_threads.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-time-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "app/vcruntime140_threads.dll",
+      "machine": "0x8664",
+      "import": "VCRUNTIME140.dll",
+      "kind": "normal",
+      "resolved": "E:\\BlogArticle\\ROCmArticle\\.tools\\portable-final-extracted\\ROCm-DeviceValidation-Win64\\app\\VCRUNTIME140.dll"
+    },
+    {
+      "importer": "app/vcruntime140_threads.dll",
+      "machine": "0x8664",
+      "import": "KERNEL32.dll",
+      "kind": "normal",
+      "resolved": "C:\\WINDOWS\\System32\\KERNEL32.dll"
+    },
+    {
+      "importer": "app/vccorlib140.dll",
+      "machine": "0x8664",
+      "import": "KERNEL32.dll",
+      "kind": "normal",
+      "resolved": "C:\\WINDOWS\\System32\\KERNEL32.dll"
+    },
+    {
+      "importer": "app/vccorlib140.dll",
+      "machine": "0x8664",
+      "import": "VCRUNTIME140_1.dll",
+      "kind": "normal",
+      "resolved": "E:\\BlogArticle\\ROCmArticle\\.tools\\portable-final-extracted\\ROCm-DeviceValidation-Win64\\app\\VCRUNTIME140_1.dll"
+    },
+    {
+      "importer": "app/vccorlib140.dll",
+      "machine": "0x8664",
+      "import": "VCRUNTIME140.dll",
+      "kind": "normal",
+      "resolved": "E:\\BlogArticle\\ROCmArticle\\.tools\\portable-final-extracted\\ROCm-DeviceValidation-Win64\\app\\VCRUNTIME140.dll"
+    },
+    {
+      "importer": "app/vccorlib140.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-stdio-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "app/vccorlib140.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-heap-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "app/vccorlib140.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-string-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "app/vccorlib140.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-runtime-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "app/vccorlib140.dll",
+      "machine": "0x8664",
+      "import": "MSVCP140.dll",
+      "kind": "normal",
+      "resolved": "E:\\BlogArticle\\ROCmArticle\\.tools\\portable-final-extracted\\ROCm-DeviceValidation-Win64\\app\\MSVCP140.dll"
+    },
+    {
+      "importer": "app/vccorlib140.dll",
+      "machine": "0x8664",
+      "import": "ole32.dll",
+      "kind": "normal",
+      "resolved": "C:\\WINDOWS\\System32\\ole32.dll"
+    },
+    {
+      "importer": "app/vccorlib140.dll",
+      "machine": "0x8664",
+      "import": "OLEAUT32.dll",
+      "kind": "normal",
+      "resolved": "C:\\WINDOWS\\System32\\OLEAUT32.dll"
+    },
+    {
+      "importer": "app/vccorlib140.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-core-winrt-string-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "app/vccorlib140.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-core-winrt-error-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "app/vccorlib140.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-core-winrt-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "app/vccorlib140.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-math-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "app/System.Xml.XPath.dll",
+      "machine": "0x14c",
+      "import": "mscoree.dll",
+      "kind": "normal",
+      "resolved": "C:\\WINDOWS\\System32\\mscoree.dll"
+    },
+    {
+      "importer": "app/System.Xml.XmlSerializer.dll",
+      "machine": "0x14c",
+      "import": "mscoree.dll",
+      "kind": "normal",
+      "resolved": "C:\\WINDOWS\\System32\\mscoree.dll"
+    },
+    {
+      "importer": "app/System.Xml.XmlDocument.dll",
+      "machine": "0x14c",
+      "import": "mscoree.dll",
+      "kind": "normal",
+      "resolved": "C:\\WINDOWS\\System32\\mscoree.dll"
+    },
+    {
+      "importer": "app/System.Xml.XDocument.dll",
+      "machine": "0x14c",
+      "import": "mscoree.dll",
+      "kind": "normal",
+      "resolved": "C:\\WINDOWS\\System32\\mscoree.dll"
+    },
+    {
+      "importer": "app/System.Xml.Serialization.dll",
+      "machine": "0x14c",
+      "import": "mscoree.dll",
+      "kind": "normal",
+      "resolved": "C:\\WINDOWS\\System32\\mscoree.dll"
+    },
+    {
+      "importer": "app/System.Xml.ReaderWriter.dll",
+      "machine": "0x14c",
+      "import": "mscoree.dll",
+      "kind": "normal",
+      "resolved": "C:\\WINDOWS\\System32\\mscoree.dll"
+    },
+    {
+      "importer": "app/System.Xml.Linq.dll",
+      "machine": "0x14c",
+      "import": "mscoree.dll",
+      "kind": "normal",
+      "resolved": "C:\\WINDOWS\\System32\\mscoree.dll"
+    },
+    {
+      "importer": "app/System.Xml.dll",
+      "machine": "0x14c",
+      "import": "mscoree.dll",
+      "kind": "normal",
+      "resolved": "C:\\WINDOWS\\System32\\mscoree.dll"
+    },
+    {
+      "importer": "app/System.Windows.dll",
+      "machine": "0x14c",
+      "import": "mscoree.dll",
+      "kind": "normal",
+      "resolved": "C:\\WINDOWS\\System32\\mscoree.dll"
+    },
+    {
+      "importer": "app/System.Web.dll",
+      "machine": "0x14c",
+      "import": "mscoree.dll",
+      "kind": "normal",
+      "resolved": "C:\\WINDOWS\\System32\\mscoree.dll"
+    },
+    {
+      "importer": "app/System.ValueTuple.dll",
+      "machine": "0x14c",
+      "import": "mscoree.dll",
+      "kind": "normal",
+      "resolved": "C:\\WINDOWS\\System32\\mscoree.dll"
+    },
+    {
+      "importer": "app/System.Transactions.dll",
+      "machine": "0x14c",
+      "import": "mscoree.dll",
+      "kind": "normal",
+      "resolved": "C:\\WINDOWS\\System32\\mscoree.dll"
+    },
+    {
+      "importer": "app/System.Threading.Timer.dll",
+      "machine": "0x14c",
+      "import": "mscoree.dll",
+      "kind": "normal",
+      "resolved": "C:\\WINDOWS\\System32\\mscoree.dll"
+    },
+    {
+      "importer": "app/System.Threading.ThreadPool.dll",
+      "machine": "0x14c",
+      "import": "mscoree.dll",
+      "kind": "normal",
+      "resolved": "C:\\WINDOWS\\System32\\mscoree.dll"
+    },
+    {
+      "importer": "app/System.Threading.Thread.dll",
+      "machine": "0x14c",
+      "import": "mscoree.dll",
+      "kind": "normal",
+      "resolved": "C:\\WINDOWS\\System32\\mscoree.dll"
+    },
+    {
+      "importer": "app/System.Threading.Tasks.Extensions.dll",
+      "machine": "0x14c",
+      "import": "mscoree.dll",
+      "kind": "normal",
+      "resolved": "C:\\WINDOWS\\System32\\mscoree.dll"
+    },
+    {
+      "importer": "app/System.Threading.Tasks.dll",
+      "machine": "0x14c",
+      "import": "mscoree.dll",
+      "kind": "normal",
+      "resolved": "C:\\WINDOWS\\System32\\mscoree.dll"
+    },
+    {
+      "importer": "app/System.Threading.Overlapped.dll",
+      "machine": "0x14c",
+      "import": "mscoree.dll",
+      "kind": "normal",
+      "resolved": "C:\\WINDOWS\\System32\\mscoree.dll"
+    },
+    {
+      "importer": "app/System.Text.Encoding.Extensions.dll",
+      "machine": "0x14c",
+      "import": "mscoree.dll",
+      "kind": "normal",
+      "resolved": "C:\\WINDOWS\\System32\\mscoree.dll"
+    },
+    {
+      "importer": "app/System.Text.Encoding.dll",
+      "machine": "0x14c",
+      "import": "mscoree.dll",
+      "kind": "normal",
+      "resolved": "C:\\WINDOWS\\System32\\mscoree.dll"
+    },
+    {
+      "importer": "app/System.ServiceProcess.dll",
+      "machine": "0x14c",
+      "import": "mscoree.dll",
+      "kind": "normal",
+      "resolved": "C:\\WINDOWS\\System32\\mscoree.dll"
+    },
+    {
+      "importer": "app/System.ServiceModel.Web.dll",
+      "machine": "0x14c",
+      "import": "mscoree.dll",
+      "kind": "normal",
+      "resolved": "C:\\WINDOWS\\System32\\mscoree.dll"
+    },
+    {
+      "importer": "app/System.Security.SecureString.dll",
+      "machine": "0x14c",
+      "import": "mscoree.dll",
+      "kind": "normal",
+      "resolved": "C:\\WINDOWS\\System32\\mscoree.dll"
+    },
+    {
+      "importer": "app/System.Security.Principal.dll",
+      "machine": "0x14c",
+      "import": "mscoree.dll",
+      "kind": "normal",
+      "resolved": "C:\\WINDOWS\\System32\\mscoree.dll"
+    },
+    {
+      "importer": "app/System.Security.dll",
+      "machine": "0x14c",
+      "import": "mscoree.dll",
+      "kind": "normal",
+      "resolved": "C:\\WINDOWS\\System32\\mscoree.dll"
+    },
+    {
+      "importer": "app/System.Security.Cryptography.X509Certificates.dll",
+      "machine": "0x14c",
+      "import": "mscoree.dll",
+      "kind": "normal",
+      "resolved": "C:\\WINDOWS\\System32\\mscoree.dll"
+    },
+    {
+      "importer": "app/System.Security.Cryptography.Primitives.dll",
+      "machine": "0x14c",
+      "import": "mscoree.dll",
+      "kind": "normal",
+      "resolved": "C:\\WINDOWS\\System32\\mscoree.dll"
+    },
+    {
+      "importer": "app/System.Security.Cryptography.OpenSsl.dll",
+      "machine": "0x14c",
+      "import": "mscoree.dll",
+      "kind": "normal",
+      "resolved": "C:\\WINDOWS\\System32\\mscoree.dll"
+    },
+    {
+      "importer": "app/System.Security.Cryptography.Encoding.dll",
+      "machine": "0x14c",
+      "import": "mscoree.dll",
+      "kind": "normal",
+      "resolved": "C:\\WINDOWS\\System32\\mscoree.dll"
+    },
+    {
+      "importer": "app/System.Security.Cryptography.Csp.dll",
+      "machine": "0x14c",
+      "import": "mscoree.dll",
+      "kind": "normal",
+      "resolved": "C:\\WINDOWS\\System32\\mscoree.dll"
+    },
+    {
+      "importer": "app/System.Security.Cryptography.Cng.dll",
+      "machine": "0x14c",
+      "import": "mscoree.dll",
+      "kind": "normal",
+      "resolved": "C:\\WINDOWS\\System32\\mscoree.dll"
+    },
+    {
+      "importer": "app/System.Security.Cryptography.Algorithms.dll",
+      "machine": "0x14c",
+      "import": "mscoree.dll",
+      "kind": "normal",
+      "resolved": "C:\\WINDOWS\\System32\\mscoree.dll"
+    },
+    {
+      "importer": "app/System.Runtime.Serialization.Xml.dll",
+      "machine": "0x14c",
+      "import": "mscoree.dll",
+      "kind": "normal",
+      "resolved": "C:\\WINDOWS\\System32\\mscoree.dll"
+    },
+    {
+      "importer": "app/System.Runtime.Serialization.Json.dll",
+      "machine": "0x14c",
+      "import": "mscoree.dll",
+      "kind": "normal",
+      "resolved": "C:\\WINDOWS\\System32\\mscoree.dll"
+    },
+    {
+      "importer": "app/System.Runtime.Serialization.dll",
+      "machine": "0x14c",
+      "import": "mscoree.dll",
+      "kind": "normal",
+      "resolved": "C:\\WINDOWS\\System32\\mscoree.dll"
+    },
+    {
+      "importer": "app/System.Runtime.Loader.dll",
+      "machine": "0x14c",
+      "import": "mscoree.dll",
+      "kind": "normal",
+      "resolved": "C:\\WINDOWS\\System32\\mscoree.dll"
+    },
+    {
+      "importer": "app/System.Runtime.Intrinsics.dll",
+      "machine": "0x14c",
+      "import": "mscoree.dll",
+      "kind": "normal",
+      "resolved": "C:\\WINDOWS\\System32\\mscoree.dll"
+    },
+    {
+      "importer": "app/System.Runtime.InteropServices.RuntimeInformation.dll",
+      "machine": "0x14c",
+      "import": "mscoree.dll",
+      "kind": "normal",
+      "resolved": "C:\\WINDOWS\\System32\\mscoree.dll"
+    },
+    {
+      "importer": "app/System.Runtime.Handles.dll",
+      "machine": "0x14c",
+      "import": "mscoree.dll",
+      "kind": "normal",
+      "resolved": "C:\\WINDOWS\\System32\\mscoree.dll"
+    },
+    {
+      "importer": "app/System.Runtime.Extensions.dll",
+      "machine": "0x14c",
+      "import": "mscoree.dll",
+      "kind": "normal",
+      "resolved": "C:\\WINDOWS\\System32\\mscoree.dll"
+    },
+    {
+      "importer": "app/System.Runtime.dll",
+      "machine": "0x14c",
+      "import": "mscoree.dll",
+      "kind": "normal",
+      "resolved": "C:\\WINDOWS\\System32\\mscoree.dll"
+    },
+    {
+      "importer": "app/System.Runtime.CompilerServices.Unsafe.dll",
+      "machine": "0x14c",
+      "import": "mscoree.dll",
+      "kind": "normal",
+      "resolved": "C:\\WINDOWS\\System32\\mscoree.dll"
+    },
+    {
+      "importer": "app/System.Resources.ResourceManager.dll",
+      "machine": "0x14c",
+      "import": "mscoree.dll",
+      "kind": "normal",
+      "resolved": "C:\\WINDOWS\\System32\\mscoree.dll"
+    },
+    {
+      "importer": "app/System.Resources.Reader.dll",
+      "machine": "0x14c",
+      "import": "mscoree.dll",
+      "kind": "normal",
+      "resolved": "C:\\WINDOWS\\System32\\mscoree.dll"
+    },
+    {
+      "importer": "app/System.Reflection.Primitives.dll",
+      "machine": "0x14c",
+      "import": "mscoree.dll",
+      "kind": "normal",
+      "resolved": "C:\\WINDOWS\\System32\\mscoree.dll"
+    },
+    {
+      "importer": "app/System.Reflection.Extensions.dll",
+      "machine": "0x14c",
+      "import": "mscoree.dll",
+      "kind": "normal",
+      "resolved": "C:\\WINDOWS\\System32\\mscoree.dll"
+    },
+    {
+      "importer": "app/System.Reflection.Emit.Lightweight.dll",
+      "machine": "0x14c",
+      "import": "mscoree.dll",
+      "kind": "normal",
+      "resolved": "C:\\WINDOWS\\System32\\mscoree.dll"
+    },
+    {
+      "importer": "app/System.Reflection.Emit.ILGeneration.dll",
+      "machine": "0x14c",
+      "import": "mscoree.dll",
+      "kind": "normal",
+      "resolved": "C:\\WINDOWS\\System32\\mscoree.dll"
+    },
+    {
+      "importer": "app/System.Reflection.dll",
+      "machine": "0x14c",
+      "import": "mscoree.dll",
+      "kind": "normal",
+      "resolved": "C:\\WINDOWS\\System32\\mscoree.dll"
+    },
+    {
+      "importer": "app/System.Numerics.Vectors.dll",
+      "machine": "0x14c",
+      "import": "mscoree.dll",
+      "kind": "normal",
+      "resolved": "C:\\WINDOWS\\System32\\mscoree.dll"
+    },
+    {
+      "importer": "app/System.Numerics.Tensors.dll",
+      "machine": "0x14c",
+      "import": "mscoree.dll",
+      "kind": "normal",
+      "resolved": "C:\\WINDOWS\\System32\\mscoree.dll"
+    },
+    {
+      "importer": "app/System.Numerics.dll",
+      "machine": "0x14c",
+      "import": "mscoree.dll",
+      "kind": "normal",
+      "resolved": "C:\\WINDOWS\\System32\\mscoree.dll"
+    },
+    {
+      "importer": "app/System.Net.ServicePoint.dll",
+      "machine": "0x14c",
+      "import": "mscoree.dll",
+      "kind": "normal",
+      "resolved": "C:\\WINDOWS\\System32\\mscoree.dll"
+    },
+    {
+      "importer": "app/System.Net.dll",
+      "machine": "0x14c",
+      "import": "mscoree.dll",
+      "kind": "normal",
+      "resolved": "C:\\WINDOWS\\System32\\mscoree.dll"
+    },
+    {
+      "importer": "app/System.IO.UnmanagedMemoryStream.dll",
+      "machine": "0x14c",
+      "import": "mscoree.dll",
+      "kind": "normal",
+      "resolved": "C:\\WINDOWS\\System32\\mscoree.dll"
+    },
+    {
+      "importer": "app/System.IO.Pipes.AccessControl.dll",
+      "machine": "0x14c",
+      "import": "mscoree.dll",
+      "kind": "normal",
+      "resolved": "C:\\WINDOWS\\System32\\mscoree.dll"
+    },
+    {
+      "importer": "app/System.IO.FileSystem.Primitives.dll",
+      "machine": "0x14c",
+      "import": "mscoree.dll",
+      "kind": "normal",
+      "resolved": "C:\\WINDOWS\\System32\\mscoree.dll"
+    },
+    {
+      "importer": "app/System.IO.FileSystem.dll",
+      "machine": "0x14c",
+      "import": "mscoree.dll",
+      "kind": "normal",
+      "resolved": "C:\\WINDOWS\\System32\\mscoree.dll"
+    },
+    {
+      "importer": "app/System.IO.dll",
+      "machine": "0x14c",
+      "import": "mscoree.dll",
+      "kind": "normal",
+      "resolved": "C:\\WINDOWS\\System32\\mscoree.dll"
+    },
+    {
+      "importer": "app/System.IO.Compression.Native.dll",
+      "machine": "0x8664",
+      "import": "KERNEL32.dll",
+      "kind": "normal",
+      "resolved": "C:\\WINDOWS\\System32\\KERNEL32.dll"
+    },
+    {
+      "importer": "app/System.IO.Compression.Native.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-heap-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "app/System.IO.Compression.Native.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-runtime-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "app/System.IO.Compression.Native.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-string-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "app/System.IO.Compression.Native.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-math-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "app/System.IO.Compression.FileSystem.dll",
+      "machine": "0x14c",
+      "import": "mscoree.dll",
+      "kind": "normal",
+      "resolved": "C:\\WINDOWS\\System32\\mscoree.dll"
+    },
+    {
+      "importer": "app/System.Globalization.Extensions.dll",
+      "machine": "0x14c",
+      "import": "mscoree.dll",
+      "kind": "normal",
+      "resolved": "C:\\WINDOWS\\System32\\mscoree.dll"
+    },
+    {
+      "importer": "app/System.Globalization.dll",
+      "machine": "0x14c",
+      "import": "mscoree.dll",
+      "kind": "normal",
+      "resolved": "C:\\WINDOWS\\System32\\mscoree.dll"
+    },
+    {
+      "importer": "app/System.Globalization.Calendars.dll",
+      "machine": "0x14c",
+      "import": "mscoree.dll",
+      "kind": "normal",
+      "resolved": "C:\\WINDOWS\\System32\\mscoree.dll"
+    },
+    {
+      "importer": "app/System.Dynamic.Runtime.dll",
+      "machine": "0x14c",
+      "import": "mscoree.dll",
+      "kind": "normal",
+      "resolved": "C:\\WINDOWS\\System32\\mscoree.dll"
+    },
+    {
+      "importer": "app/System.Drawing.dll",
+      "machine": "0x14c",
+      "import": "mscoree.dll",
+      "kind": "normal",
+      "resolved": "C:\\WINDOWS\\System32\\mscoree.dll"
+    },
+    {
+      "importer": "app/System.dll",
+      "machine": "0x14c",
+      "import": "mscoree.dll",
+      "kind": "normal",
+      "resolved": "C:\\WINDOWS\\System32\\mscoree.dll"
+    },
+    {
+      "importer": "app/System.Diagnostics.Tracing.dll",
+      "machine": "0x14c",
+      "import": "mscoree.dll",
+      "kind": "normal",
+      "resolved": "C:\\WINDOWS\\System32\\mscoree.dll"
+    },
+    {
+      "importer": "app/System.Diagnostics.Tools.dll",
+      "machine": "0x14c",
+      "import": "mscoree.dll",
+      "kind": "normal",
+      "resolved": "C:\\WINDOWS\\System32\\mscoree.dll"
+    },
+    {
+      "importer": "app/System.Diagnostics.Debug.dll",
+      "machine": "0x14c",
+      "import": "mscoree.dll",
+      "kind": "normal",
+      "resolved": "C:\\WINDOWS\\System32\\mscoree.dll"
+    },
+    {
+      "importer": "app/System.Diagnostics.Contracts.dll",
+      "machine": "0x14c",
+      "import": "mscoree.dll",
+      "kind": "normal",
+      "resolved": "C:\\WINDOWS\\System32\\mscoree.dll"
+    },
+    {
+      "importer": "app/System.Data.dll",
+      "machine": "0x14c",
+      "import": "mscoree.dll",
+      "kind": "normal",
+      "resolved": "C:\\WINDOWS\\System32\\mscoree.dll"
+    },
+    {
+      "importer": "app/System.Data.DataSetExtensions.dll",
+      "machine": "0x14c",
+      "import": "mscoree.dll",
+      "kind": "normal",
+      "resolved": "C:\\WINDOWS\\System32\\mscoree.dll"
+    },
+    {
+      "importer": "app/System.Core.dll",
+      "machine": "0x14c",
+      "import": "mscoree.dll",
+      "kind": "normal",
+      "resolved": "C:\\WINDOWS\\System32\\mscoree.dll"
+    },
+    {
+      "importer": "app/System.Configuration.dll",
+      "machine": "0x14c",
+      "import": "mscoree.dll",
+      "kind": "normal",
+      "resolved": "C:\\WINDOWS\\System32\\mscoree.dll"
+    },
+    {
+      "importer": "app/System.ComponentModel.DataAnnotations.dll",
+      "machine": "0x14c",
+      "import": "mscoree.dll",
+      "kind": "normal",
+      "resolved": "C:\\WINDOWS\\System32\\mscoree.dll"
+    },
+    {
+      "importer": "app/System.Buffers.dll",
+      "machine": "0x14c",
+      "import": "mscoree.dll",
+      "kind": "normal",
+      "resolved": "C:\\WINDOWS\\System32\\mscoree.dll"
+    },
+    {
+      "importer": "app/System.AppContext.dll",
+      "machine": "0x14c",
+      "import": "mscoree.dll",
+      "kind": "normal",
+      "resolved": "C:\\WINDOWS\\System32\\mscoree.dll"
+    },
+    {
+      "importer": "app/StbImageWriteSharp.dll",
+      "machine": "0x14c",
+      "import": "mscoree.dll",
+      "kind": "normal",
+      "resolved": "C:\\WINDOWS\\System32\\mscoree.dll"
+    },
+    {
+      "importer": "app/StbImageSharp.dll",
+      "machine": "0x14c",
+      "import": "mscoree.dll",
+      "kind": "normal",
+      "resolved": "C:\\WINDOWS\\System32\\mscoree.dll"
+    },
+    {
+      "importer": "app/onnxruntime_providers_shared.dll",
+      "machine": "0x8664",
+      "import": "VCRUNTIME140.dll",
+      "kind": "normal",
+      "resolved": "E:\\BlogArticle\\ROCmArticle\\.tools\\portable-final-extracted\\ROCm-DeviceValidation-Win64\\app\\VCRUNTIME140.dll"
+    },
+    {
+      "importer": "app/onnxruntime_providers_shared.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-runtime-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "app/onnxruntime_providers_shared.dll",
+      "machine": "0x8664",
+      "import": "KERNEL32.dll",
+      "kind": "normal",
+      "resolved": "C:\\WINDOWS\\System32\\KERNEL32.dll"
+    },
+    {
+      "importer": "app/onnxruntime.dll",
+      "machine": "0x8664",
+      "import": "KERNEL32.dll",
+      "kind": "normal",
+      "resolved": "C:\\WINDOWS\\System32\\KERNEL32.dll"
+    },
+    {
+      "importer": "app/onnxruntime.dll",
+      "machine": "0x8664",
+      "import": "ADVAPI32.dll",
+      "kind": "normal",
+      "resolved": "C:\\WINDOWS\\System32\\ADVAPI32.dll"
+    },
+    {
+      "importer": "app/onnxruntime.dll",
+      "machine": "0x8664",
+      "import": "MSVCP140.dll",
+      "kind": "normal",
+      "resolved": "E:\\BlogArticle\\ROCmArticle\\.tools\\portable-final-extracted\\ROCm-DeviceValidation-Win64\\app\\MSVCP140.dll"
+    },
+    {
+      "importer": "app/onnxruntime.dll",
+      "machine": "0x8664",
+      "import": "MSVCP140_1.dll",
+      "kind": "normal",
+      "resolved": "E:\\BlogArticle\\ROCmArticle\\.tools\\portable-final-extracted\\ROCm-DeviceValidation-Win64\\app\\MSVCP140_1.dll"
+    },
+    {
+      "importer": "app/onnxruntime.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-core-path-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "app/onnxruntime.dll",
+      "machine": "0x8664",
+      "import": "dbghelp.dll",
+      "kind": "normal",
+      "resolved": "C:\\WINDOWS\\System32\\dbghelp.dll"
+    },
+    {
+      "importer": "app/onnxruntime.dll",
+      "machine": "0x8664",
+      "import": "SETUPAPI.dll",
+      "kind": "normal",
+      "resolved": "C:\\WINDOWS\\System32\\SETUPAPI.dll"
+    },
+    {
+      "importer": "app/onnxruntime.dll",
+      "machine": "0x8664",
+      "import": "dxgi.dll",
+      "kind": "normal",
+      "resolved": "C:\\WINDOWS\\System32\\dxgi.dll"
+    },
+    {
+      "importer": "app/onnxruntime.dll",
+      "machine": "0x8664",
+      "import": "VCRUNTIME140_1.dll",
+      "kind": "normal",
+      "resolved": "E:\\BlogArticle\\ROCmArticle\\.tools\\portable-final-extracted\\ROCm-DeviceValidation-Win64\\app\\VCRUNTIME140_1.dll"
+    },
+    {
+      "importer": "app/onnxruntime.dll",
+      "machine": "0x8664",
+      "import": "VCRUNTIME140.dll",
+      "kind": "normal",
+      "resolved": "E:\\BlogArticle\\ROCmArticle\\.tools\\portable-final-extracted\\ROCm-DeviceValidation-Win64\\app\\VCRUNTIME140.dll"
+    },
+    {
+      "importer": "app/onnxruntime.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-heap-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "app/onnxruntime.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-runtime-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "app/onnxruntime.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-stdio-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "app/onnxruntime.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-string-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "app/onnxruntime.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-convert-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "app/onnxruntime.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-time-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "app/onnxruntime.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-filesystem-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "app/onnxruntime.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-locale-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "app/onnxruntime.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-math-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "app/msvcp140_1.dll",
+      "machine": "0x8664",
+      "import": "MSVCP140.dll",
+      "kind": "normal",
+      "resolved": "E:\\BlogArticle\\ROCmArticle\\.tools\\portable-final-extracted\\ROCm-DeviceValidation-Win64\\app\\MSVCP140.dll"
+    },
+    {
+      "importer": "app/msvcp140_1.dll",
+      "machine": "0x8664",
+      "import": "VCRUNTIME140.dll",
+      "kind": "normal",
+      "resolved": "E:\\BlogArticle\\ROCmArticle\\.tools\\portable-final-extracted\\ROCm-DeviceValidation-Win64\\app\\VCRUNTIME140.dll"
+    },
+    {
+      "importer": "app/msvcp140_1.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-heap-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "app/msvcp140_1.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-runtime-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "app/msvcp140_1.dll",
+      "machine": "0x8664",
+      "import": "KERNEL32.dll",
+      "kind": "normal",
+      "resolved": "C:\\WINDOWS\\System32\\KERNEL32.dll"
+    },
+    {
+      "importer": "app/netstandard.dll",
+      "machine": "0x14c",
+      "import": "mscoree.dll",
+      "kind": "normal",
+      "resolved": "C:\\WINDOWS\\System32\\mscoree.dll"
+    },
+    {
+      "importer": "app/msvcp140_codecvt_ids.dll",
+      "machine": "0x8664",
+      "import": "VCRUNTIME140.dll",
+      "kind": "normal",
+      "resolved": "E:\\BlogArticle\\ROCmArticle\\.tools\\portable-final-extracted\\ROCm-DeviceValidation-Win64\\app\\VCRUNTIME140.dll"
+    },
+    {
+      "importer": "app/msvcp140_codecvt_ids.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-runtime-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "app/msvcp140_codecvt_ids.dll",
+      "machine": "0x8664",
+      "import": "KERNEL32.dll",
+      "kind": "normal",
+      "resolved": "C:\\WINDOWS\\System32\\KERNEL32.dll"
+    },
+    {
+      "importer": "app/msvcp140_atomic_wait.dll",
+      "machine": "0x8664",
+      "import": "MSVCP140.dll",
+      "kind": "normal",
+      "resolved": "E:\\BlogArticle\\ROCmArticle\\.tools\\portable-final-extracted\\ROCm-DeviceValidation-Win64\\app\\MSVCP140.dll"
+    },
+    {
+      "importer": "app/msvcp140_atomic_wait.dll",
+      "machine": "0x8664",
+      "import": "VCRUNTIME140_1.dll",
+      "kind": "normal",
+      "resolved": "E:\\BlogArticle\\ROCmArticle\\.tools\\portable-final-extracted\\ROCm-DeviceValidation-Win64\\app\\VCRUNTIME140_1.dll"
+    },
+    {
+      "importer": "app/msvcp140_atomic_wait.dll",
+      "machine": "0x8664",
+      "import": "VCRUNTIME140.dll",
+      "kind": "normal",
+      "resolved": "E:\\BlogArticle\\ROCmArticle\\.tools\\portable-final-extracted\\ROCm-DeviceValidation-Win64\\app\\VCRUNTIME140.dll"
+    },
+    {
+      "importer": "app/msvcp140_atomic_wait.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-heap-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "app/msvcp140_atomic_wait.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-locale-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "app/msvcp140_atomic_wait.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-runtime-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "app/msvcp140_atomic_wait.dll",
+      "machine": "0x8664",
+      "import": "ADVAPI32.dll",
+      "kind": "normal",
+      "resolved": "C:\\WINDOWS\\System32\\ADVAPI32.dll"
+    },
+    {
+      "importer": "app/msvcp140_atomic_wait.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-core-synch-l1-2-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "app/msvcp140_atomic_wait.dll",
+      "machine": "0x8664",
+      "import": "KERNEL32.dll",
+      "kind": "normal",
+      "resolved": "C:\\WINDOWS\\System32\\KERNEL32.dll"
+    },
+    {
+      "importer": "app/msvcp140_2.dll",
+      "machine": "0x8664",
+      "import": "MSVCP140.dll",
+      "kind": "normal",
+      "resolved": "E:\\BlogArticle\\ROCmArticle\\.tools\\portable-final-extracted\\ROCm-DeviceValidation-Win64\\app\\MSVCP140.dll"
+    },
+    {
+      "importer": "app/msvcp140_2.dll",
+      "machine": "0x8664",
+      "import": "VCRUNTIME140.dll",
+      "kind": "normal",
+      "resolved": "E:\\BlogArticle\\ROCmArticle\\.tools\\portable-final-extracted\\ROCm-DeviceValidation-Win64\\app\\VCRUNTIME140.dll"
+    },
+    {
+      "importer": "app/msvcp140_2.dll",
+      "machine": "0x8664",
+      "import": "VCRUNTIME140_1.dll",
+      "kind": "normal",
+      "resolved": "E:\\BlogArticle\\ROCmArticle\\.tools\\portable-final-extracted\\ROCm-DeviceValidation-Win64\\app\\VCRUNTIME140_1.dll"
+    },
+    {
+      "importer": "app/msvcp140_2.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-runtime-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "app/msvcp140_2.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-math-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "app/msvcp140_2.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-heap-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "app/msvcp140_2.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-stdio-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "app/msvcp140_2.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-string-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "app/msvcp140_2.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-locale-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "app/msvcp140_2.dll",
+      "machine": "0x8664",
+      "import": "KERNEL32.dll",
+      "kind": "normal",
+      "resolved": "C:\\WINDOWS\\System32\\KERNEL32.dll"
+    },
+    {
+      "importer": "app/msquic.dll",
+      "machine": "0x8664",
+      "import": "WINMM.dll",
+      "kind": "normal",
+      "resolved": "C:\\WINDOWS\\System32\\WINMM.dll"
+    },
+    {
+      "importer": "app/msquic.dll",
+      "machine": "0x8664",
+      "import": "Secur32.dll",
+      "kind": "normal",
+      "resolved": "C:\\WINDOWS\\System32\\Secur32.dll"
+    },
+    {
+      "importer": "app/msquic.dll",
+      "machine": "0x8664",
+      "import": "KERNEL32.dll",
+      "kind": "normal",
+      "resolved": "C:\\WINDOWS\\System32\\KERNEL32.dll"
+    },
+    {
+      "importer": "app/msquic.dll",
+      "machine": "0x8664",
+      "import": "ADVAPI32.dll",
+      "kind": "normal",
+      "resolved": "C:\\WINDOWS\\System32\\ADVAPI32.dll"
+    },
+    {
+      "importer": "app/msquic.dll",
+      "machine": "0x8664",
+      "import": "IPHLPAPI.DLL",
+      "kind": "normal",
+      "resolved": "C:\\WINDOWS\\System32\\IPHLPAPI.DLL"
+    },
+    {
+      "importer": "app/msquic.dll",
+      "machine": "0x8664",
+      "import": "WS2_32.dll",
+      "kind": "normal",
+      "resolved": "C:\\WINDOWS\\System32\\WS2_32.dll"
+    },
+    {
+      "importer": "app/msquic.dll",
+      "machine": "0x8664",
+      "import": "bcrypt.dll",
+      "kind": "normal",
+      "resolved": "C:\\WINDOWS\\System32\\bcrypt.dll"
+    },
+    {
+      "importer": "app/msquic.dll",
+      "machine": "0x8664",
+      "import": "CRYPT32.dll",
+      "kind": "normal",
+      "resolved": "C:\\WINDOWS\\System32\\CRYPT32.dll"
+    },
+    {
+      "importer": "app/msquic.dll",
+      "machine": "0x8664",
+      "import": "SspiCli.dll",
+      "kind": "normal",
+      "resolved": "C:\\WINDOWS\\System32\\SspiCli.dll"
+    },
+    {
+      "importer": "app/msquic.dll",
+      "machine": "0x8664",
+      "import": "ntdll.dll",
+      "kind": "normal",
+      "resolved": "C:\\WINDOWS\\System32\\ntdll.dll"
+    },
+    {
+      "importer": "app/msquic.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-stdio-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "app/msquic.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-string-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "app/msquic.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-convert-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "app/msquic.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-runtime-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "app/msquic.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-heap-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "app/mscorlib.dll",
+      "machine": "0x14c",
+      "import": "mscoree.dll",
+      "kind": "normal",
+      "resolved": "C:\\WINDOWS\\System32\\mscoree.dll"
+    },
+    {
+      "importer": "app/mscordbi.dll",
+      "machine": "0x8664",
+      "import": "KERNEL32.dll",
+      "kind": "normal",
+      "resolved": "C:\\WINDOWS\\System32\\KERNEL32.dll"
+    },
+    {
+      "importer": "app/mscordbi.dll",
+      "machine": "0x8664",
+      "import": "ADVAPI32.dll",
+      "kind": "normal",
+      "resolved": "C:\\WINDOWS\\System32\\ADVAPI32.dll"
+    },
+    {
+      "importer": "app/mscordbi.dll",
+      "machine": "0x8664",
+      "import": "ole32.dll",
+      "kind": "normal",
+      "resolved": "C:\\WINDOWS\\System32\\ole32.dll"
+    },
+    {
+      "importer": "app/mscordbi.dll",
+      "machine": "0x8664",
+      "import": "OLEAUT32.dll",
+      "kind": "normal",
+      "resolved": "C:\\WINDOWS\\System32\\OLEAUT32.dll"
+    },
+    {
+      "importer": "app/mscordbi.dll",
+      "machine": "0x8664",
+      "import": "USER32.dll",
+      "kind": "normal",
+      "resolved": "C:\\WINDOWS\\System32\\USER32.dll"
+    },
+    {
+      "importer": "app/mscordbi.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-stdio-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "app/mscordbi.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-heap-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "app/mscordbi.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-string-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "app/mscordbi.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-runtime-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "app/mscordbi.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-convert-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "app/mscordaccore_amd64_amd64_10.0.1526.53008.dll",
+      "machine": "0x8664",
+      "import": "KERNEL32.dll",
+      "kind": "normal",
+      "resolved": "C:\\WINDOWS\\System32\\KERNEL32.dll"
+    },
+    {
+      "importer": "app/mscordaccore_amd64_amd64_10.0.1526.53008.dll",
+      "machine": "0x8664",
+      "import": "ole32.dll",
+      "kind": "normal",
+      "resolved": "C:\\WINDOWS\\System32\\ole32.dll"
+    },
+    {
+      "importer": "app/mscordaccore_amd64_amd64_10.0.1526.53008.dll",
+      "machine": "0x8664",
+      "import": "OLEAUT32.dll",
+      "kind": "normal",
+      "resolved": "C:\\WINDOWS\\System32\\OLEAUT32.dll"
+    },
+    {
+      "importer": "app/mscordaccore_amd64_amd64_10.0.1526.53008.dll",
+      "machine": "0x8664",
+      "import": "USER32.dll",
+      "kind": "normal",
+      "resolved": "C:\\WINDOWS\\System32\\USER32.dll"
+    },
+    {
+      "importer": "app/mscordaccore_amd64_amd64_10.0.1526.53008.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-runtime-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "app/mscordaccore_amd64_amd64_10.0.1526.53008.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-convert-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "app/mscordaccore_amd64_amd64_10.0.1526.53008.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-string-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "app/mscordaccore_amd64_amd64_10.0.1526.53008.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-environment-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "app/mscordaccore_amd64_amd64_10.0.1526.53008.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-stdio-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "app/mscordaccore_amd64_amd64_10.0.1526.53008.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-heap-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "app/mscordaccore.dll",
+      "machine": "0x8664",
+      "import": "KERNEL32.dll",
+      "kind": "normal",
+      "resolved": "C:\\WINDOWS\\System32\\KERNEL32.dll"
+    },
+    {
+      "importer": "app/mscordaccore.dll",
+      "machine": "0x8664",
+      "import": "ole32.dll",
+      "kind": "normal",
+      "resolved": "C:\\WINDOWS\\System32\\ole32.dll"
+    },
+    {
+      "importer": "app/mscordaccore.dll",
+      "machine": "0x8664",
+      "import": "OLEAUT32.dll",
+      "kind": "normal",
+      "resolved": "C:\\WINDOWS\\System32\\OLEAUT32.dll"
+    },
+    {
+      "importer": "app/mscordaccore.dll",
+      "machine": "0x8664",
+      "import": "USER32.dll",
+      "kind": "normal",
+      "resolved": "C:\\WINDOWS\\System32\\USER32.dll"
+    },
+    {
+      "importer": "app/mscordaccore.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-runtime-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "app/mscordaccore.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-convert-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "app/mscordaccore.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-string-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "app/mscordaccore.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-environment-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "app/mscordaccore.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-stdio-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "app/mscordaccore.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-heap-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "app/Microsoft.Win32.Primitives.dll",
+      "machine": "0x14c",
+      "import": "mscoree.dll",
+      "kind": "normal",
+      "resolved": "C:\\WINDOWS\\System32\\mscoree.dll"
+    },
+    {
+      "importer": "app/Microsoft.VisualBasic.dll",
+      "machine": "0x14c",
+      "import": "mscoree.dll",
+      "kind": "normal",
+      "resolved": "C:\\WINDOWS\\System32\\mscoree.dll"
+    },
+    {
+      "importer": "app/Microsoft.ML.OnnxRuntime.dll",
+      "machine": "0x14c",
+      "import": "mscoree.dll",
+      "kind": "normal",
+      "resolved": "C:\\WINDOWS\\System32\\mscoree.dll"
+    },
+    {
+      "importer": "app/Microsoft.DiaSymReader.Native.amd64.dll",
+      "machine": "0x8664",
+      "import": "KERNEL32.dll",
+      "kind": "normal",
+      "resolved": "C:\\WINDOWS\\System32\\KERNEL32.dll"
+    },
+    {
+      "importer": "app/Microsoft.DiaSymReader.Native.amd64.dll",
+      "machine": "0x8664",
+      "import": "ole32.dll",
+      "kind": "normal",
+      "resolved": "C:\\WINDOWS\\System32\\ole32.dll"
+    },
+    {
+      "importer": "app/Microsoft.DiaSymReader.Native.amd64.dll",
+      "machine": "0x8664",
+      "import": "ADVAPI32.dll",
+      "kind": "normal",
+      "resolved": "C:\\WINDOWS\\System32\\ADVAPI32.dll"
+    },
+    {
+      "importer": "app/Microsoft.DiaSymReader.Native.amd64.dll",
+      "machine": "0x8664",
+      "import": "OLEAUT32.dll",
+      "kind": "delay",
+      "resolved": "C:\\WINDOWS\\System32\\OLEAUT32.dll"
+    },
+    {
+      "importer": "app/Microsoft.DiaSymReader.Native.amd64.dll",
+      "machine": "0x8664",
+      "import": "RPCRT4.dll",
+      "kind": "delay",
+      "resolved": "C:\\WINDOWS\\System32\\RPCRT4.dll"
+    },
+    {
+      "importer": "app/JYPPX.ROCm.MIGraphX.CSharp.API.HIP.Interop.dll",
+      "machine": "0x14c",
+      "import": "mscoree.dll",
+      "kind": "normal",
+      "resolved": "C:\\WINDOWS\\System32\\mscoree.dll"
+    },
+    {
+      "importer": "app/JYPPX.ROCm.MIGraphX.CSharp.API.dll",
+      "machine": "0x14c",
+      "import": "mscoree.dll",
+      "kind": "normal",
+      "resolved": "C:\\WINDOWS\\System32\\mscoree.dll"
+    },
+    {
+      "importer": "app/JYPPX.ROCm.HIP.CSharp.API.dll",
+      "machine": "0x14c",
+      "import": "mscoree.dll",
+      "kind": "normal",
+      "resolved": "C:\\WINDOWS\\System32\\mscoree.dll"
+    },
+    {
+      "importer": "app/hostpolicy.dll",
+      "machine": "0x8664",
+      "import": "ADVAPI32.dll",
+      "kind": "normal",
+      "resolved": "C:\\WINDOWS\\System32\\ADVAPI32.dll"
+    },
+    {
+      "importer": "app/hostpolicy.dll",
+      "machine": "0x8664",
+      "import": "KERNEL32.dll",
+      "kind": "normal",
+      "resolved": "C:\\WINDOWS\\System32\\KERNEL32.dll"
+    },
+    {
+      "importer": "app/hostpolicy.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-runtime-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "app/hostpolicy.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-string-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "app/hostpolicy.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-heap-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "app/hostpolicy.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-stdio-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "app/hostpolicy.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-filesystem-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "app/hostpolicy.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-convert-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "app/hostpolicy.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-time-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "app/hostpolicy.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-locale-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "app/hostpolicy.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-math-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "app/hostfxr.dll",
+      "machine": "0x8664",
+      "import": "ADVAPI32.dll",
+      "kind": "normal",
+      "resolved": "C:\\WINDOWS\\System32\\ADVAPI32.dll"
+    },
+    {
+      "importer": "app/hostfxr.dll",
+      "machine": "0x8664",
+      "import": "KERNEL32.dll",
+      "kind": "normal",
+      "resolved": "C:\\WINDOWS\\System32\\KERNEL32.dll"
+    },
+    {
+      "importer": "app/hostfxr.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-runtime-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "app/hostfxr.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-heap-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "app/hostfxr.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-string-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "app/hostfxr.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-stdio-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "app/hostfxr.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-convert-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "app/hostfxr.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-time-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "app/hostfxr.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-locale-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "app/hostfxr.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-math-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "app/coreclr.dll",
+      "machine": "0x8664",
+      "import": "KERNEL32.dll",
+      "kind": "normal",
+      "resolved": "C:\\WINDOWS\\System32\\KERNEL32.dll"
+    },
+    {
+      "importer": "app/coreclr.dll",
+      "machine": "0x8664",
+      "import": "ADVAPI32.dll",
+      "kind": "normal",
+      "resolved": "C:\\WINDOWS\\System32\\ADVAPI32.dll"
+    },
+    {
+      "importer": "app/coreclr.dll",
+      "machine": "0x8664",
+      "import": "ole32.dll",
+      "kind": "normal",
+      "resolved": "C:\\WINDOWS\\System32\\ole32.dll"
+    },
+    {
+      "importer": "app/coreclr.dll",
+      "machine": "0x8664",
+      "import": "OLEAUT32.dll",
+      "kind": "normal",
+      "resolved": "C:\\WINDOWS\\System32\\OLEAUT32.dll"
+    },
+    {
+      "importer": "app/coreclr.dll",
+      "machine": "0x8664",
+      "import": "USER32.dll",
+      "kind": "normal",
+      "resolved": "C:\\WINDOWS\\System32\\USER32.dll"
+    },
+    {
+      "importer": "app/coreclr.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-string-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "app/coreclr.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-heap-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "app/coreclr.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-convert-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "app/coreclr.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-stdio-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "app/coreclr.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-environment-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "app/coreclr.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-utility-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "app/coreclr.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-runtime-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "app/coreclr.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-math-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "app/coreclr.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-time-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "app/coreclr.dll",
+      "machine": "0x8664",
+      "import": "VERSION.dll",
+      "kind": "delay",
+      "resolved": "C:\\WINDOWS\\System32\\VERSION.dll"
+    },
+    {
+      "importer": "app/coreclr.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-core-winrt-l1-1-0.dll",
+      "kind": "delay",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "app/concrt140.dll",
+      "machine": "0x8664",
+      "import": "MSVCP140.dll",
+      "kind": "normal",
+      "resolved": "E:\\BlogArticle\\ROCmArticle\\.tools\\portable-final-extracted\\ROCm-DeviceValidation-Win64\\app\\MSVCP140.dll"
+    },
+    {
+      "importer": "app/concrt140.dll",
+      "machine": "0x8664",
+      "import": "VCRUNTIME140_1.dll",
+      "kind": "normal",
+      "resolved": "E:\\BlogArticle\\ROCmArticle\\.tools\\portable-final-extracted\\ROCm-DeviceValidation-Win64\\app\\VCRUNTIME140_1.dll"
+    },
+    {
+      "importer": "app/concrt140.dll",
+      "machine": "0x8664",
+      "import": "VCRUNTIME140.dll",
+      "kind": "normal",
+      "resolved": "E:\\BlogArticle\\ROCmArticle\\.tools\\portable-final-extracted\\ROCm-DeviceValidation-Win64\\app\\VCRUNTIME140.dll"
+    },
+    {
+      "importer": "app/concrt140.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-heap-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "app/concrt140.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-math-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "app/concrt140.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-runtime-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "app/concrt140.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-string-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "app/concrt140.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-stdio-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "app/concrt140.dll",
+      "machine": "0x8664",
+      "import": "KERNEL32.dll",
+      "kind": "normal",
+      "resolved": "C:\\WINDOWS\\System32\\KERNEL32.dll"
+    },
+    {
+      "importer": "app/clrjit.dll",
+      "machine": "0x8664",
+      "import": "KERNEL32.dll",
+      "kind": "normal",
+      "resolved": "C:\\WINDOWS\\System32\\KERNEL32.dll"
+    },
+    {
+      "importer": "app/clrjit.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-stdio-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "app/clrjit.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-convert-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "app/clrjit.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-runtime-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "app/clrjit.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-math-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "app/clrjit.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-string-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "app/clrjit.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-heap-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "app/clrgcexp.dll",
+      "machine": "0x8664",
+      "import": "KERNEL32.dll",
+      "kind": "normal",
+      "resolved": "C:\\WINDOWS\\System32\\KERNEL32.dll"
+    },
+    {
+      "importer": "app/clrgcexp.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-convert-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "app/clrgcexp.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-stdio-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "app/clrgcexp.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-math-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "app/clrgcexp.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-runtime-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "app/clrgcexp.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-heap-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "app/clrgcexp.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-string-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "app/clrgcexp.dll",
+      "machine": "0x8664",
+      "import": "ADVAPI32.dll",
+      "kind": "normal",
+      "resolved": "C:\\WINDOWS\\System32\\ADVAPI32.dll"
+    },
+    {
+      "importer": "app/clrgc.dll",
+      "machine": "0x8664",
+      "import": "KERNEL32.dll",
+      "kind": "normal",
+      "resolved": "C:\\WINDOWS\\System32\\KERNEL32.dll"
+    },
+    {
+      "importer": "app/clrgc.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-convert-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "app/clrgc.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-stdio-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "app/clrgc.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-runtime-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "app/clrgc.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-heap-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "app/clrgc.dll",
+      "machine": "0x8664",
+      "import": "api-ms-win-crt-string-l1-1-0.dll",
+      "kind": "normal",
+      "resolved": "Windows API set"
+    },
+    {
+      "importer": "app/clrgc.dll",
+      "machine": "0x8664",
+      "import": "ADVAPI32.dll",
+      "kind": "normal",
+      "resolved": "C:\\WINDOWS\\System32\\ADVAPI32.dll"
+    }
+  ],
+  "scope": "Static ordinary/delay import availability in package search directories or Windows System32/API sets. Stops recursion at OS; no guarantee for dynamic plugin loading, ABI compatibility, a clean OS, or target GPUs."
+}

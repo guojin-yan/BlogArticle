@@ -1,0 +1,71 @@
+[
+  {
+    "file": "resnet152-v2-7.onnx",
+    "originalSha256": "40fb3f6dd313ba786a2c8077a0ef7d7b4afeda5d037365400d3a7fbc2b1bee64",
+    "originalBytes": 241503848,
+    "initializerElements": 60329142,
+    "inputs": [
+      {
+        "name": "data",
+        "shape": [
+          "N",
+          3,
+          224,
+          224
+        ]
+      }
+    ],
+    "outputs": [
+      {
+        "name": "resnetv27_dense0_fwd",
+        "shape": [
+          "N",
+          1000
+        ]
+      }
+    ],
+    "batch4File": "resnet152-v2-7-b4.onnx",
+    "batch4Sha256": "81f9f1ad1300baa56967ab40b270f815fab1abee0817ab24869640366f589981",
+    "batch4ChangedIntegerReshapeNames": [],
+    "batch4RemovedStaleIntermediateShapeRecords": 0,
+    "learnedWeightsChanged": false,
+    "batch4Qualification": "Shape adaptation; CPU batch4 vs four batch1 outputs must be checked on packaging host; target GPU correctness checked independently during run."
+  },
+  {
+    "file": "yolox_x.onnx",
+    "originalSha256": "c892d7aaf1c4746d8a4d675bec669a4db4f434b4ee1efb654bc9b353379c7c55",
+    "originalBytes": 396142663,
+    "initializerElements": 99020993,
+    "inputs": [
+      {
+        "name": "images",
+        "shape": [
+          1,
+          3,
+          640,
+          640
+        ]
+      }
+    ],
+    "outputs": [
+      {
+        "name": "output",
+        "shape": [
+          1,
+          8400,
+          85
+        ]
+      }
+    ],
+    "batch4File": "yolox_x-b4.onnx",
+    "batch4Sha256": "9adb224893e1f377e6a5a9984ebd90a180ba0b47464c4c2892204e12594d2788",
+    "batch4ChangedIntegerReshapeNames": [
+      "1598",
+      "1606",
+      "1614"
+    ],
+    "batch4RemovedStaleIntermediateShapeRecords": 515,
+    "learnedWeightsChanged": false,
+    "batch4Qualification": "Shape adaptation; CPU batch4 vs four batch1 outputs must be checked on packaging host; target GPU correctness checked independently during run."
+  }
+]

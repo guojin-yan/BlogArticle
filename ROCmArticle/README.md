@@ -33,4 +33,8 @@
 - 首要样本：`references/technical-writing/2026-08-19-hip-csharp-api-0.10.0.md`。
 - 仓库系列、编号与资料维护方式见[目录规范](../docs/repository-structure.md)。
 
-资料编辑日期：2026-11-22（Asia/Shanghai）；实测日期见各轮记录。
+## 9070 XT / Strix Halo 补充验证
+
+两台设备均使用 Windows 11。新增[离线验证包与操作说明](001-双项目1.0正式发布/portable-validation/README.md)，采用 ResNet-152 v2 与 YOLOX-X 两个较大视觉模型，自动记录 CPU/GPU 数值对照、batch=1/4 耗时和环境，生成可带回的结果 ZIP。包内包含模型、真实 NASA 照片和运行依赖；本机构建与流程检查归档于[第十二轮记录](001-双项目1.0正式发布/research/validation/round12/README.md)。两台目标设备的实测结果等待回传，正文仍为 v14。
+
+资料编辑日期：2026-11-30（Asia/Shanghai）；实测日期见各轮记录。

@@ -1,0 +1,6 @@
+Device exact model:
+Strix Halo system RAM / BIOS UMA allocation:
+Power/TDP/performance mode and plugged-in state:
+Other GPU apps active:
+Operator/date:
+Screenshot notes (optional):

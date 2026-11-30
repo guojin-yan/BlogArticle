@@ -1,0 +1,91 @@
+{
+  "importedAt": "2026-11-30T15:22:43.360151+00:00",
+  "returnedZipSha256": "3b5ffedbffbe825fdc1253e2220430ae6dab546e5db708edae9a627d58b317c1",
+  "hardwareArchitecture": "gfx1100",
+  "selectedDevice": {
+    "index": 0,
+    "name": "AMD Radeon PRO W7900",
+    "architecture": "gfx1100",
+    "totalGlobalMem": 51522830336,
+    "multiprocessorCount": 48,
+    "pciBus": 10,
+    "pciDevice": 0
+  },
+  "declaredStatus": "PASS",
+  "eligibleForMeasuredArticleTable": false,
+  "allReturnedFileHashesVerified": true,
+  "matchesKnownDeliveredBundle": true,
+  "expectedWorkloadRuns": 3,
+  "actualWorkloadRuns": 3,
+  "groups": [
+    {
+      "model": "yolox-x",
+      "batch": 4,
+      "backend": "cpu",
+      "status": "PASS",
+      "rounds": 1,
+      "medianRoundP50Ms": 1820,
+      "medianRoundImagesPerSecond": 2.1189688341887285
+    },
+    {
+      "model": "yolox-x",
+      "batch": 4,
+      "backend": "gpu-host",
+      "status": "PASS",
+      "rounds": 1,
+      "medianRoundP50Ms": 95.5869,
+      "medianRoundImagesPerSecond": 41.966141716862836
+    },
+    {
+      "model": "yolox-x",
+      "batch": 4,
+      "backend": "gpu-device",
+      "status": "PASS",
+      "rounds": 1,
+      "medianRoundP50Ms": 63.7921,
+      "medianRoundImagesPerSecond": 65.88186722388086
+    }
+  ],
+  "runs": [
+    {
+      "file": "yolox-x-b4-r1-cpu.json",
+      "model": "yolox-x",
+      "batch": 4,
+      "backend": "cpu",
+      "passed": true,
+      "p50Ms": 1820,
+      "p95Ms": 2029.123,
+      "imagesPerSecond": 2.1189688341887285,
+      "initializeMs": 1157.1375,
+      "inputTensorSha256": "4e1381c436a10876db12612fdba71f308d2af20ce7f32d8ca3266937152a1556",
+      "modelSha256": "9adb224893e1f377e6a5a9984ebd90a180ba0b47464c4c2892204e12594d2788"
+    },
+    {
+      "file": "yolox-x-b4-r1-gpu-device.json",
+      "model": "yolox-x",
+      "batch": 4,
+      "backend": "gpu-device",
+      "passed": true,
+      "p50Ms": 63.7921,
+      "p95Ms": 67.0234,
+      "imagesPerSecond": 65.88186722388086,
+      "initializeMs": 53293.4151,
+      "inputTensorSha256": "4e1381c436a10876db12612fdba71f308d2af20ce7f32d8ca3266937152a1556",
+      "modelSha256": "9adb224893e1f377e6a5a9984ebd90a180ba0b47464c4c2892204e12594d2788"
+    },
+    {
+      "file": "yolox-x-b4-r1-gpu-host.json",
+      "model": "yolox-x",
+      "batch": 4,
+      "backend": "gpu-host",
+      "passed": true,
+      "p50Ms": 95.5869,
+      "p95Ms": 97.4533,
+      "imagesPerSecond": 41.966141716862836,
+      "initializeMs": 43072.5433,
+      "inputTensorSha256": "4e1381c436a10876db12612fdba71f308d2af20ce7f32d8ca3266937152a1556",
+      "modelSha256": "9adb224893e1f377e6a5a9984ebd90a180ba0b47464c4c2892204e12594d2788"
+    }
+  ],
+  "meaning": "Numerical agreement and measurements are scoped to this returned run; no independent accuracy or production acceptance. File hashes detect changes; they do not authenticate an operator or prove execution independently."
+}

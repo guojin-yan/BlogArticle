@@ -1,0 +1,206 @@
+{
+  "schema": "rocm-portable-validation/1",
+  "status": "PASS",
+  "exception": null,
+  "date": "2026-11-30T23:21:32.0977497+08:00",
+  "label": "local-final-batch4",
+  "architecture": "gfx1100",
+  "selectedDevice": {
+    "index": 0,
+    "name": "AMD Radeon PRO W7900",
+    "architecture": "gfx1100",
+    "totalGlobalMem": 51522830336,
+    "multiprocessorCount": 48,
+    "pciBus": 10,
+    "pciDevice": 0
+  },
+  "rounds": 1,
+  "samples": 3,
+  "warmups": 1,
+  "batches": [
+    4
+  ],
+  "models": [
+    "yolox-x"
+  ],
+  "publicationEligible": false,
+  "bundleManifestSha256": "c8c363d1d7f9e4c6fe39e9d45c9cf3a93f0f802b5ea2c4861bf29fd2cf83d741",
+  "inheritedSettings": {
+    "HIP_VISIBLE_DEVICES": null,
+    "ROCR_VISIBLE_DEVICES": null,
+    "CUDA_VISIBLE_DEVICES": null,
+    "GPU_DEVICE_ORDINAL": null,
+    "HSA_OVERRIDE_GFX_VERSION": null,
+    "MIGRAPHX_TRACE_EVAL": null,
+    "MIGRAPHX_DISABLE_MLIR": null,
+    "MIOPEN_FIND_MODE": null,
+    "MIOPEN_DEBUG_CONV_GEMM": null,
+    "MIGRAPHX_ENABLE_CK": null
+  },
+  "effectiveSettings": {
+    "HIP_PATH": "E:\\BlogArticle\\ROCmArticle\\.tools\\portable-final-extracted\\ROCm-DeviceValidation-Win64\\rocm",
+    "HIP_DEVICE_LIB_PATH": "E:\\BlogArticle\\ROCmArticle\\.tools\\portable-final-extracted\\ROCm-DeviceValidation-Win64\\rocm\\lib\\llvm\\amdgcn\\bitcode",
+    "ROCBLAS_TENSILE_LIBPATH": "E:\\BlogArticle\\ROCmArticle\\.tools\\portable-final-extracted\\ROCm-DeviceValidation-Win64\\rocm\\bin\\rocblas\\library",
+    "HIPBLASLT_TENSILE_LIBPATH": "E:\\BlogArticle\\ROCmArticle\\.tools\\portable-final-extracted\\ROCm-DeviceValidation-Win64\\rocm\\bin\\hipblaslt\\library\\gfx1100",
+    "MIOPEN_CUSTOM_CACHE_DIR": "E:\\BlogArticle\\ROCmArticle\\.tools\\portable-final-extracted\\ROCm-DeviceValidation-Win64\\cache\\miopen",
+    "MIOPEN_USER_DB_PATH": "E:\\BlogArticle\\ROCmArticle\\.tools\\portable-final-extracted\\ROCm-DeviceValidation-Win64\\cache\\miopen-db",
+    "HIP_VISIBLE_DEVICES": "0"
+  },
+  "children": [
+    {
+      "name": "hip-probe-all",
+      "arguments": [],
+      "started": "2026-11-30T23:19:30.9034651+08:00",
+      "finished": "2026-11-30T23:19:31.7775992+08:00",
+      "processId": 47416,
+      "exitCode": 0,
+      "timedOut": false,
+      "stdout": "hip-probe-all.stdout.txt",
+      "stderr": "hip-probe-all.stderr.txt"
+    },
+    {
+      "name": "hip-probe-selected",
+      "arguments": [],
+      "started": "2026-11-30T23:19:31.7866483+08:00",
+      "finished": "2026-11-30T23:19:31.8934921+08:00",
+      "processId": 37108,
+      "exitCode": 0,
+      "timedOut": false,
+      "stdout": "hip-probe-selected.stdout.txt",
+      "stderr": "hip-probe-selected.stderr.txt"
+    },
+    {
+      "name": "hip-vector-add",
+      "arguments": [
+        "hip",
+        "--arch",
+        "gfx1100",
+        "--output",
+        "E:\\BlogArticle\\ROCmArticle\\.tools\\portable-final-extracted\\ROCm-DeviceValidation-Win64\\results\\local-final-batch4-20261130-231855-65f8b1\\hip.json"
+      ],
+      "started": "2026-11-30T23:19:31.8945435+08:00",
+      "finished": "2026-11-30T23:19:32.7339772+08:00",
+      "processId": 23620,
+      "exitCode": 0,
+      "timedOut": false,
+      "stdout": "hip-vector-add.stdout.txt",
+      "stderr": "hip-vector-add.stderr.txt"
+    },
+    {
+      "name": "yolox-x-b4-reference",
+      "arguments": [
+        "worker",
+        "--model",
+        "yolox-x",
+        "--batch",
+        "4",
+        "--backend",
+        "cpu",
+        "--samples",
+        "1",
+        "--warmups",
+        "0",
+        "--reference",
+        "E:\\BlogArticle\\ROCmArticle\\.tools\\portable-final-extracted\\ROCm-DeviceValidation-Win64\\results\\local-final-batch4-20261130-231855-65f8b1\\yolox-x-b4-cpu-reference.f32",
+        "--output",
+        "E:\\BlogArticle\\ROCmArticle\\.tools\\portable-final-extracted\\ROCm-DeviceValidation-Win64\\results\\local-final-batch4-20261130-231855-65f8b1\\yolox-x-b4-reference.json"
+      ],
+      "started": "2026-11-30T23:19:32.735736+08:00",
+      "finished": "2026-11-30T23:19:39.0962677+08:00",
+      "processId": 44428,
+      "exitCode": 0,
+      "timedOut": false,
+      "stdout": "yolox-x-b4-reference.stdout.txt",
+      "stderr": "yolox-x-b4-reference.stderr.txt"
+    },
+    {
+      "name": "yolox-x-b4-r1-gpu-device",
+      "arguments": [
+        "worker",
+        "--model",
+        "yolox-x",
+        "--batch",
+        "4",
+        "--backend",
+        "gpu-device",
+        "--samples",
+        "3",
+        "--warmups",
+        "1",
+        "--reference",
+        "E:\\BlogArticle\\ROCmArticle\\.tools\\portable-final-extracted\\ROCm-DeviceValidation-Win64\\results\\local-final-batch4-20261130-231855-65f8b1\\yolox-x-b4-cpu-reference.f32",
+        "--output",
+        "E:\\BlogArticle\\ROCmArticle\\.tools\\portable-final-extracted\\ROCm-DeviceValidation-Win64\\results\\local-final-batch4-20261130-231855-65f8b1\\yolox-x-b4-r1-gpu-device.json"
+      ],
+      "started": "2026-11-30T23:19:39.0990216+08:00",
+      "finished": "2026-11-30T23:20:34.7736088+08:00",
+      "processId": 47920,
+      "exitCode": 0,
+      "timedOut": false,
+      "stdout": "yolox-x-b4-r1-gpu-device.stdout.txt",
+      "stderr": "yolox-x-b4-r1-gpu-device.stderr.txt"
+    },
+    {
+      "name": "yolox-x-b4-r1-cpu",
+      "arguments": [
+        "worker",
+        "--model",
+        "yolox-x",
+        "--batch",
+        "4",
+        "--backend",
+        "cpu",
+        "--samples",
+        "3",
+        "--warmups",
+        "1",
+        "--reference",
+        "E:\\BlogArticle\\ROCmArticle\\.tools\\portable-final-extracted\\ROCm-DeviceValidation-Win64\\results\\local-final-batch4-20261130-231855-65f8b1\\yolox-x-b4-cpu-reference.f32",
+        "--output",
+        "E:\\BlogArticle\\ROCmArticle\\.tools\\portable-final-extracted\\ROCm-DeviceValidation-Win64\\results\\local-final-batch4-20261130-231855-65f8b1\\yolox-x-b4-r1-cpu.json"
+      ],
+      "started": "2026-11-30T23:20:34.7788972+08:00",
+      "finished": "2026-11-30T23:20:46.5606431+08:00",
+      "processId": 45664,
+      "exitCode": 0,
+      "timedOut": false,
+      "stdout": "yolox-x-b4-r1-cpu.stdout.txt",
+      "stderr": "yolox-x-b4-r1-cpu.stderr.txt"
+    },
+    {
+      "name": "yolox-x-b4-r1-gpu-host",
+      "arguments": [
+        "worker",
+        "--model",
+        "yolox-x",
+        "--batch",
+        "4",
+        "--backend",
+        "gpu-host",
+        "--samples",
+        "3",
+        "--warmups",
+        "1",
+        "--reference",
+        "E:\\BlogArticle\\ROCmArticle\\.tools\\portable-final-extracted\\ROCm-DeviceValidation-Win64\\results\\local-final-batch4-20261130-231855-65f8b1\\yolox-x-b4-cpu-reference.f32",
+        "--output",
+        "E:\\BlogArticle\\ROCmArticle\\.tools\\portable-final-extracted\\ROCm-DeviceValidation-Win64\\results\\local-final-batch4-20261130-231855-65f8b1\\yolox-x-b4-r1-gpu-host.json"
+      ],
+      "started": "2026-11-30T23:20:46.5631947+08:00",
+      "finished": "2026-11-30T23:21:32.0951791+08:00",
+      "processId": 51580,
+      "exitCode": 0,
+      "timedOut": false,
+      "stdout": "yolox-x-b4-r1-gpu-host.stdout.txt",
+      "stderr": "yolox-x-b4-r1-gpu-host.stderr.txt"
+    }
+  ],
+  "conditions": {
+    "operatingSystem": "Windows x64",
+    "clockPower": "Not locked; record active plan, user power/TDP/UMA configuration in operator-notes.txt",
+    "cacheCold": "NOT TESTED",
+    "independentHumanExecution": "Operator must confirm in notes",
+    "modelAccuracy": "NOT EVALUATED; repeated public photo is for functional/numerical/throughput testing"
+  },
+  "scope": "Results are produced only on this physical host. Do not infer results for other GPUs. Native crashes/timeouts and partial samples are retained; no fastest-run filtering."
+}

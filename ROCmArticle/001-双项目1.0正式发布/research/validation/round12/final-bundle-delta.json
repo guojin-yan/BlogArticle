@@ -1,0 +1,15 @@
+{
+  "fromManifestSha256": "e11e2f37f22cfe17c28a4bcd657ed8f632aeb571ccd6a8da0998f8378c33552f",
+  "toManifestSha256": "c8c363d1d7f9e4c6fe39e9d45c9cf3a93f0f802b5ea2c4861bf29fd2cf83d741",
+  "changedFiles": [
+    "README.md",
+    "models/models.json",
+    "models/yolox_x-b4.onnx",
+    "source/audit-native-imports.py",
+    "source/build-bundle.py",
+    "source/import-results.py",
+    "source/prepare-models.py",
+    "source/test-import-results.py"
+  ],
+  "runtimeChange": "Only YOLOX-X batch4 redundant shape metadata changed; unchanged executable/native libraries and other model hashes. Final batch4 is rerun on all three backends."
+}

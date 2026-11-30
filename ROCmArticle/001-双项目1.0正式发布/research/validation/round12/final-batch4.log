@@ -1,0 +1,134 @@
+ROCm C# portable validation · local-final-batch4
+Result folder: E:\BlogArticle\ROCmArticle\.tools\portable-final-extracted\ROCm-DeviceValidation-Win64\results\local-final-batch4-20261130-231855-65f8b1
+PASS: all bundle file SHA256 values match.
+  {
+      "os":  {
+                 "Caption":  "Microsoft Windows 11 专业版",
+                 "Version":  "10.0.26300",
+                 "BuildNumber":  "26300",
+                 "TotalVisibleMemorySize":  33438256,
+                 "FreePhysicalMemory":  16903944
+             },
+      "cpu":  [
+                  {
+                      "Name":  "AMD Ryzen 9 5900XT 16-Core Processor           ",
+                      "NumberOfCores":  16,
+                      "NumberOfLogicalProcessors":  32
+                  }
+              ],
+      "gpu":  [
+                  {
+                      "Name":  "AMD Radeon PRO W7900",
+                      "DriverVersion":  "32.0.21030.2001",
+                      "DriverDate":  "\/Date(1758758400000)\/",
+                      "PNPDeviceID":  "PCI\\VEN_1002\u0026DEV_7448\u0026SUBSYS_0E0E1002\u0026REV_00\\6\u002628CF2CBF\u00260\u002600000019",
+                      "AdapterRAM":  4293918720
+                  },
+                  {
+                      "Name":  "OrayIddDriver Device",
+                      "DriverVersion":  "15.18.16.379",
+                      "DriverDate":  "\/Date(1794355200000)\/",
+                      "PNPDeviceID":  "ROOT\\DISPLAY\\0000",
+                      "AdapterRAM":  null
+                  }
+              ],
+      "ram":  [
+                  {
+                      "Capacity":  17179869184,
+                      "Speed":  2666,
+                      "ConfiguredClockSpeed":  2666
+                  },
+                  {
+                      "Capacity":  17179869184,
+                      "Speed":  2666,
+                      "ConfiguredClockSpeed":  2666
+                  }
+              ],
+      "power":  "电源方案 GUID: 381b4222-f694-41f0-9685-ff5bb260df2e  (平衡)",
+      "battery":  [
+  
+                  ],
+      "topProcesses":  [
+                           {
+                               "ProcessName":  "msedgewebview2",
+                               "CPU":  20295.1875,
+                               "WorkingSet64":  73281536
+                           },
+                           {
+                               "ProcessName":  "ChatGPT",
+                               "CPU":  11693.328125,
+                               "WorkingSet64":  1203904512
+                           },
+                           {
+                               "ProcessName":  "Taskmgr",
+                               "CPU":  10321.828125,
+                               "WorkingSet64":  381259776
+                           },
+                           {
+                               "ProcessName":  "msedgewebview2",
+                               "CPU":  10258.390625,
+                               "WorkingSet64":  162799616
+                           },
+                           {
+                               "ProcessName":  "ChatGPT",
+                               "CPU":  4478,
+                               "WorkingSet64":  187850752
+                           },
+                           {
+                               "ProcessName":  "codex",
+                               "CPU":  3304.25,
+                               "WorkingSet64":  268677120
+                           },
+                           {
+                               "ProcessName":  "aweseed",
+                               "CPU":  2491.78125,
+                               "WorkingSet64":  63877120
+                           },
+                           {
+                               "ProcessName":  "Weixin",
+                               "CPU":  2092.046875,
+                               "WorkingSet64":  298782720
+                           },
+                           {
+                               "ProcessName":  "AweSun",
+                               "CPU":  1836.828125,
+                               "WorkingSet64":  125329408
+                           },
+                           {
+                               "ProcessName":  "steam",
+                               "CPU":  1355.296875,
+                               "WorkingSet64":  108859392
+                           },
+                           {
+                               "ProcessName":  "verge-mihomo",
+                               "CPU":  1329.125,
+                               "WorkingSet64":  70115328
+                           },
+                           {
+                               "ProcessName":  "ChatGPT",
+                               "CPU":  1287.078125,
+                               "WorkingSet64":  321978368
+                           }
+                       ]
+  }
+  {"runtime":71626385,"driver":71626385,"devices":[{"index":0,"name":"AMD Radeon PRO W7900","architecture":"gfx1100","totalGlobalMem":51522830336,"multiprocessorCount":48,"pciBus":10,"pciDevice":0}]}
+Actual device: AMD Radeon PRO W7900 / gfx1100
+  {"runtime":71626385,"driver":71626385,"devices":[{"index":0,"name":"AMD Radeon PRO W7900","architecture":"gfx1100","totalGlobalMem":51522830336,"multiprocessorCount":48,"pciBus":10,"pciDevice":0}]}
+  PASS HIP: gfx1100, 65539 elements, 3 repetitions, maxAbs=0
+
+[yolox-x-b4-reference] Independent process; compile may take several minutes.
+  PASS yolox-x b4 cpu: 1 samples, 2856000 outputs, maxAbs=0
+
+[yolox-x-b4-r1-gpu-device] Independent process; compile may take several minutes.
+  Compiling yolox-x batch=4 gpu-device on 0: AMD Radeon PRO W7900
+  PASS yolox-x b4 gpu-device: 3 samples, 2856000 outputs, maxAbs=0.000112057
+
+[yolox-x-b4-r1-cpu] Independent process; compile may take several minutes.
+  PASS yolox-x b4 cpu: 3 samples, 2856000 outputs, maxAbs=0
+
+[yolox-x-b4-r1-gpu-host] Independent process; compile may take several minutes.
+  Compiling yolox-x batch=4 gpu-host on 0: AMD Radeon PRO W7900
+  PASS yolox-x b4 gpu-host: 3 samples, 2856000 outputs, maxAbs=0.000112057
+
+Return result ZIP: E:\BlogArticle\ROCmArticle\.tools\portable-final-extracted\ROCm-DeviceValidation-Win64\results\local-final-batch4-20261130-231855-65f8b1.zip
+Status: PASS
