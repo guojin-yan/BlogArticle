@@ -1,0 +1,10 @@
+{
+  "python": "3.12.14 (main, Aug 25 2026, 14:01:42) [MSC v.1944 64 bit (AMD64)]",
+  "matplotlib": "3.10.8",
+  "numpy": "2.5.5",
+  "markdown": "3.11.4",
+  "scope": "Local figure generation and Markdown preview; not the target benchmark environment",
+  "plotInput": "recomputed.json",
+  "plotOutput": "performance.png",
+  "script": "research/plot-device-returns.py"
+}

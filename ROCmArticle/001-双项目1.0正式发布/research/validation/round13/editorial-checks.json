@@ -1,0 +1,19 @@
+{
+  "status": "PASS",
+  "articleVersion": "v15",
+  "sections": 7,
+  "existingImagesPreserved": 14,
+  "unchangedSections": [
+    "1",
+    "2",
+    "4",
+    "5",
+    "7"
+  ],
+  "webAnchorsInPreview": 0,
+  "localNavigationChecked": 158,
+  "receivedOriginalFilesUnchanged": 12,
+  "priorRounds2Through12Unchanged": true,
+  "performanceTableCheckedAgainstRecomputedData": true,
+  "limits": "Offline inspection only; no new target-device execution or screenshot."
+}

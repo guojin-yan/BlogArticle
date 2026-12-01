@@ -1,0 +1,231 @@
+{
+  "schema": "article-validation-round13/1",
+  "benchmarkDate": "2026-12-01",
+  "reviewDate": "2026-12-02",
+  "createdAt": "2026-12-01T16:10:47.735455+00:00",
+  "articleBaseline": "24b543e",
+  "receivedZipSha256": "174dd994128dd2942d56e2ea7c46622ff5bfea1f0c47137494a6ae457f4ab79f",
+  "scope": "Returned actual device results independently checked offline; no target execution in this chat",
+  "sources": [
+    {
+      "path": "research/audit-device-returns.py",
+      "sha256": "d9568c9e8e4dcf932d9de3c2807878b90a1647372bf08af28dbbe2d2074bb008"
+    },
+    {
+      "path": "research/plot-device-returns.py",
+      "sha256": "a4eb3c49c9ddca2532f6e95987bda22d86ee8d8099c3039531f8d9ad74bbc531"
+    },
+    {
+      "path": "research/build-preview.py",
+      "sha256": "44949a324f792db0a489a5f8c9e714200c4d398b396b65570cedcd400d7deb9a"
+    },
+    {
+      "path": "portable-validation/import-results.py",
+      "sha256": "517a390d35130202677276816a4400bf64c1b54fa65992d9c845d8c9b3c8a913"
+    },
+    {
+      "path": "03-正文.md",
+      "sha256": "efe222ed7c79c448f1f00d4fbbbe5152afe7f56f8ab73cfbc38a2e1594ff635c"
+    },
+    {
+      "path": "03-正文预览.html",
+      "sha256": "1115aed7fdc44eabbe4728a68db88e839d1aa1fb509ab32092940faaa181c242"
+    },
+    {
+      "path": "06-9070XT与StrixHalo实测.md",
+      "sha256": "8291cd75e1013e04827bb5f2d415dd0487dee95d615cdf05e5fbeec942148186"
+    }
+  ],
+  "files": [
+    {
+      "path": ".gitattributes",
+      "bytes": 93,
+      "sha256": "5b33a581d8bd7734e50fd113e66a7cd308784e0269d8ca613091347421211772"
+    },
+    {
+      "path": "audited/9070xt-20261201-172501-ff2973/classification.json",
+      "bytes": 877,
+      "sha256": "048b502ed5a3bfc53098b238928d62fcf4b3a34d3f96201fc47fc3c734e55496"
+    },
+    {
+      "path": "audited/9070xt-20261201-172501-ff2973/detections.json",
+      "bytes": 353,
+      "sha256": "b75a597114efa03728f4cbbbbeb60adbcc4be9b64d95ae12f775d1de32ec1fd0"
+    },
+    {
+      "path": "audited/9070xt-20261201-172501-ff2973/detections.png",
+      "bytes": 599420,
+      "sha256": "e001563c473ed775069c8a6f78ba2157f39b8ebb860956608244e739f3264a31"
+    },
+    {
+      "path": "audited/9070xt-20261201-172501-ff2973/hip.json",
+      "bytes": 2712,
+      "sha256": "ba8429cce177c8009259f770ac6f0736b24bf4a4f2c13b07bc4d24cbd3d61192"
+    },
+    {
+      "path": "audited/9070xt-20261201-172501-ff2973/import-audit.json",
+      "bytes": 20742,
+      "sha256": "dc626a2b4ab715ee661086864b548947e58d5bdcda637fe0fe37c54be3b19790"
+    },
+    {
+      "path": "audited/9070xt-20261201-172501-ff2973/input.png",
+      "bytes": 791555,
+      "sha256": "88431cd9653ccd539741b555fb0a46b61558b301d4110412b5bc28b5e3ea6cb5"
+    },
+    {
+      "path": "audited/9070xt-20261201-172501-ff2973/operator-notes.txt",
+      "bytes": 571,
+      "sha256": "825a11b300fef750e2a287100bbdca6124fe2f6d74643ece04e873857a644916"
+    },
+    {
+      "path": "audited/9070xt-20261201-172501-ff2973/report.html",
+      "bytes": 471,
+      "sha256": "2140832ecea4c262bdfc26f10def5a5a032f19c66983ea3107bb805da1df88df"
+    },
+    {
+      "path": "audited/9070xt-20261201-172501-ff2973/summary.json",
+      "bytes": 42017,
+      "sha256": "589e453a2a6132f9125d2ebb8db39f30d650a64447ded0f56308c14253d198f3"
+    },
+    {
+      "path": "audited/strix-halo-20261201-180354-18e186/classification.json",
+      "bytes": 876,
+      "sha256": "bfa1632681b98d5ab621fbf05b6ea2ca2832d559c51cbc1b1b56014a1cf61d00"
+    },
+    {
+      "path": "audited/strix-halo-20261201-180354-18e186/detections.json",
+      "bytes": 354,
+      "sha256": "50fa6f769c32b468aad557a0ecf00b54ece0dcd34b6de56064dfe959f0983dd4"
+    },
+    {
+      "path": "audited/strix-halo-20261201-180354-18e186/detections.png",
+      "bytes": 599420,
+      "sha256": "e001563c473ed775069c8a6f78ba2157f39b8ebb860956608244e739f3264a31"
+    },
+    {
+      "path": "audited/strix-halo-20261201-180354-18e186/hip.json",
+      "bytes": 2720,
+      "sha256": "df5f6dd2f5c68c69d83c367202b4d1079d818553c8ae0a506ae83dbd0bc99d77"
+    },
+    {
+      "path": "audited/strix-halo-20261201-180354-18e186/import-audit.json",
+      "bytes": 20743,
+      "sha256": "9c564035607636e140b8be7dc87d321c78180688d818342772509aae87df3c25"
+    },
+    {
+      "path": "audited/strix-halo-20261201-180354-18e186/input.png",
+      "bytes": 791555,
+      "sha256": "88431cd9653ccd539741b555fb0a46b61558b301d4110412b5bc28b5e3ea6cb5"
+    },
+    {
+      "path": "audited/strix-halo-20261201-180354-18e186/operator-notes.txt",
+      "bytes": 559,
+      "sha256": "ab258b624343ad201ead787a57cad290b30998f09f621c5c57dbfe9267a307e7"
+    },
+    {
+      "path": "audited/strix-halo-20261201-180354-18e186/report.html",
+      "bytes": 471,
+      "sha256": "2140832ecea4c262bdfc26f10def5a5a032f19c66983ea3107bb805da1df88df"
+    },
+    {
+      "path": "audited/strix-halo-20261201-180354-18e186/summary.json",
+      "bytes": 42353,
+      "sha256": "9aec57be6189b980062d143b681e146a60e339a285eaa630bbc62f7131996c77"
+    },
+    {
+      "path": "editorial-checks.json",
+      "bytes": 478,
+      "sha256": "050187c6847f4e990c6c7cab56c8fd2c830e9d7e94df63777960e738cdec5d23"
+    },
+    {
+      "path": "performance.png",
+      "bytes": 181925,
+      "sha256": "ba380939f8255ac63dddb69967a6deeb3a09c337d6ae3cf07d16d78c7606af1e"
+    },
+    {
+      "path": "plotting-environment.json",
+      "bytes": 377,
+      "sha256": "48234c3c1044c93f5b50dcdac35d3409897107ead9fd2ce0037ec142442383d4"
+    },
+    {
+      "path": "README.md",
+      "bytes": 5663,
+      "sha256": "0d815a27cdf09cdcba53b4b2935e477e2fab158a34c65129219479743759a83f"
+    },
+    {
+      "path": "received/audit/9070xt-20261201-172501-ff2973.json",
+      "bytes": 20141,
+      "sha256": "8eea736fe75e2637032b01e2ea674d4963103ecdba081a67269dbdc0ffd85015"
+    },
+    {
+      "path": "received/audit/strix-halo-20261201-180354-18e186.json",
+      "bytes": 20142,
+      "sha256": "8e6c549eb18096465f60f0832495fbdd16f226041aa201393eba2a2843a5f112"
+    },
+    {
+      "path": "received/data/measurements.csv",
+      "bytes": 21160,
+      "sha256": "bddd4f9ddd83a662e5d8e2ffa6b60472f181dbb9af4505cc20a28a258de23e77"
+    },
+    {
+      "path": "received/data/summary.csv",
+      "bytes": 4929,
+      "sha256": "0881468f6713ebf79fae99411dd9af62c3f87adc2a7141959b3fa61844ba0da8"
+    },
+    {
+      "path": "received/figures/9070xt-yolox-x.png",
+      "bytes": 599420,
+      "sha256": "e001563c473ed775069c8a6f78ba2157f39b8ebb860956608244e739f3264a31"
+    },
+    {
+      "path": "received/figures/halo-windows-inference.png",
+      "bytes": 194781,
+      "sha256": "807d3fc8a5d2acc9f44ea01d143dd82d6dddb8e364e8be1e6e3e8d28866505b5"
+    },
+    {
+      "path": "received/figures/strix-halo-yolox-x.png",
+      "bytes": 599420,
+      "sha256": "e001563c473ed775069c8a6f78ba2157f39b8ebb860956608244e739f3264a31"
+    },
+    {
+      "path": "received/raw/9070xt-20261201-172501-ff2973.zip",
+      "bytes": 15147644,
+      "sha256": "8ca17f5560aba992079d0113d29dd4d2fe7ec6e2612d26d8af913bef12a44629"
+    },
+    {
+      "path": "received/raw/strix-halo-20261201-180354-18e186.zip",
+      "bytes": 15147863,
+      "sha256": "1d8defb100c109eb23acf37f3a2a640ccc97bcdc6a5452d1ef93ed8ebcdad7bc"
+    },
+    {
+      "path": "received/README.md",
+      "bytes": 1476,
+      "sha256": "374dcb51235cccac446673090d77761b3664e46fa5607341e839b1c30df74396"
+    },
+    {
+      "path": "received/Windows-CSharp-HIP-API-双设备详细测试结果.md",
+      "bytes": 15613,
+      "sha256": "4fac90a35939bc0e14a941f8a59da7f9fd3f33186f46135daac1591a6e3d4197"
+    },
+    {
+      "path": "received/Windows-CSharp-HIP-API-双设备验证报告.md",
+      "bytes": 1482,
+      "sha256": "15b85556ee09b1de5bad34aa81e94907278a98cc40e33825c6e5b0f58db2b9e2"
+    },
+    {
+      "path": "received-manifest.json",
+      "bytes": 2303,
+      "sha256": "2a8ecfa1b364c620911c40c064ac7ad3edbbef4fe3e1522092020ce04fd461ce"
+    },
+    {
+      "path": "recomputed.json",
+      "bytes": 74728,
+      "sha256": "20608c4ad9886ab8f24472475c6da979849fae984925acf5b04d46c9f214f998"
+    },
+    {
+      "path": "summary.csv",
+      "bytes": 4495,
+      "sha256": "c1528195983eb1c85d44f896fad7cd17ae058920e9cc54ad8497a960c216c504"
+    }
+  ]
+}

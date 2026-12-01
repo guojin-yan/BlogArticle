@@ -6,7 +6,7 @@
 
 | 顺序 | 文章 | 状态 | 资料 |
 | --- | --- | --- | --- |
-| 001 | C# 也能玩转 AMD GPU：从自定义计算到 AI 推理，让你的项目也加速起来 | 草稿 v14：网站地址代码展示，Issue #2 逐项核对；保留产品解释与真实截图 | [正文](001-双项目1.0正式发布/03-正文.md) · [排版预览](001-双项目1.0正式发布/03-正文预览.html) · [本轮核对记录](001-双项目1.0正式发布/research/validation/round11/README.md) · [上手与验证](001-双项目1.0正式发布/05-上手与验证.md) · [真实数据与截图](001-双项目1.0正式发布/research/真实开源数据案例与截图.md) · [当前验收对照](001-双项目1.0正式发布/research/issue-2-当前验收对照.md) · [真实终端截图](001-双项目1.0正式发布/research/validation/round8/README.md) · [第七轮记录](001-双项目1.0正式发布/research/validation/round7/README.md) · [简单 OCR 演示](001-双项目1.0正式发布/research/validation/round6/README.md) · [第五轮记录](001-双项目1.0正式发布/research/validation/round5/README.md) · [事实与来源](001-双项目1.0正式发布/01-事实与来源.md) · [配图方案](001-双项目1.0正式发布/02-配图方案.md) |
+| 001 | C# 也能玩转 AMD GPU：从自定义计算到 AI 推理，让你的项目也加速起来 | 草稿 v15：新增 9070 XT / Strix Halo 大模型实测；保留产品解释与真实截图 | [正文](001-双项目1.0正式发布/03-正文.md) · [排版预览](001-双项目1.0正式发布/03-正文预览.html) · [双设备实测](001-双项目1.0正式发布/06-9070XT与StrixHalo实测.md) · [本轮核对记录](001-双项目1.0正式发布/research/validation/round13/README.md) · [上手与验证](001-双项目1.0正式发布/05-上手与验证.md) · [真实数据与截图](001-双项目1.0正式发布/research/真实开源数据案例与截图.md) · [当前验收对照](001-双项目1.0正式发布/research/issue-2-当前验收对照.md) · [真实终端截图](001-双项目1.0正式发布/research/validation/round8/README.md) · [第七轮记录](001-双项目1.0正式发布/research/validation/round7/README.md) · [简单 OCR 演示](001-双项目1.0正式发布/research/validation/round6/README.md) · [第五轮记录](001-双项目1.0正式发布/research/validation/round5/README.md) · [事实与来源](001-双项目1.0正式发布/01-事实与来源.md) · [配图方案](001-双项目1.0正式发布/02-配图方案.md) |
 
 ## 排序与文件约定
 
@@ -35,6 +35,6 @@
 
 ## 9070 XT / Strix Halo 补充验证
 
-两台设备均使用 Windows 11。新增[离线验证包与操作说明](001-双项目1.0正式发布/portable-validation/README.md)，采用 ResNet-152 v2 与 YOLOX-X 两个较大视觉模型，自动记录 CPU/GPU 数值对照、batch=1/4 耗时和环境，生成可带回的结果 ZIP。包内包含模型、真实 NASA 照片和运行依赖；本机构建与流程检查归档于[第十二轮记录](001-双项目1.0正式发布/research/validation/round12/README.md)。两台目标设备的实测结果等待回传，正文仍为 v14。
+Windows 11 双设备原始结果已回传核对：同一 Ryzen AI Max+ PRO 395 主机，RX 9070 XT 经 USB4 外接，Radeon 8060S 集成于 Strix Halo。ResNet-152 v2、YOLOX-X 的 batch=1/4 与两条 GPU I/O 路径均通过，见[完整实测](001-双项目1.0正式发布/06-9070XT与StrixHalo实测.md)和[第十三轮核对](001-双项目1.0正式发布/research/validation/round13/README.md)。[离线包说明](001-双项目1.0正式发布/portable-validation/README.md)保留复现操作，[第十二轮](001-双项目1.0正式发布/research/validation/round12/README.md)保留构建与本机历史。新多架构验证包与已发布 Runtime 分别标识。
 
-资料编辑日期：2026-11-30（Asia/Shanghai）；实测日期见各轮记录。
+资料编辑日期：2026-12-02（Asia/Shanghai）；实测日期见各轮记录。

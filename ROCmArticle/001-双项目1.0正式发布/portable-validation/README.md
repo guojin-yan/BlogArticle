@@ -76,7 +76,7 @@ Start-Validation.cmd -Label 9070xt -Models yolox-x
 
 `bundle-manifest.json` 记录程序、模型、原生库和设备数据的 SHA256，运行前自动核对。可填写的 `operator-notes.txt` 和生成的 `cache/results` 不纳入固定包文件校验；备注进入结果包后也受 `result-manifest.json` 校验。附带应用源码与构建脚本，在本机 `.tools` 下组装，正式项目源码未修改。
 
-这是**专门用于跨设备验证的原生组合**：MIGraphX 2.18 的 Windows 项目构建，设备库重新编入 `gfx1100/gfx1151/gfx1201`；ROCm 计算库与官方设备数据均为 10.1.0。它与只针对 `gfx1100` 的已发布 Runtime 包身份不同。包含新架构代码代表包已准备，**9070 XT 与 Strix Halo 的实际兼容性和性能必须等目标机结果返回后确认**。
+这是**专门用于跨设备验证的原生组合**：MIGraphX 2.18 的 Windows 项目构建，设备库重新编入 `gfx1100/gfx1151/gfx1201`；ROCm 计算库与官方设备数据均为 10.1.0。它与只针对 `gfx1100` 的已发布 Runtime 包身份不同。2026-12-01 已收到两款 GPU 的完整结果，并于 2026-12-02 完成原始样本复核；两模型和 HIP 检查均通过。9070 XT 为同一 Strix Halo 主机上的 USB4 外接卡，完整条件与成绩见[实测资料](../06-9070XT与StrixHalo实测.md)。这不改变原发布 Runtime 的支持声明。
 
 收到结果后可在文章工作区运行：
 

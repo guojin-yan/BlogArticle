@@ -1,0 +1,6 @@
+﻿Device exact model: AMD Radeon RX 9070 XT eGPU via UGREEN CM980 USB4 / PCIe tunnel
+Host: Halo Windows, Ryzen AI Max+ PRO 395, 128 GiB installed; BIOS UMA reservation unknown
+Power: 电源方案 GUID: 381b4222-f694-41f0-9685-ff5bb260df2e  (平衡); battery status 2; TDP mode unknown
+GPU engine snapshot: ; check environment.json; other physical dock peripherals unknown
+Operator: Codex automated run at user's request. Time: 2026-12-01T17:24:53.9377382+08:00
+The same physical Windows host contains the APU and eGPU; measured serially. No direct-slot reference.

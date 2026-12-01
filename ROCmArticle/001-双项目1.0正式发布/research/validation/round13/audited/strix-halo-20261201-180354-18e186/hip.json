@@ -1,0 +1,80 @@
+{
+  "status": "PASS",
+  "architecture": "gfx1151",
+  "device": "0: AMD Radeon(TM) 8060S Graphics",
+  "runtime": "7.16.26385",
+  "compileMs": 321.8187,
+  "codeSha256": "1D4FCC1B65519684207489E502816C187DE9833BD08727B7A2EA9BC8B20325B3",
+  "count": 65539,
+  "repetitions": 3,
+  "errors": [
+    {
+      "compared": 65539,
+      "maxAbs": 0,
+      "maxRelative": 0,
+      "failedElements": 0,
+      "nonFiniteElements": 0,
+      "atol": 0.001,
+      "rtol": 0.001,
+      "passed": true
+    },
+    {
+      "compared": 65539,
+      "maxAbs": 0,
+      "maxRelative": 0,
+      "failedElements": 0,
+      "nonFiniteElements": 0,
+      "atol": 0.001,
+      "rtol": 0.001,
+      "passed": true
+    },
+    {
+      "compared": 65539,
+      "maxAbs": 0,
+      "maxRelative": 0,
+      "failedElements": 0,
+      "nonFiniteElements": 0,
+      "atol": 0.001,
+      "rtol": 0.001,
+      "passed": true
+    }
+  ],
+  "modules": [
+    {
+      "name": "JYPPX.ROCm.HIP.CSharp.API.dll",
+      "path": "C:\\Users\\amd\\CSharp_HIP_API\\run-20261201T1653\\ROCm-DeviceValidation-Win64\\app\\JYPPX.ROCm.HIP.CSharp.API.dll",
+      "version": "1.0.0.0",
+      "sha256": "a18f426cb317b15a12094e4f2cedc3e566bf127503d98c5571d22f56df622826"
+    },
+    {
+      "name": "amdhip64_7.dll",
+      "path": "C:\\Users\\amd\\CSharp_HIP_API\\run-20261201T1653\\ROCm-DeviceValidation-Win64\\rocm\\bin\\amdhip64_7.dll",
+      "version": "10.0.3684.0",
+      "sha256": "f20e2065cee5889789bf73df0c2d1f4efb481e74ade30488c352fd65ad80ac83"
+    },
+    {
+      "name": "VCRUNTIME140_1.dll",
+      "path": "C:\\Users\\amd\\CSharp_HIP_API\\run-20261201T1653\\ROCm-DeviceValidation-Win64\\rocm\\bin\\VCRUNTIME140_1.dll",
+      "version": "14.52.37029.0",
+      "sha256": "a14b4a42a2c6df04d6d53a8340816023d953406f7f3d94996c7cab30c414ff63"
+    },
+    {
+      "name": "VCRUNTIME140.dll",
+      "path": "C:\\Users\\amd\\CSharp_HIP_API\\run-20261201T1653\\ROCm-DeviceValidation-Win64\\rocm\\bin\\VCRUNTIME140.dll",
+      "version": "14.52.37029.0",
+      "sha256": "eb1ee979bf02324712346e5bdbfc59c785388bc50d18cc2688aae4b0734915a0"
+    },
+    {
+      "name": "amd_comgr.dll",
+      "path": "C:\\Users\\amd\\CSharp_HIP_API\\run-20261201T1653\\ROCm-DeviceValidation-Win64\\rocm\\bin\\amd_comgr.dll",
+      "version": "3.5.0.0",
+      "sha256": "da9527847c99efd3df99bd46fe24abae7920b04df0f51e7c677abcccd4924e58"
+    },
+    {
+      "name": "hiprtc0716.dll",
+      "path": "C:\\Users\\amd\\CSharp_HIP_API\\run-20261201T1653\\ROCm-DeviceValidation-Win64\\rocm\\bin\\hiprtc0716.dll",
+      "version": "10.0.3684.0",
+      "sha256": "ee7d306880167ae3c0cec7e27953d14ec14d75576d3ba6fab43497dfa873cde3"
+    }
+  ]
+}

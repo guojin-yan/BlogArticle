@@ -1,0 +1,16 @@
+{
+  "boxes": [
+    {
+      "classId": 0,
+      "label": "person",
+      "score": 0.9505969,
+      "x1": 17.698,
+      "y1": 11.760234,
+      "x2": 365.06317,
+      "y2": 507.50095
+    }
+  ],
+  "confidenceThreshold": 0.3,
+  "nmsIoU": 0.45,
+  "scope": "Actual GPU output decoded by C#; functional demo without mAP or production acceptance"
+}
