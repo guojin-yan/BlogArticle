@@ -1,0 +1,35 @@
+{
+  "top5": [
+    {
+      "index": 560,
+      "label": "n03379051 football helmet",
+      "logit": 11.041718,
+      "probability": 0.5463525910656841
+    },
+    {
+      "index": 518,
+      "label": "n03127747 crash helmet",
+      "logit": 9.468805,
+      "probability": 0.1133354859366577
+    },
+    {
+      "index": 678,
+      "label": "n03814639 neck brace",
+      "logit": 9.378653,
+      "probability": 0.10356501521726892
+    },
+    {
+      "index": 422,
+      "label": "n02790996 barbell",
+      "logit": 7.6618824,
+      "probability": 0.018604982286638625
+    },
+    {
+      "index": 610,
+      "label": "n03595614 jersey, T-shirt, tee shirt",
+      "logit": 7.480159,
+      "probability": 0.015513425573579898
+    }
+  ],
+  "scope": "Actual ImageNet classifier output on NASA photo; illustrative, no independent class accuracy claim"
+}

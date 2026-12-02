@@ -1,0 +1,8 @@
+Device exact model: AMD Radeon PRO W7900 / gfx1100; verify against actual HIP probe.
+Host: local Windows workstation, Ryzen 9 5900XT; inventory is collected by the kit.
+Connection: local PCIe workstation GPU; no external dock. Link width/speed not measured.
+Power/TDP/performance mode: active Windows power plan collected; clocks/temperature/TDP not locked.
+Other apps: existing desktop/background processes left running; no idle or isolated host claim.
+Operator: Codex actual local run at the user request; no independent human acceptance.
+Method: five rounds, 10 warmups and 30 samples per backend; both models and batch=1,4.
+Caches: existing kit/driver caches retained; not a clean cold start.

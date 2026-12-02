@@ -1,0 +1,352 @@
+ROCm C# portable validation · w7900-large-five-rounds
+Result folder: E:\BlogArticle\ROCmArticle\.tools\portable-final-extracted\ROCm-DeviceValidation-Win64\results\w7900-large-five-rounds-20261202-080612-069029
+PASS: all bundle file SHA256 values match.
+  {
+      "os":  {
+                 "Caption":  "Microsoft Windows 11 专业版",
+                 "Version":  "10.0.26300",
+                 "BuildNumber":  "26300",
+                 "TotalVisibleMemorySize":  33438256,
+                 "FreePhysicalMemory":  15555888
+             },
+      "cpu":  [
+                  {
+                      "Name":  "AMD Ryzen 9 5900XT 16-Core Processor           ",
+                      "NumberOfCores":  16,
+                      "NumberOfLogicalProcessors":  32
+                  }
+              ],
+      "gpu":  [
+                  {
+                      "Name":  "AMD Radeon PRO W7900",
+                      "DriverVersion":  "32.0.21030.2001",
+                      "DriverDate":  "\/Date(1758758400000)\/",
+                      "PNPDeviceID":  "PCI\\VEN_1002\u0026DEV_7448\u0026SUBSYS_0E0E1002\u0026REV_00\\6\u002628CF2CBF\u00260\u002600000019",
+                      "AdapterRAM":  4293918720
+                  },
+                  {
+                      "Name":  "OrayIddDriver Device",
+                      "DriverVersion":  "15.18.16.379",
+                      "DriverDate":  "\/Date(1794355200000)\/",
+                      "PNPDeviceID":  "ROOT\\DISPLAY\\0000",
+                      "AdapterRAM":  null
+                  }
+              ],
+      "ram":  [
+                  {
+                      "Capacity":  17179869184,
+                      "Speed":  2666,
+                      "ConfiguredClockSpeed":  2666
+                  },
+                  {
+                      "Capacity":  17179869184,
+                      "Speed":  2666,
+                      "ConfiguredClockSpeed":  2666
+                  }
+              ],
+      "power":  "电源方案 GUID: 381b4222-f694-41f0-9685-ff5bb260df2e  (平衡)",
+      "battery":  [
+  
+                  ],
+      "topProcesses":  [
+                           {
+                               "ProcessName":  "msedgewebview2",
+                               "CPU":  26245.09375,
+                               "WorkingSet64":  80576512
+                           },
+                           {
+                               "ProcessName":  "ChatGPT",
+                               "CPU":  15868.984375,
+                               "WorkingSet64":  946978816
+                           },
+                           {
+                               "ProcessName":  "Taskmgr",
+                               "CPU":  15496.046875,
+                               "WorkingSet64":  455434240
+                           },
+                           {
+                               "ProcessName":  "msedgewebview2",
+                               "CPU":  13355.15625,
+                               "WorkingSet64":  213098496
+                           },
+                           {
+                               "ProcessName":  "ChatGPT",
+                               "CPU":  6124.046875,
+                               "WorkingSet64":  191295488
+                           },
+                           {
+                               "ProcessName":  "codex",
+                               "CPU":  4735.578125,
+                               "WorkingSet64":  186245120
+                           },
+                           {
+                               "ProcessName":  "ChatGPT",
+                               "CPU":  4281.09375,
+                               "WorkingSet64":  372305920
+                           },
+                           {
+                               "ProcessName":  "aweseed",
+                               "CPU":  3309.75,
+                               "WorkingSet64":  80605184
+                           },
+                           {
+                               "ProcessName":  "Weixin",
+                               "CPU":  2960.109375,
+                               "WorkingSet64":  317448192
+                           },
+                           {
+                               "ProcessName":  "AweSun",
+                               "CPU":  2850.015625,
+                               "WorkingSet64":  154791936
+                           },
+                           {
+                               "ProcessName":  "steam",
+                               "CPU":  1808.46875,
+                               "WorkingSet64":  129044480
+                           },
+                           {
+                               "ProcessName":  "verge-mihomo",
+                               "CPU":  1730.203125,
+                               "WorkingSet64":  72175616
+                           }
+                       ]
+  }
+  {"runtime":71626385,"driver":71626385,"devices":[{"index":0,"name":"AMD Radeon PRO W7900","architecture":"gfx1100","totalGlobalMem":51522830336,"multiprocessorCount":48,"pciBus":10,"pciDevice":0}]}
+Actual device: AMD Radeon PRO W7900 / gfx1100
+  {"runtime":71626385,"driver":71626385,"devices":[{"index":0,"name":"AMD Radeon PRO W7900","architecture":"gfx1100","totalGlobalMem":51522830336,"multiprocessorCount":48,"pciBus":10,"pciDevice":0}]}
+  PASS HIP: gfx1100, 65539 elements, 3 repetitions, maxAbs=0
+
+[resnet152-b1-reference] Independent process; compile may take several minutes.
+  PASS resnet152 b1 cpu: 1 samples, 1000 outputs, maxAbs=0
+
+[resnet152-b1-r1-gpu-device] Independent process; compile may take several minutes.
+  Compiling resnet152 batch=1 gpu-device on 0: AMD Radeon PRO W7900
+  PASS resnet152 b1 gpu-device: 30 samples, 1000 outputs, maxAbs=1.19209E-05
+
+[resnet152-b1-r1-cpu] Independent process; compile may take several minutes.
+  PASS resnet152 b1 cpu: 30 samples, 1000 outputs, maxAbs=0
+
+[resnet152-b1-r1-gpu-host] Independent process; compile may take several minutes.
+  Compiling resnet152 batch=1 gpu-host on 0: AMD Radeon PRO W7900
+  PASS resnet152 b1 gpu-host: 30 samples, 1000 outputs, maxAbs=1.19209E-05
+
+[resnet152-b1-r2-gpu-host] Independent process; compile may take several minutes.
+  Compiling resnet152 batch=1 gpu-host on 0: AMD Radeon PRO W7900
+  PASS resnet152 b1 gpu-host: 30 samples, 1000 outputs, maxAbs=1.19209E-05
+
+[resnet152-b1-r2-gpu-device] Independent process; compile may take several minutes.
+  Compiling resnet152 batch=1 gpu-device on 0: AMD Radeon PRO W7900
+  PASS resnet152 b1 gpu-device: 30 samples, 1000 outputs, maxAbs=1.19209E-05
+
+[resnet152-b1-r2-cpu] Independent process; compile may take several minutes.
+  PASS resnet152 b1 cpu: 30 samples, 1000 outputs, maxAbs=0
+
+[resnet152-b1-r3-gpu-device] Independent process; compile may take several minutes.
+  Compiling resnet152 batch=1 gpu-device on 0: AMD Radeon PRO W7900
+  PASS resnet152 b1 gpu-device: 30 samples, 1000 outputs, maxAbs=1.19209E-05
+
+[resnet152-b1-r3-gpu-host] Independent process; compile may take several minutes.
+  Compiling resnet152 batch=1 gpu-host on 0: AMD Radeon PRO W7900
+  PASS resnet152 b1 gpu-host: 30 samples, 1000 outputs, maxAbs=1.19209E-05
+
+[resnet152-b1-r3-cpu] Independent process; compile may take several minutes.
+  PASS resnet152 b1 cpu: 30 samples, 1000 outputs, maxAbs=0
+
+[resnet152-b1-r4-cpu] Independent process; compile may take several minutes.
+  PASS resnet152 b1 cpu: 30 samples, 1000 outputs, maxAbs=0
+
+[resnet152-b1-r4-gpu-device] Independent process; compile may take several minutes.
+  Compiling resnet152 batch=1 gpu-device on 0: AMD Radeon PRO W7900
+  PASS resnet152 b1 gpu-device: 30 samples, 1000 outputs, maxAbs=1.19209E-05
+
+[resnet152-b1-r4-gpu-host] Independent process; compile may take several minutes.
+  Compiling resnet152 batch=1 gpu-host on 0: AMD Radeon PRO W7900
+  PASS resnet152 b1 gpu-host: 30 samples, 1000 outputs, maxAbs=1.19209E-05
+
+[resnet152-b1-r5-gpu-host] Independent process; compile may take several minutes.
+  Compiling resnet152 batch=1 gpu-host on 0: AMD Radeon PRO W7900
+  PASS resnet152 b1 gpu-host: 30 samples, 1000 outputs, maxAbs=1.19209E-05
+
+[resnet152-b1-r5-cpu] Independent process; compile may take several minutes.
+  PASS resnet152 b1 cpu: 30 samples, 1000 outputs, maxAbs=0
+
+[resnet152-b1-r5-gpu-device] Independent process; compile may take several minutes.
+  Compiling resnet152 batch=1 gpu-device on 0: AMD Radeon PRO W7900
+  PASS resnet152 b1 gpu-device: 30 samples, 1000 outputs, maxAbs=1.19209E-05
+
+[resnet152-b4-reference] Independent process; compile may take several minutes.
+  PASS resnet152 b4 cpu: 1 samples, 4000 outputs, maxAbs=0
+
+[resnet152-b4-r1-gpu-device] Independent process; compile may take several minutes.
+  Compiling resnet152 batch=4 gpu-device on 0: AMD Radeon PRO W7900
+  PASS resnet152 b4 gpu-device: 30 samples, 4000 outputs, maxAbs=1.62125E-05
+
+[resnet152-b4-r1-cpu] Independent process; compile may take several minutes.
+  PASS resnet152 b4 cpu: 30 samples, 4000 outputs, maxAbs=0
+
+[resnet152-b4-r1-gpu-host] Independent process; compile may take several minutes.
+  Compiling resnet152 batch=4 gpu-host on 0: AMD Radeon PRO W7900
+  PASS resnet152 b4 gpu-host: 30 samples, 4000 outputs, maxAbs=1.62125E-05
+
+[resnet152-b4-r2-gpu-host] Independent process; compile may take several minutes.
+  Compiling resnet152 batch=4 gpu-host on 0: AMD Radeon PRO W7900
+  PASS resnet152 b4 gpu-host: 30 samples, 4000 outputs, maxAbs=1.62125E-05
+
+[resnet152-b4-r2-gpu-device] Independent process; compile may take several minutes.
+  Compiling resnet152 batch=4 gpu-device on 0: AMD Radeon PRO W7900
+  PASS resnet152 b4 gpu-device: 30 samples, 4000 outputs, maxAbs=1.62125E-05
+
+[resnet152-b4-r2-cpu] Independent process; compile may take several minutes.
+  PASS resnet152 b4 cpu: 30 samples, 4000 outputs, maxAbs=0
+
+[resnet152-b4-r3-gpu-device] Independent process; compile may take several minutes.
+  Compiling resnet152 batch=4 gpu-device on 0: AMD Radeon PRO W7900
+  PASS resnet152 b4 gpu-device: 30 samples, 4000 outputs, maxAbs=1.62125E-05
+
+[resnet152-b4-r3-gpu-host] Independent process; compile may take several minutes.
+  Compiling resnet152 batch=4 gpu-host on 0: AMD Radeon PRO W7900
+  PASS resnet152 b4 gpu-host: 30 samples, 4000 outputs, maxAbs=1.62125E-05
+
+[resnet152-b4-r3-cpu] Independent process; compile may take several minutes.
+  PASS resnet152 b4 cpu: 30 samples, 4000 outputs, maxAbs=0
+
+[resnet152-b4-r4-cpu] Independent process; compile may take several minutes.
+  PASS resnet152 b4 cpu: 30 samples, 4000 outputs, maxAbs=0
+
+[resnet152-b4-r4-gpu-device] Independent process; compile may take several minutes.
+  Compiling resnet152 batch=4 gpu-device on 0: AMD Radeon PRO W7900
+  PASS resnet152 b4 gpu-device: 30 samples, 4000 outputs, maxAbs=1.62125E-05
+
+[resnet152-b4-r4-gpu-host] Independent process; compile may take several minutes.
+  Compiling resnet152 batch=4 gpu-host on 0: AMD Radeon PRO W7900
+  PASS resnet152 b4 gpu-host: 30 samples, 4000 outputs, maxAbs=1.62125E-05
+
+[resnet152-b4-r5-gpu-host] Independent process; compile may take several minutes.
+  Compiling resnet152 batch=4 gpu-host on 0: AMD Radeon PRO W7900
+  PASS resnet152 b4 gpu-host: 30 samples, 4000 outputs, maxAbs=1.62125E-05
+
+[resnet152-b4-r5-cpu] Independent process; compile may take several minutes.
+  PASS resnet152 b4 cpu: 30 samples, 4000 outputs, maxAbs=0
+
+[resnet152-b4-r5-gpu-device] Independent process; compile may take several minutes.
+  Compiling resnet152 batch=4 gpu-device on 0: AMD Radeon PRO W7900
+  PASS resnet152 b4 gpu-device: 30 samples, 4000 outputs, maxAbs=1.62125E-05
+
+[yolox-x-b1-reference] Independent process; compile may take several minutes.
+  PASS yolox-x b1 cpu: 1 samples, 714000 outputs, maxAbs=0
+
+[yolox-x-b1-r1-gpu-device] Independent process; compile may take several minutes.
+  Compiling yolox-x batch=1 gpu-device on 0: AMD Radeon PRO W7900
+  PASS yolox-x b1 gpu-device: 30 samples, 714000 outputs, maxAbs=0.000106096
+
+[yolox-x-b1-r1-cpu] Independent process; compile may take several minutes.
+  PASS yolox-x b1 cpu: 30 samples, 714000 outputs, maxAbs=0
+
+[yolox-x-b1-r1-gpu-host] Independent process; compile may take several minutes.
+  Compiling yolox-x batch=1 gpu-host on 0: AMD Radeon PRO W7900
+  PASS yolox-x b1 gpu-host: 30 samples, 714000 outputs, maxAbs=0.000106096
+
+[yolox-x-b1-r2-gpu-host] Independent process; compile may take several minutes.
+  Compiling yolox-x batch=1 gpu-host on 0: AMD Radeon PRO W7900
+  PASS yolox-x b1 gpu-host: 30 samples, 714000 outputs, maxAbs=0.000106096
+
+[yolox-x-b1-r2-gpu-device] Independent process; compile may take several minutes.
+  Compiling yolox-x batch=1 gpu-device on 0: AMD Radeon PRO W7900
+  PASS yolox-x b1 gpu-device: 30 samples, 714000 outputs, maxAbs=0.000106096
+
+[yolox-x-b1-r2-cpu] Independent process; compile may take several minutes.
+  PASS yolox-x b1 cpu: 30 samples, 714000 outputs, maxAbs=0
+
+[yolox-x-b1-r3-gpu-device] Independent process; compile may take several minutes.
+  Compiling yolox-x batch=1 gpu-device on 0: AMD Radeon PRO W7900
+  PASS yolox-x b1 gpu-device: 30 samples, 714000 outputs, maxAbs=0.000106096
+
+[yolox-x-b1-r3-gpu-host] Independent process; compile may take several minutes.
+  Compiling yolox-x batch=1 gpu-host on 0: AMD Radeon PRO W7900
+  PASS yolox-x b1 gpu-host: 30 samples, 714000 outputs, maxAbs=0.000106096
+
+[yolox-x-b1-r3-cpu] Independent process; compile may take several minutes.
+  PASS yolox-x b1 cpu: 30 samples, 714000 outputs, maxAbs=0
+
+[yolox-x-b1-r4-cpu] Independent process; compile may take several minutes.
+  PASS yolox-x b1 cpu: 30 samples, 714000 outputs, maxAbs=0
+
+[yolox-x-b1-r4-gpu-device] Independent process; compile may take several minutes.
+  Compiling yolox-x batch=1 gpu-device on 0: AMD Radeon PRO W7900
+  PASS yolox-x b1 gpu-device: 30 samples, 714000 outputs, maxAbs=0.000106096
+
+[yolox-x-b1-r4-gpu-host] Independent process; compile may take several minutes.
+  Compiling yolox-x batch=1 gpu-host on 0: AMD Radeon PRO W7900
+  PASS yolox-x b1 gpu-host: 30 samples, 714000 outputs, maxAbs=0.000106096
+
+[yolox-x-b1-r5-gpu-host] Independent process; compile may take several minutes.
+  Compiling yolox-x batch=1 gpu-host on 0: AMD Radeon PRO W7900
+  PASS yolox-x b1 gpu-host: 30 samples, 714000 outputs, maxAbs=0.000106096
+
+[yolox-x-b1-r5-cpu] Independent process; compile may take several minutes.
+  PASS yolox-x b1 cpu: 30 samples, 714000 outputs, maxAbs=0
+
+[yolox-x-b1-r5-gpu-device] Independent process; compile may take several minutes.
+  Compiling yolox-x batch=1 gpu-device on 0: AMD Radeon PRO W7900
+  PASS yolox-x b1 gpu-device: 30 samples, 714000 outputs, maxAbs=0.000106096
+
+[yolox-x-b4-reference] Independent process; compile may take several minutes.
+  PASS yolox-x b4 cpu: 1 samples, 2856000 outputs, maxAbs=0
+
+[yolox-x-b4-r1-gpu-device] Independent process; compile may take several minutes.
+  Compiling yolox-x batch=4 gpu-device on 0: AMD Radeon PRO W7900
+  PASS yolox-x b4 gpu-device: 30 samples, 2856000 outputs, maxAbs=0.000112057
+
+[yolox-x-b4-r1-cpu] Independent process; compile may take several minutes.
+  PASS yolox-x b4 cpu: 30 samples, 2856000 outputs, maxAbs=0
+
+[yolox-x-b4-r1-gpu-host] Independent process; compile may take several minutes.
+  Compiling yolox-x batch=4 gpu-host on 0: AMD Radeon PRO W7900
+  PASS yolox-x b4 gpu-host: 30 samples, 2856000 outputs, maxAbs=0.000112057
+
+[yolox-x-b4-r2-gpu-host] Independent process; compile may take several minutes.
+  Compiling yolox-x batch=4 gpu-host on 0: AMD Radeon PRO W7900
+  PASS yolox-x b4 gpu-host: 30 samples, 2856000 outputs, maxAbs=0.000112057
+
+[yolox-x-b4-r2-gpu-device] Independent process; compile may take several minutes.
+  Compiling yolox-x batch=4 gpu-device on 0: AMD Radeon PRO W7900
+  PASS yolox-x b4 gpu-device: 30 samples, 2856000 outputs, maxAbs=0.000112057
+
+[yolox-x-b4-r2-cpu] Independent process; compile may take several minutes.
+  PASS yolox-x b4 cpu: 30 samples, 2856000 outputs, maxAbs=0
+
+[yolox-x-b4-r3-gpu-device] Independent process; compile may take several minutes.
+  Compiling yolox-x batch=4 gpu-device on 0: AMD Radeon PRO W7900
+  PASS yolox-x b4 gpu-device: 30 samples, 2856000 outputs, maxAbs=0.000112057
+
+[yolox-x-b4-r3-gpu-host] Independent process; compile may take several minutes.
+  Compiling yolox-x batch=4 gpu-host on 0: AMD Radeon PRO W7900
+  PASS yolox-x b4 gpu-host: 30 samples, 2856000 outputs, maxAbs=0.000112057
+
+[yolox-x-b4-r3-cpu] Independent process; compile may take several minutes.
+  PASS yolox-x b4 cpu: 30 samples, 2856000 outputs, maxAbs=0
+
+[yolox-x-b4-r4-cpu] Independent process; compile may take several minutes.
+  PASS yolox-x b4 cpu: 30 samples, 2856000 outputs, maxAbs=0
+
+[yolox-x-b4-r4-gpu-device] Independent process; compile may take several minutes.
+  Compiling yolox-x batch=4 gpu-device on 0: AMD Radeon PRO W7900
+  PASS yolox-x b4 gpu-device: 30 samples, 2856000 outputs, maxAbs=0.000112057
+
+[yolox-x-b4-r4-gpu-host] Independent process; compile may take several minutes.
+  Compiling yolox-x batch=4 gpu-host on 0: AMD Radeon PRO W7900
+  PASS yolox-x b4 gpu-host: 30 samples, 2856000 outputs, maxAbs=0.000112057
+
+[yolox-x-b4-r5-gpu-host] Independent process; compile may take several minutes.
+  Compiling yolox-x batch=4 gpu-host on 0: AMD Radeon PRO W7900
+  PASS yolox-x b4 gpu-host: 30 samples, 2856000 outputs, maxAbs=0.000112057
+
+[yolox-x-b4-r5-cpu] Independent process; compile may take several minutes.
+  PASS yolox-x b4 cpu: 30 samples, 2856000 outputs, maxAbs=0
+
+[yolox-x-b4-r5-gpu-device] Independent process; compile may take several minutes.
+  Compiling yolox-x batch=4 gpu-device on 0: AMD Radeon PRO W7900
+  PASS yolox-x b4 gpu-device: 30 samples, 2856000 outputs, maxAbs=0.000112057
+
+Return result ZIP: E:\BlogArticle\ROCmArticle\.tools\portable-final-extracted\ROCm-DeviceValidation-Win64\results\w7900-large-five-rounds-20261202-080612-069029.zip
+Status: PASS

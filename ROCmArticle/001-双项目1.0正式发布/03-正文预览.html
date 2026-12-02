@@ -1,6 +1,6 @@
 <!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>C# 也能玩转 AMD GPU：从自定义计算到 AI 推理，让你的项目也加速起来</title><style>
 :root{--ink:#18243b;--muted:#65738b;--line:#e2e8f2;--violet:#6754d8}*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:28px}body{margin:0;background:#f2f5fa;color:var(--ink);font-family:Segoe UI,Microsoft YaHei,sans-serif;line-height:1.95}.masthead{background:#090e24;color:#aebbdc;padding:16px max(28px,calc((100vw - 1200px)/2));font-size:13px;letter-spacing:1px}.masthead b{color:white}.hero{max-width:1200px;margin:46px auto 32px;padding:0 30px}.eyebrow{font-size:12px;letter-spacing:2px;color:var(--violet);font-weight:700}.hero h1{font-size:clamp(30px,4vw,46px);line-height:1.35;letter-spacing:-1px;margin:14px 0}.meta{font-size:13px;color:var(--muted)}.layout{max-width:1200px;padding:0 30px 70px;margin:auto;display:grid;grid-template-columns:minmax(0,900px) 210px;gap:34px;align-items:start}article{min-width:0;background:white;border:1px solid var(--line);border-radius:18px;padding:38px 44px;box-shadow:0 8px 30px #29376006}article>p:first-child{font-size:19px;line-height:1.8;margin-top:0}p{margin:17px 0}h2{margin:58px 0 20px;font-size:26px;line-height:1.5;border-top:1px solid var(--line);padding-top:34px}h3{font-size:21px;line-height:1.5;margin:34px 0 14px}strong{font-weight:650;color:#202b48}img{display:block;width:100%;height:auto;border-radius:12px;margin:24px auto}p:has(>em:only-child){font-size:13px;line-height:1.7;color:var(--muted);text-align:center;margin-top:-10px}blockquote{margin:24px 0;border-left:4px solid #8977ed;padding:14px 20px;background:#f5f3ff;border-radius:0 9px 9px 0;color:#4d4d71}blockquote p{margin:0}code{font-family:Cascadia Code,Consolas,monospace;font-size:.87em;background:#f0f3f9;color:#545094;border-radius:5px;padding:2px 5px;overflow-wrap:anywhere}pre{overflow:auto;background:#10182c;border-radius:12px;color:#dce9ff;padding:23px 22px;line-height:1.75;font-size:13px}pre code{background:transparent;padding:0;color:inherit;white-space:pre;overflow-wrap:normal}.table-scroll{overflow-x:auto;margin:24px 0;border:1px solid var(--line);border-radius:11px}table{border-collapse:collapse;width:100%;font-size:13px;line-height:1.7}th{background:#edf1f8;color:#40506d;text-align:left;font-weight:650;white-space:nowrap}td,th{padding:12px 14px;border-bottom:1px solid var(--line);vertical-align:top}tr:last-child td{border-bottom:none}td{min-width:130px}td:last-child{overflow-wrap:anywhere}td code{font-size:12px}aside{position:sticky;top:24px;font-size:12px;color:var(--muted);padding-top:12px}aside h4{margin:0 0 12px;color:#3b4661}.toc ul{list-style:none;padding:0;margin:0}.toc li{line-height:1.6;margin:12px 0}.toc a{color:var(--muted);text-decoration:none;display:block;border-left:2px solid transparent;padding-left:12px}.toc a:hover{color:var(--violet);border-color:var(--violet)}.review-tip{border-top:1px solid var(--line);margin-top:24px;padding-top:18px;font-size:12px;line-height:1.75}footer{text-align:center;padding:0 20px 40px;font-size:12px;color:var(--muted)}@media(max-width:1000px){.layout{grid-template-columns:minmax(0,1fr)}aside{display:none}}@media(max-width:600px){.hero{padding:0 18px;margin-top:28px}.hero h1{font-size:29px}.layout{padding:0 10px 30px}article{padding:22px 18px;border-radius:12px}h2{font-size:23px;margin-top:44px}h3{font-size:19px}pre{font-size:11px;padding:20px 13px}td,th{padding:10px}img{border-radius:9px}.masthead{padding:12px 18px}}@media print{.masthead,aside{display:none}.hero,.layout{padding:0;max-width:none;margin:0;display:block}article{border:none;box-shadow:none;padding:0}h2{break-after:avoid}img,pre,table{break-inside:avoid}}
-article a{color:#5145af;text-underline-offset:3px;overflow-wrap:anywhere}article a:hover{color:#352878}a code{color:inherit}</style></head><body><div class="masthead"><b>椒颜皮皮虾</b> / ROCm × C# / ARTICLE 001</div><header class="hero"><div class="eyebrow">OPEN SOURCE · RELEASE 1.0.0</div><h1>C# 也能玩转 AMD GPU：从自定义计算到 AI 推理，让你的项目也加速起来</h1><div class="meta">Guojin Yan · 2026-12-02 · v15，新增 9070 XT / Strix Halo 大模型实测</div></header><main class="layout"><article>
+article a{color:#5145af;text-underline-offset:3px;overflow-wrap:anywhere}article a:hover{color:#352878}a code{color:inherit}</style></head><body><div class="masthead"><b>椒颜皮皮虾</b> / ROCm × C# / ARTICLE 001</div><header class="hero"><div class="eyebrow">OPEN SOURCE · RELEASE 1.0.0</div><h1>C# 也能玩转 AMD GPU：从自定义计算到 AI 推理，让你的项目也加速起来</h1><div class="meta">Guojin Yan · 2026-12-02 · v16，W7900 / 9070 XT / 8060S 三款 GPU 大模型实测</div></header><main class="layout"><article>
 <p><strong>用熟悉的 C#/.NET，调用 AMD GPU 做自定义计算、ONNX 推理和模型前后处理。</strong></p>
 <p><img alt="C# 连接 HIP 自定义计算与 MIGraphX ONNX 推理，共同使用 AMD GPU" src="assets/01-cover-v2.png" /></p>
 <p><em>AIGC 概念封面，非实测截图。</em></p>
@@ -353,7 +353,7 @@ https://www.nasa.gov/nasa-brand-center/images-and-media/
 </code></pre>
 <h2 id="_6">六、验证结果与使用边界</h2>
 <h3 id="_7">平台验证</h3>
-<p>以下发布检查的 GPU 基线：<strong>W7900 / gfx1100、ROCm 10.1、MIGraphX 2.18</strong>；新增两款 GPU 的实测另列在下方。</p>
+<p>以下发布检查的 GPU 基线：<strong>W7900 / gfx1100、ROCm 10.1、MIGraphX 2.18</strong>；下方另用统一大模型对照三款 GPU。</p>
 <div class="table-scroll"><table>
 <thead>
 <tr>
@@ -380,102 +380,109 @@ https://www.nasa.gov/nasa-brand-center/images-and-media/
 </tr>
 </tbody>
 </table></div>
-<p>2026-11-21 在 <strong>Windows 11 / .NET 10</strong> 用新检出、独立 NuGet/HTTP 缓存复验：预检、VectorAdd、Identity、Affine/ReLU、MatMul/ReLU、跟踪与真实照片检测通过。仍复用本机驱动和 SDK；WSL2 不代表原生 Linux。2026-12-01 的跨设备实测使用下面单独说明的验证包。</p>
-<h3 id="9070-xt-strix-halo">9070 XT / Strix Halo：两个较大视觉模型</h3>
-<p>这次进一步测试了 <strong>ResNet-152 v2（约 6,000 万参数）和 YOLOX-X（约 9,900 万参数）</strong>。同一台 <strong>Ryzen AI Max+ PRO 395 / 128 GiB / Windows 11</strong> 主机，分别使用 <strong>UGREEN CM980 USB4 显卡坞外接 RX 9070 XT（gfx1201）</strong>，以及 Strix Halo 内置的 <strong>Radeon 8060S（gfx1151）</strong>，两者依次运行。</p>
+<p>2026-11-21 在 <strong>Windows 11 / .NET 10</strong> 用新检出、独立 NuGet/HTTP 缓存复验：预检、VectorAdd、Identity、Affine/ReLU、MatMul/ReLU、跟踪与真实照片检测通过。仍复用本机驱动和 SDK；WSL2 不代表原生 Linux。2026-12-01/02 的三款 GPU 大模型实测使用下面单独说明的验证包。</p>
+<h3 id="gpu">三款 GPU 的大模型实测</h3>
+<p>这次统一使用 <strong>ResNet-152 v2（约 6,000 万参数）和 YOLOX-X（约 9,900 万参数）</strong>，补齐本机 <strong>W7900 / gfx1100</strong>，与 <strong>RX 9070 XT / gfx1201、Strix Halo 内置 Radeon 8060S / gfx1151</strong> 对照。三款 GPU 使用同一验证包、FP32、真实 NASA 照片和 batch=1/4：</p>
 <ul>
-<li><strong>自定义计算通过</strong>：C# 调用 HIPRTC 按实际架构编译 VectorAdd，两款 GPU 各计算 65,539 个元素、运行三次，最大绝对误差均为 0。</li>
-<li><strong>大模型数值通过</strong>：两个模型均覆盖 batch=1/4，GPU Host I/O、Device I/O 逐次对照独立 ORT CPU 参考；全部正式进程通过预设 <code>0.001 + 0.001×abs(CPU)</code> 容差检查。</li>
+<li><strong>本机 W7900</strong>：Ryzen 9 5900XT 工作站，完成五轮正式测量。</li>
+<li><strong>9070 XT / 8060S</strong>：同一 Ryzen AI Max+ PRO 395 / 128 GiB 主机，分别为 UGREEN CM980 USB4 显卡坞外接卡与集成 GPU；各三轮，依次运行。</li>
+<li><strong>计算与数值</strong>：三款 GPU 的 HIP VectorAdd 均为 65,539 元素、三次最大绝对误差 0；两个模型的 Host/Device I/O 全部通过独立 ORT CPU 参考的逐元素容差检查。</li>
 </ul>
-<p>下表采用显式管理 HIP 缓冲区的 <strong>Device I/O</strong>，分别看单张延迟和批量吞吐：</p>
+<p>下表采用显式管理 HIP 缓冲区的 <strong>Device I/O</strong>，分别列单张延迟与批量吞吐；数字取各自全部轮次统计量的中位数：</p>
 <div class="table-scroll"><table>
 <thead>
 <tr>
 <th>模型与指标</th>
-<th>RX 9070 XT（USB4 外接）</th>
-<th>Strix Halo / Radeon 8060S</th>
+<th>W7900（本机，五轮）</th>
+<th>RX 9070 XT（USB4，三轮）</th>
+<th>8060S（集成，三轮）</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td>ResNet-152 v2，batch=1 P50</td>
+<td>13.41 ms</td>
 <td>24.01 ms</td>
 <td>17.45 ms</td>
 </tr>
 <tr>
 <td>ResNet-152 v2，batch=4 吞吐</td>
+<td>297.70 张/秒</td>
 <td>127.60 张/秒</td>
 <td>107.08 张/秒</td>
 </tr>
 <tr>
 <td>YOLOX-X，batch=1 P50</td>
+<td>24.28 ms</td>
 <td>48.06 ms</td>
 <td>49.13 ms</td>
 </tr>
 <tr>
 <td>YOLOX-X，batch=4 吞吐</td>
+<td>59.31 张/秒</td>
 <td>30.10 张/秒</td>
 <td>25.16 张/秒</td>
 </tr>
 </tbody>
 </table></div>
-<p>YOLOX-X 的同机 CPU 单张 P50 分别为 <strong>310.00 / 308.82 ms</strong>。模型与批量都会影响收益：ResNet 单张的 CPU 对照为 <strong>20.00 / 20.66 ms</strong>，应与批量吞吐分开判断。</p>
-<p><strong>测法与范围</strong>：2026-12-01，FP32、真实 NASA 照片，batch 内重复同图；每项 3 个独立进程，每进程预热 10 次、计时 30 次，表中取三轮统计量的中位数。计时从预处理后的主机 NCHW 张量到主机原始输出，<strong>包含传输、接口所需复制与同步，不含图像预处理、NMS 和编译</strong>；不能与下方 Nano 的前后处理计时混比。Device 路径初始化中位数约 <strong>45.6–74.8 秒</strong>，缓存未清；USB4 数据不代表直插显卡，8060S 的 UMA/TDP 档位未记录。</p>
-<p>本次使用 <strong>MIGraphX 2.18 多架构验证包</strong>，设备库另行编入 <code>gfx1100/gfx1151/gfx1201</code>，结合 ROCm 10.1 计算库和 C# API 1.0.0。这些结果只对应该组合，<strong>不表示原 gfx1100 发布 Runtime 已增加这两款设备支持</strong>。24 项完整对照、首次调用、真实输出和原始 ZIP 见配套实测：</p>
-<pre><code class="language-text">https://github.com/guojin-yan/BlogArticle/blob/main/ROCmArticle/001-双项目1.0正式发布/06-9070XT与StrixHalo实测.md
-</code></pre>
-<h3 id="_8">五轮实际模型测量</h3>
-<p><strong>Ryzen 9 5900XT + W7900</strong>，YOLOX Nano ONNX，CPU 使用 ONNX Runtime 1.23.2，GPU 环境同上。固定合成 RGB 输入：float32、batch=1、<code>1×3×416×416</code>；输出统一 clamp。</p>
+<p><strong>本机五轮：CPU 与两条 GPU 路径怎么选？</strong> 同机比较如下，完整 P95 和各轮范围放在配套资料中：</p>
 <div class="table-scroll"><table>
 <thead>
 <tr>
+<th>模型</th>
 <th>路径</th>
-<th>五轮 P50 中位数，ms</th>
-<th>各轮 P50 范围，ms</th>
+<th>batch=1 P50，ms</th>
+<th>batch=4 吞吐，张/秒</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td>ONNX Runtime CPU</td>
-<td>14.773</td>
-<td>14.424–15.022</td>
+<td>ResNet-152 v2</td>
+<td>ORT CPU</td>
+<td>36.05</td>
+<td>36.34</td>
 </tr>
 <tr>
-<td>MIGraphX，逐次创建 Host 参数</td>
-<td>20.565</td>
-<td>19.836–21.478</td>
+<td>ResNet-152 v2</td>
+<td>GPU Host I/O</td>
+<td>20.63</td>
+<td>150.03</td>
 </tr>
 <tr>
-<td>Host 参数复用（仅固定输入重放）</td>
-<td>19.249</td>
-<td>17.746–19.452</td>
+<td>ResNet-152 v2</td>
+<td>GPU Device I/O</td>
+<td>13.41</td>
+<td>297.70</td>
 </tr>
 <tr>
-<td>Device I/O，CPU 前后处理</td>
-<td>7.232</td>
-<td>6.853–7.386</td>
+<td>YOLOX-X</td>
+<td>ORT CPU</td>
+<td>391.39</td>
+<td>2.33</td>
 </tr>
 <tr>
-<td>HIP + MIGraphX，设备前后处理</td>
-<td>5.228</td>
-<td>5.053–5.397</td>
+<td>YOLOX-X</td>
+<td>GPU Host I/O</td>
+<td>37.52</td>
+<td>46.12</td>
+</tr>
+<tr>
+<td>YOLOX-X</td>
+<td>GPU Device I/O</td>
+<td>24.28</td>
+<td>59.31</td>
 </tr>
 </tbody>
 </table></div>
-<p>这组数据说明，<strong>接口的数据路径和前后处理方式值得一起优化</strong>：本例中逐次创建 Host 参数的 GPU 路径耗时高于 CPU，改用 Device I/O、再衔接 HIP 前后处理后，整条路径的热态耗时降低。读者应结合下面的范围判断收益，再用自己的模型与输入复测。</p>
-<p><strong>计时范围：已解码主机 HWC float → 主机后处理输出</strong>，含传输、布局、同步和 clamp，<strong>不含解码、NMS、模型编译与可复用缓冲区分配，不是完整检测耗时</strong>。</p>
-<ul>
-<li><strong>测法</strong>：2026-11-20，5 个独立进程，每路径预热 10 次、测量 30 次，逐次随机顺序；全部样本、P95 与旧两轮记录保留。</li>
-<li><strong>正确性</strong>：四条 GPU 路径最终输出、Host/联合原始模型输出均无超差或非有限值；合成输入不评检测精度。</li>
-<li><strong>比较边界</strong>：Host API 不能原地更新参数，复用行只代表固定输入重放；Device I/O 行保留传输和 CPU 前后处理，联合行改用 HIP。差值反映整体实现，不能全归因于 GPU 算子或零拷贝。</li>
-</ul>
-<p><strong>热态之外，还要算启动成本：</strong></p>
-<ul>
-<li><strong>创建/编译中位数</strong>：CPU Session <strong>0.100 秒</strong>，Host 图 <strong>25.13 秒</strong>，Device 图 <strong>19.41 秒</strong>，HIP <strong>63 ms</strong>。</li>
-<li><strong>进程内首次调用</strong>：CPU <strong>26.8–161.3 ms</strong>，Host GPU <strong>38.1–44.2 ms</strong>，联合 GPU <strong>20.3–21.5 ms</strong>。</li>
-<li><strong>使用取舍</strong>：长驻应用可复用程序，低频调用需计入启动；未清驱动/磁盘缓存，<code>cache-cold NOT TESTED</code>。</li>
-</ul>
-<h3 id="_9">接入前留意</h3>
+<p>以本机 YOLOX-X 为例，Device I/O 的单张 P50 从 CPU 的 <strong>391.39 ms</strong> 缩短到 <strong>24.28 ms</strong>，在这组负载下约为 <strong>16.1 倍</strong>加速；具体收益仍要结合批量与数据路径判断。</p>
+<p>这组数据把<strong>模型规模、批量和数据路径</strong>放到一起比较。CPU 对照来自各自所在主机；W7900 的 5900XT 与另外两款 GPU 的 Max+ PRO 395 不同，驱动和连接方式也不同，因此三列反映具体整机部署效果，不能把差值全归为 GPU 算力。</p>
+<p><strong>测法与范围</strong>：W7900 实测于 2026-12-02，另外两款为 2026-12-01。每项每轮独立进程、预热 10 次、测量 30 次，共 <strong>132 个正式进程、3,960 个样本</strong>。计时从预处理后的主机 NCHW 张量到主机原始输出，<strong>包含传输、接口所需复制与同步，不含图像预处理、NMS 和编译</strong>；batch 内重复同图，不评业务精度。</p>
+<p><strong>启动成本另计</strong>：Device I/O 初始化的各组中位数为 <strong>33.9–74.8 秒</strong>，各轮首次调用与更慢的首轮也完整保留；未清系统/驱动缓存。长驻应用应复用已编译程序，低频调用要把初始化纳入总成本。</p>
+<p>本次使用 <strong>MIGraphX 2.18 多架构验证包</strong>，设备库包含 <code>gfx1100/gfx1151/gfx1201</code>，结合 ROCm 10.1 计算库与 C# API 1.0.0。它与原 <code>gfx1100</code> 发布 Runtime 分别标识；36 项完整对照、实际输出和原始 ZIP 见配套资料。</p>
+<pre><code class="language-text">三款 GPU 大模型实测
+https://github.com/guojin-yan/BlogArticle/blob/main/ROCmArticle/001-双项目1.0正式发布/06-9070XT与StrixHalo实测.md
+</code></pre>
+<h3 id="_8">接入前留意</h3>
 <ul>
 <li><strong>兼容性</strong>：随文脚本已修正 Windows hipBLASLt 路径分隔符，MatMul、PCB 模型与 OCR 重新通过编译；小 INT8 未复跑，Windows 引擎不含 TensorFlow importer。</li>
 <li><strong>缓存</strong>：未编译图跨进程命中后仍需 <strong>27–32 秒</strong>编译；中文路径保存、已编译 YOLOX 图载入后重编译失败，不能承诺命中即免编译。</li>
@@ -495,7 +502,7 @@ https://github.com/guojin-yan/BlogArticle/blob/main/ROCmArticle/001-双项目1.0
 Issue #2 逐项修改与验收记录
 https://github.com/guojin-yan/BlogArticle/blob/main/ROCmArticle/001-双项目1.0正式发布/research/issue-2-当前验收对照.md
 </code></pre>
-<h2 id="_10">七、下一步：接入你自己的项目</h2>
+<h2 id="_9">七、下一步：接入你自己的项目</h2>
 <p>建议按这个顺序上手：</p>
 <ul>
 <li><strong>先跑 VectorAdd</strong>：应看到 <code>max_abs_error=0</code>，再替换自己的 Kernel。</li>
@@ -534,7 +541,7 @@ https://github.com/guojin-yan/BlogArticle/issues
 <li><a href="#_1">四、从零运行，再验证计算结果</a></li>
 <li><a href="#_5">五、从模型走向业务流水线</a></li>
 <li><a href="#_6">六、验证结果与使用边界</a></li>
-<li><a href="#_10">七、下一步：接入你自己的项目</a></li>
+<li><a href="#_9">七、下一步：接入你自己的项目</a></li>
 </ul>
 </div>
 <div class="review-tip">七章正文 · 七个正式版 NuGet 包<br>概念配图与实际验证结果分别标注。<br>Markdown 正文为编辑主文件。</div></aside></main><footer>ROCm 系列 · 文章 001 · 本地阅读预览</footer></body></html>

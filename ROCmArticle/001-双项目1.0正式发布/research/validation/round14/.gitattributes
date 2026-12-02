@@ -1,0 +1,2 @@
+# Preserve benchmark logs, raw result ZIPs and audit manifests exactly.
+* -text -whitespace

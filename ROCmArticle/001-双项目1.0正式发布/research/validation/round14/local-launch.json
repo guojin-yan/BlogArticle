@@ -1,0 +1,47 @@
+{
+  "started": "2026-12-02T08:06:05.712735+08:00",
+  "command": [
+    "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe",
+    "-NoProfile",
+    "-ExecutionPolicy",
+    "Bypass",
+    "-File",
+    "E:\\BlogArticle\\ROCmArticle\\.tools\\portable-final-extracted\\ROCm-DeviceValidation-Win64\\Start-Validation.ps1",
+    "-Label",
+    "w7900-large-five-rounds",
+    "-ExpectedArch",
+    "gfx1100",
+    "-Rounds",
+    "5",
+    "-Warmups",
+    "10",
+    "-Samples",
+    "30",
+    "-Batches",
+    "1,4",
+    "-Models",
+    "resnet152,yolox-x"
+  ],
+  "kitManifestSha256": "c8c363d1d7f9e4c6fe39e9d45c9cf3a93f0f802b5ea2c4861bf29fd2cf83d741",
+  "path": "C:\\WINDOWS\\System32;C:\\WINDOWS;C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0",
+  "removedHostRuntimeVariables": [
+    "HIP_PATH",
+    "ROCM_PATH",
+    "HIP_DEVICE_LIB_PATH",
+    "ROCBLAS_TENSILE_LIBPATH",
+    "HIPBLASLT_TENSILE_LIBPATH",
+    "DOTNET_ROOT",
+    "DOTNET_ROOT_X64"
+  ],
+  "inheritedThreadSettings": {
+    "OMP_NUM_THREADS": null,
+    "OMP_WAIT_POLICY": null,
+    "MKL_NUM_THREADS": null,
+    "OPENBLAS_NUM_THREADS": null
+  },
+  "state": "FINISHED",
+  "processId": 55256,
+  "finished": "2026-12-02T08:46:32.988116+08:00",
+  "exitCode": 0,
+  "logSha256": "3e90aea61e5bacb3ff79aac3fa24101c2f6b37b85add6c3d75cf4dafdd94d96b"
+}

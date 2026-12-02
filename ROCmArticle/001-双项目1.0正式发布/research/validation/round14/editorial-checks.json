@@ -1,0 +1,16 @@
+{
+  "status": "PASS",
+  "articleVersion": "v16",
+  "sections": 7,
+  "preservedImageReferences": 14,
+  "issueTaskRows": 27,
+  "issueAcceptanceRows": 9,
+  "otherSixSectionsUnchanged": true,
+  "oldNanoPerformanceRowsRemovedFromCurrentArticle": true,
+  "threeGpuAndLocalFiveRoundNumbersMatchAuditedData": true,
+  "externalWebsiteAnchorsInPreview": 0,
+  "localNavigationChecked": 95,
+  "generatedManifestAndThisCheckLinksDeferredToFinalSealing": true,
+  "priorRounds2Through13Unchanged": true,
+  "currentBodySha256": "e77646bcf83c58f16e113420b6de088dc7a785e3c8f1e4255eb1fc605c12183e"
+}

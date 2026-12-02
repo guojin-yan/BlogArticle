@@ -1,0 +1,199 @@
+{
+  "schema": "article-validation-round14/1",
+  "createdAt": "2026-12-02T00:49:20.152394+00:00",
+  "localBenchmarkDate": "2026-12-02",
+  "returnedBenchmarkDate": "2026-12-01",
+  "articleVersion": "v16",
+  "articleBaseline": "5648329",
+  "scope": "Actual local W7900 five-round large-model execution; remote GPU three-round evidence reused without re-execution. No new screenshots.",
+  "bundleManifestSha256": "c8c363d1d7f9e4c6fe39e9d45c9cf3a93f0f802b5ea2c4861bf29fd2cf83d741",
+  "priorAuditedDataSha256": "20608c4ad9886ab8f24472475c6da979849fae984925acf5b04d46c9f214f998",
+  "localResultZipSha256": "52432487660fa13e47120430eea4730ebd913517eb66ffdb2565cc78b3681f94",
+  "conditions": 36,
+  "formalProcesses": 132,
+  "timingSamples": 3960,
+  "sources": [
+    {
+      "path": "ROCmArticle/README.md",
+      "bytes": 4322,
+      "sha256": "51752a7c532ddd97e5c5dae1be170d83eb8261852dfdb4b410541f63e6b859e9"
+    },
+    {
+      "path": "ROCmArticle/001-双项目1.0正式发布/00-文章规划.md",
+      "bytes": 12846,
+      "sha256": "a6be80dbc3313bbc6e3cfbf7974fdeaaf8989e076309773c52ac348ee064972f"
+    },
+    {
+      "path": "ROCmArticle/001-双项目1.0正式发布/01-事实与来源.md",
+      "bytes": 33073,
+      "sha256": "606abac2eef5c3182041f15c17ab7670b6223be0681b483c592502e7c083c10d"
+    },
+    {
+      "path": "ROCmArticle/001-双项目1.0正式发布/03-正文.md",
+      "bytes": 30774,
+      "sha256": "e77646bcf83c58f16e113420b6de088dc7a785e3c8f1e4255eb1fc605c12183e"
+    },
+    {
+      "path": "ROCmArticle/001-双项目1.0正式发布/03-正文预览.html",
+      "bytes": 41408,
+      "sha256": "cf4a75a2bd16b29ca2202a880991eeac5351cd1e800eeb7726f4b9fac9c36ee9"
+    },
+    {
+      "path": "ROCmArticle/001-双项目1.0正式发布/04-编辑记录.md",
+      "bytes": 29200,
+      "sha256": "ca731ee1060ee78af582a6c44e11df50bb9fe7325304b633fe0e67fc0643fa6e"
+    },
+    {
+      "path": "ROCmArticle/001-双项目1.0正式发布/05-上手与验证.md",
+      "bytes": 36291,
+      "sha256": "b668d6ab512b1d1d1c336317b43de62b2d0d3f25359904264b9536b89975fa41"
+    },
+    {
+      "path": "ROCmArticle/001-双项目1.0正式发布/06-9070XT与StrixHalo实测.md",
+      "bytes": 11980,
+      "sha256": "07ddc267064a159bc47f056859409e1f1b245c4648c5aa10c7c0af14b51d545f"
+    },
+    {
+      "path": "ROCmArticle/001-双项目1.0正式发布/portable-validation/README.md",
+      "bytes": 7858,
+      "sha256": "c93c8cf0c41f423a6d32edc812ddf19a72aeb5a3b7f5fbfe1d5df6d8745e486b"
+    },
+    {
+      "path": "ROCmArticle/001-双项目1.0正式发布/portable-validation/import-results.py",
+      "bytes": 10369,
+      "sha256": "517a390d35130202677276816a4400bf64c1b54fa65992d9c845d8c9b3c8a913"
+    },
+    {
+      "path": "ROCmArticle/001-双项目1.0正式发布/research/build-preview.py",
+      "bytes": 5334,
+      "sha256": "5fa122b8a696e752033ee04443bc0c5ce01d9bb18f05c6ae2d63e42ccce531ac"
+    },
+    {
+      "path": "ROCmArticle/001-双项目1.0正式发布/research/issue-2-当前验收对照.md",
+      "bytes": 16268,
+      "sha256": "9312274aacf1b74e4fb82fc90aa9a4c94ca3743e5df833b8d61b782ce254afcc"
+    },
+    {
+      "path": "ROCmArticle/001-双项目1.0正式发布/research/run-local-large-models.py",
+      "bytes": 3667,
+      "sha256": "3fb272181f92c33d3e464c0633e186dee1da6bae710e7c88b45ef6af98d9e33b"
+    },
+    {
+      "path": "ROCmArticle/001-双项目1.0正式发布/research/audit-three-gpus.py",
+      "bytes": 11425,
+      "sha256": "29593020ac016f92ab23da36ef6f550a08706be751dfb7fea6d7039a77384a4e"
+    },
+    {
+      "path": "ROCmArticle/001-双项目1.0正式发布/research/build-three-gpu-report.py",
+      "bytes": 15934,
+      "sha256": "e97bcb6c4f64917b133aadb2f9f82702906725bb7ba1ba7d9873b0b79e48d2dd"
+    },
+    {
+      "path": "ROCmArticle/001-双项目1.0正式发布/research/finalize-three-gpu-docs.py",
+      "bytes": 20735,
+      "sha256": "fa872eeb5b86e5a7966bd387f83976980ba3a0d92f00283c3650d3f1d060563e"
+    },
+    {
+      "path": "ROCmArticle/001-双项目1.0正式发布/research/plot-three-gpus.py",
+      "bytes": 3085,
+      "sha256": "7df7f763efcecaac005642e1ce8252c4072f0e0f5944ad3cbee0046de03c4998"
+    },
+    {
+      "path": "ROCmArticle/001-双项目1.0正式发布/research/check-three-gpu-editorial.py",
+      "bytes": 4443,
+      "sha256": "0c9b1186d221dac744290aea1a7fcc04599ee23719f960891647d895872ee3d6"
+    },
+    {
+      "path": "ROCmArticle/001-双项目1.0正式发布/research/seal-three-gpu-evidence.py",
+      "bytes": 4565,
+      "sha256": "8cd12d336286c54a591dd4b8dbb31597425b4668090cb93cc082813546b5d40e"
+    }
+  ],
+  "files": [
+    {
+      "path": ".gitattributes",
+      "bytes": 92,
+      "sha256": "4257903f71519a656cb4864d6ddba825e27d72a106c0516614700ba0256083f5"
+    },
+    {
+      "path": "editorial-checks.json",
+      "bytes": 597,
+      "sha256": "b836ea3d1a3ce9c74eac992265c47e220d70bf94a3475382e3e99d599bef8c8c"
+    },
+    {
+      "path": "local/classification.json",
+      "bytes": 877,
+      "sha256": "52f754f0fd78bd2614e34e39df9672abf6f9b2b2c380073ade9da43135397fbf"
+    },
+    {
+      "path": "local/detections.json",
+      "bytes": 355,
+      "sha256": "125722b5f64bf5168465828999c180f6657f1cec37c1676d1c76abaf50cccfef"
+    },
+    {
+      "path": "local/detections.png",
+      "bytes": 599420,
+      "sha256": "e001563c473ed775069c8a6f78ba2157f39b8ebb860956608244e739f3264a31"
+    },
+    {
+      "path": "local/hip.json",
+      "bytes": 2788,
+      "sha256": "15628cf1dfc7134de637a1f52196e0a44d1c5dceb151db4b869efac41fe3a919"
+    },
+    {
+      "path": "local/import-audit.json",
+      "bytes": 32152,
+      "sha256": "db18bdf6940642fbbb43dd61bb5ae3b03c06f6ac6d38fc74fd7b7886fefc0e64"
+    },
+    {
+      "path": "local/operator-notes.txt",
+      "bytes": 705,
+      "sha256": "81b7f4e9667593db0ade45edbe66423c8c303b5bd72b74a1d3dbcea80301baa6"
+    },
+    {
+      "path": "local/summary.json",
+      "bytes": 68943,
+      "sha256": "6c44e80b4b38b1a7258ae7e79496dfdfa955f1f7455fc169f7c3cc8668a54bb9"
+    },
+    {
+      "path": "local-five-rounds.log",
+      "bytes": 18140,
+      "sha256": "3e90aea61e5bacb3ff79aac3fa24101c2f6b37b85add6c3d75cf4dafdd94d96b"
+    },
+    {
+      "path": "local-launch.json",
+      "bytes": 1343,
+      "sha256": "67bb961237c0ff9f7034f40d834c66e7b87a2bcf2454c1b57458543f6b94bd93"
+    },
+    {
+      "path": "performance-three-gpus.png",
+      "bytes": 221515,
+      "sha256": "13d60ef0c81cf5a8dc066735852f5f75a1e76914f1dd2de9a308bbb296af669e"
+    },
+    {
+      "path": "raw/w7900-large-five-rounds-20261202-080612-069029.zip",
+      "bytes": 15238677,
+      "sha256": "52432487660fa13e47120430eea4730ebd913517eb66ffdb2565cc78b3681f94"
+    },
+    {
+      "path": "README.md",
+      "bytes": 5610,
+      "sha256": "51964f57b7643f57cd428c5e556bb4d91f17c0e38b6ba29eb71e43f7d4f4ab69"
+    },
+    {
+      "path": "recomputed.json",
+      "bytes": 128546,
+      "sha256": "4cdcdf3716d86e17c84237c8312183feb4559f15b682799091f6666973a8a872"
+    },
+    {
+      "path": "stderr-index.json",
+      "bytes": 47,
+      "sha256": "39b14930d5de3c401f5135274111d9e0f730fe56ba9ba861ef6295de9830881f"
+    },
+    {
+      "path": "summary.csv",
+      "bytes": 6947,
+      "sha256": "e7100888038e501e51a1d389d09d25185f55f4b88e057f7bb226d688f297bde4"
+    }
+  ]
+}
