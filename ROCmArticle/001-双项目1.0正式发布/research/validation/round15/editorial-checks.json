@@ -1,0 +1,22 @@
+{
+  "status": "PASS",
+  "articleVersion": "v17",
+  "sections": 7,
+  "packages": 7,
+  "preservedImageFilesAndReferences": 14,
+  "unchangedSections": [
+    1,
+    2,
+    7
+  ],
+  "bothProductIntroductionsUnchanged": true,
+  "localNavigationChecked": 201,
+  "ownRepositoryCodeUrlsResolvedLocally": 19,
+  "externalWebsiteAnchorsInPreview": 0,
+  "issueTaskRows": 27,
+  "issueAcceptanceRows": 9,
+  "onlineRequestsPassed": 25,
+  "priorRounds2Through14Unchanged": true,
+  "deferredSelfAndManifestLinksCheckedWhenSealing": true,
+  "bodySha256": "504d74f1cee93a1f5aa9ed0c22e9b731caff30f5c42a475a29a21ddab8aca4c8"
+}

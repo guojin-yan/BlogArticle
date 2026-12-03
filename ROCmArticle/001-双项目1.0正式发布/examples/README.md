@@ -36,6 +36,8 @@ pwsh -File "$articleDir/examples/run-windows.ps1" -Mode trace
 
 ## 重做 YOLOX Nano 性能实验
 
+这是保留的历史五路消融入口，限定本文 W7900 / `gfx1100` 发布环境；当前三款 GPU 的大模型对照见[完整实测](../06-9070XT与StrixHalo实测.md)。不要将 Nano 的前后处理耗时与大模型的张量到输出耗时混比。
+
 以下脚本下载约 3.7 MB 的模型，并核对 SHA-256。第二轮证据目录另保留实测模型及上游 Apache-2.0 许可。模型来自 Megvii YOLOX `0.1.1rc0`。性能输入是固定的合成 RGB float 像素，不是检测精度数据集。
 
 ```powershell
@@ -55,7 +57,7 @@ pwsh -File "$articleDir/examples/run-windows.ps1" -Mode benchmark -ModelPath $mo
 pwsh -File "$articleDir/examples/run-round2.ps1" -Rounds 5
 ```
 
-输出默认在 `$articleDir/.validation/round2`。Host 复用组只能重放固定输入，不能代表连续新帧；Device+CPU 组保留 H2D/D2H/D2D，前后处理改由 CPU 完成。五组代码、执行顺序、全部逐次数据与解释见[第二轮修订说明](../research/issue-2-修订说明.md)。
+输出默认在 `$articleDir/.validation/round2`；再次执行会写入同一目录，需要保留前次结果时请用 `-OutputRoot` 指定新目录。脚本保留所有轮次日志，任一轮失败后继续采集其他轮次，最终返回非零退出状态。Host 复用组只能重放固定输入，不能代表连续新帧；Device+CPU 组保留 H2D/D2H/D2D，前后处理改由 CPU 完成。五组代码、执行顺序、全部逐次数据与解释见[第二轮修订说明](../research/issue-2-修订说明.md)。
 
 联合路径绑定编译后全部参数，包括 `main:#output_0` 等引擎生成的输出参数，不能只按原始 ONNX 的输入名分配。输出还会做一次 D2D 复制到调用者缓冲区，随后 HIP clamp，再 D2H。
 

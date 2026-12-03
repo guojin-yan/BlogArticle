@@ -1,0 +1,63 @@
+{
+  "status": "PASS",
+  "date": "2026-12-03T09:01:51.2036482+08:00",
+  "scope": "Documented path execution and controlled .NET-command stubs only. No GPU, model inference, compilation or performance measurement.",
+  "pathChecks": [
+    {
+      "name": "HIP_PATH",
+      "usesNativeWindowsSeparators": true
+    },
+    {
+      "name": "ROCM_PATH",
+      "usesNativeWindowsSeparators": true
+    },
+    {
+      "name": "HIP_DEVICE_LIB_PATH",
+      "usesNativeWindowsSeparators": true
+    },
+    {
+      "name": "ROCBLAS_TENSILE_LIBPATH",
+      "usesNativeWindowsSeparators": true
+    },
+    {
+      "name": "HIPBLASLT_TENSILE_LIBPATH",
+      "usesNativeWindowsSeparators": true
+    }
+  ],
+  "powershellParseChecks": [
+    {
+      "path": "examples/run-windows.ps1",
+      "parseErrors": 0
+    },
+    {
+      "path": "examples/run-round2.ps1",
+      "parseErrors": 0
+    },
+    {
+      "path": "portable-validation/Start-Validation.ps1",
+      "parseErrors": 0
+    }
+  ],
+  "processExitControls": [
+    {
+      "case": "pass",
+      "processExitCode": 0,
+      "workerExitCodes": [
+        0,
+        0,
+        0
+      ],
+      "retainedRounds": 3
+    },
+    {
+      "case": "fail",
+      "processExitCode": 1,
+      "workerExitCodes": [
+        0,
+        23,
+        0
+      ],
+      "retainedRounds": 3
+    }
+  ]
+}

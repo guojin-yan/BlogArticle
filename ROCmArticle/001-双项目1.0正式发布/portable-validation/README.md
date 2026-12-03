@@ -1,5 +1,7 @@
 # 9070 XT / Strix Halo：Windows 离线验证包
 
+本页用于作者单独提供的 `ROCm-DeviceValidation-Win64-20261130.zip`。约 2.9 GB 的完整包尚未放到公开下载地址；克隆文章仓库得到的是源码、说明和结果证据。需要原包复测时请向作者索取，包身份见[交付记录](../research/validation/round12/delivery.json)。
+
 把**完整 ZIP 解压**到目标机的英文短目录，例如 `C:\RocmCheck`。模型、真实照片、.NET 10 运行时、C# 接口、MIGraphX、ROCm 计算库、三种架构设备数据与应用本地 VC CRT 均随包提供；不需要联网还原 NuGet，不需要安装 Python、Visual Studio 或 .NET SDK。目标机仍须已安装支持其 GPU 的 AMD 驱动。
 
 建议预留至少 **15 GB 磁盘空间**。完整模型和设备库使文件较大，使用 NTFS/exFAT 的 U 盘传递；完整解压后再启动。
@@ -81,7 +83,7 @@ Start-Validation.cmd -Label 9070xt -Models yolox-x
 收到结果后可在文章工作区运行：
 
 ```powershell
-python ./ROCmArticle/001-双项目1.0正式发布/portable-validation/import-results.py '返回的结果.zip'
+python ./ROCmArticle/001-双项目1.0正式发布/portable-validation/import-results.py '返回的结果.zip' --bundle-manifest './ROCmArticle/001-双项目1.0正式发布/research/validation/round12/bundle-manifest.json'
 ```
 
-导入器核对清单、样本分位数、正确性和子进程退出状态，并与本机保存的交付包清单比对，生成文章汇总并保留全部原文件。导入其他历史包时用 `--bundle-manifest` 指向当时的清单。哈希用于发现文件变化，不能替代对操作者和运行情况的确认。正文在结果回传前不填入预期速度或兼容性 PASS。
+以上从文章仓库根目录执行，需要 Python 3.11 或更新版本。导入器核对清单、样本分位数、正确性和子进程退出状态，并与仓库内保存的原交付清单比对，生成文章汇总并保留全部原文件；无需本机存在大包的组装目录。其他版本的包应改用其对应清单。哈希用于发现文件变化，不能替代对操作者和运行情况的确认。

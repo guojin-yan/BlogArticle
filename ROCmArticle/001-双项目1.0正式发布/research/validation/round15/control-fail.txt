@@ -1,0 +1,11 @@
+Round 1/3; seed=20261121; independent process
+Round 2/3; seed=20261122; independent process
+WARNING: Round 2 failed; evidence retained
+Round 3/3; seed=20261123; independent process
+All requested rounds finished; inspect every result and failure, not only the fastest.
+Exception: E:\BlogArticle\ROCmArticle\001-双项目1.0正式发布\examples\run-round2.ps1:52
+Line |
+  52 |  … nt -gt 0) { throw "Rounds $($failedRounds -join ', ') failed; all log …
+     |                ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+     | Rounds 2 failed; all logs and exit records retained in
+     | E:\BlogArticle\ROCmArticle\.tools\detail-review-9073259d265f4219bc1b6515fd5d5213\fail

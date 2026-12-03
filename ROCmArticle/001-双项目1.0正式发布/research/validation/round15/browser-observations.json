@@ -1,0 +1,25 @@
+{
+  "reviewDate": "2026-12-03",
+  "method": "Actual in-app browser observation of the generated localhost article preview via cua_repl",
+  "desktop": {
+    "width": 1280,
+    "height": 720,
+    "documentScrollWidth": 1265,
+    "loadedArticleImages": 14,
+    "externalWebsiteAnchors": 0,
+    "visuallyChecked": "Platform table and three-GPU comparison table; no overlapping text observed"
+  },
+  "narrow": {
+    "width": 390,
+    "height": 844,
+    "documentScrollWidth": 375,
+    "brokenArticleImages": 0,
+    "overflowTableContainers": 6,
+    "horizontalPageOverflow": false,
+    "visuallyChecked": "Text, real case image, long code block and platform section; scrolling remains inside code/table containers"
+  },
+  "temporaryViewportReset": true,
+  "temporaryTabClosed": true,
+  "newGpuExecution": false,
+  "newScreenshotEvidenceSaved": false
+}

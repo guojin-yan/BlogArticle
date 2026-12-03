@@ -1,0 +1,209 @@
+{
+  "reviewedAt": "2026-12-03T00:58:32.693251+00:00",
+  "scope": "Public NuGet version indices and article source URLs only. No GPU rerun.",
+  "requests": [
+    {
+      "kind": "nuget-version",
+      "package": "JYPPX.ROCm.HIP.CSharp.API",
+      "version": "1.0.0",
+      "url": "https://api.nuget.org/v3-flatcontainer/jyppx.rocm.hip.csharp.api/index.json",
+      "status": 200,
+      "finalUrl": "https://api.nuget.org/v3-flatcontainer/jyppx.rocm.hip.csharp.api/index.json",
+      "indexSha256": "47b62af5edc0f67ff0f2caf796853fe3d3a0f736f614721db9feaf756fb7f24d",
+      "versionExists": true,
+      "passed": true
+    },
+    {
+      "kind": "nuget-version",
+      "package": "JYPPX.ROCm.HIP.CSharp.API.Runtime.win-x64",
+      "version": "10.1.0",
+      "url": "https://api.nuget.org/v3-flatcontainer/jyppx.rocm.hip.csharp.api.runtime.win-x64/index.json",
+      "status": 200,
+      "finalUrl": "https://api.nuget.org/v3-flatcontainer/jyppx.rocm.hip.csharp.api.runtime.win-x64/index.json",
+      "indexSha256": "8ffaf45a1c9099dc301f469405b4ea9f65c7901a95a89dc6d7979f6692c012bf",
+      "versionExists": true,
+      "passed": true
+    },
+    {
+      "kind": "nuget-version",
+      "package": "JYPPX.ROCm.HIP.CSharp.API.Runtime.ubuntu.24.04-x64",
+      "version": "10.1.0",
+      "url": "https://api.nuget.org/v3-flatcontainer/jyppx.rocm.hip.csharp.api.runtime.ubuntu.24.04-x64/index.json",
+      "status": 200,
+      "finalUrl": "https://api.nuget.org/v3-flatcontainer/jyppx.rocm.hip.csharp.api.runtime.ubuntu.24.04-x64/index.json",
+      "indexSha256": "81160f4540c678ebda204a71eb83eebb759bfeafaffe7cb8667fc4b40c5ba812",
+      "versionExists": true,
+      "passed": true
+    },
+    {
+      "kind": "nuget-version",
+      "package": "JYPPX.ROCm.MIGraphX.CSharp.API",
+      "version": "1.0.0",
+      "url": "https://api.nuget.org/v3-flatcontainer/jyppx.rocm.migraphx.csharp.api/index.json",
+      "status": 200,
+      "finalUrl": "https://api.nuget.org/v3-flatcontainer/jyppx.rocm.migraphx.csharp.api/index.json",
+      "indexSha256": "b53a499027fc55e5a9c2170f18ee211dcf25040b0f565aadac255dc8bb425687",
+      "versionExists": true,
+      "passed": true
+    },
+    {
+      "kind": "nuget-version",
+      "package": "JYPPX.ROCm.MIGraphX.CSharp.API.HIP.Interop",
+      "version": "1.0.0",
+      "url": "https://api.nuget.org/v3-flatcontainer/jyppx.rocm.migraphx.csharp.api.hip.interop/index.json",
+      "status": 200,
+      "finalUrl": "https://api.nuget.org/v3-flatcontainer/jyppx.rocm.migraphx.csharp.api.hip.interop/index.json",
+      "indexSha256": "b53a499027fc55e5a9c2170f18ee211dcf25040b0f565aadac255dc8bb425687",
+      "versionExists": true,
+      "passed": true
+    },
+    {
+      "kind": "nuget-version",
+      "package": "JYPPX.ROCm.MIGraphX.CSharp.API.Runtime.win-x64",
+      "version": "1.0.0",
+      "url": "https://api.nuget.org/v3-flatcontainer/jyppx.rocm.migraphx.csharp.api.runtime.win-x64/index.json",
+      "status": 200,
+      "finalUrl": "https://api.nuget.org/v3-flatcontainer/jyppx.rocm.migraphx.csharp.api.runtime.win-x64/index.json",
+      "indexSha256": "ec85d9cad50186befc24e881f3a007250a4d3caba7592891c2b54dcc5e4d1f51",
+      "versionExists": true,
+      "passed": true
+    },
+    {
+      "kind": "nuget-version",
+      "package": "JYPPX.ROCm.MIGraphX.CSharp.API.Runtime.ubuntu.24.04-x64",
+      "version": "1.0.0",
+      "url": "https://api.nuget.org/v3-flatcontainer/jyppx.rocm.migraphx.csharp.api.runtime.ubuntu.24.04-x64/index.json",
+      "status": 200,
+      "finalUrl": "https://api.nuget.org/v3-flatcontainer/jyppx.rocm.migraphx.csharp.api.runtime.ubuntu.24.04-x64/index.json",
+      "indexSha256": "ec85d9cad50186befc24e881f3a007250a4d3caba7592891c2b54dcc5e4d1f51",
+      "versionExists": true,
+      "passed": true
+    },
+    {
+      "kind": "reader-source-url",
+      "url": "https://archive.ics.uci.edu/dataset/447/condition+monitoring+of+hydraulic+systems",
+      "status": 200,
+      "finalUrl": "https://archive.ics.uci.edu/dataset/447/condition+monitoring+of+hydraulic+systems",
+      "passed": true
+    },
+    {
+      "kind": "reader-source-url",
+      "url": "https://github.com/Megvii-BaseDetection/YOLOX/releases/download/0.1.1rc0/yolox_nano.onnx",
+      "status": 200,
+      "finalUrl": "https://release-assets.githubusercontent.com/github-production-release-asset/386811486/9c557b2e-ee35-434d-8e68-312fa1f7df1d?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-03T01%3A52%3A14Z&rscd=attachment%3B+filename%3Dyolox_nano.onnx&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-03T00%3A51%3A21Z&ske=2026-12-03T01%3A52%3A14Z&sks=b&skv=2018-11-09&sig=Nq2TXPVYU2zuvlV%2BD2dxyjUGCbRQOjrEdqpwmooCJiQ%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NjI1OTgxMSwibmJmIjoxNzk2MjU5NTExLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.CvIm3YA-9ZWpyXh0bq9BF1WOMjlwRugVrlP2UO9xhpY&response-content-disposition=attachment%3B%20filename%3Dyolox_nano.onnx&response-content-type=application%2Foctet-stream",
+      "passed": true
+    },
+    {
+      "kind": "reader-source-url",
+      "url": "https://github.com/amazon-science/spot-diff",
+      "status": 200,
+      "finalUrl": "https://github.com/amazon-science/spot-diff",
+      "passed": true
+    },
+    {
+      "kind": "reader-source-url",
+      "url": "https://github.com/google-research-datasets/hiertext",
+      "status": 200,
+      "finalUrl": "https://github.com/google-research-datasets/hiertext",
+      "passed": true
+    },
+    {
+      "kind": "reader-source-url",
+      "url": "https://github.com/guojin-yan/BlogArticle.git",
+      "status": 200,
+      "finalUrl": "https://github.com/guojin-yan/BlogArticle",
+      "passed": true
+    },
+    {
+      "kind": "reader-source-url",
+      "url": "https://github.com/guojin-yan/HIP-CSharp-API",
+      "status": 200,
+      "finalUrl": "https://github.com/guojin-yan/HIP-CSharp-API",
+      "passed": true
+    },
+    {
+      "kind": "reader-source-url",
+      "url": "https://github.com/guojin-yan/HIP-CSharp-API/blob/b18bb40ef9b85a4c09747ea8b42e2382d261f0e3/docs/guides/runtime-distribution-10.1.0.md",
+      "status": 200,
+      "finalUrl": "https://github.com/guojin-yan/HIP-CSharp-API/blob/b18bb40ef9b85a4c09747ea8b42e2382d261f0e3/docs/guides/runtime-distribution-10.1.0.md",
+      "passed": true
+    },
+    {
+      "kind": "reader-source-url",
+      "url": "https://github.com/guojin-yan/MIGraphX-CSharp-API",
+      "status": 200,
+      "finalUrl": "https://github.com/guojin-yan/MIGraphX-CSharp-API",
+      "passed": true
+    },
+    {
+      "kind": "reader-source-url",
+      "url": "https://github.com/guojin-yan/MIGraphX-CSharp-API/blob/v1.0.0/docs/guides/runtime-deployment.md",
+      "status": 200,
+      "finalUrl": "https://github.com/guojin-yan/MIGraphX-CSharp-API/blob/v1.0.0/docs/guides/runtime-deployment.md",
+      "passed": true
+    },
+    {
+      "kind": "reader-source-url",
+      "url": "https://github.com/guojin-yan/MIGraphX-CSharp-API/tree/v1.0.0/samples",
+      "status": 200,
+      "finalUrl": "https://github.com/guojin-yan/MIGraphX-CSharp-API/tree/v1.0.0/samples",
+      "passed": true
+    },
+    {
+      "kind": "reader-source-url",
+      "url": "https://github.com/guojin-yan/ROCm-CSharp-Projects",
+      "status": 200,
+      "finalUrl": "https://github.com/guojin-yan/ROCm-CSharp-Projects",
+      "passed": true
+    },
+    {
+      "kind": "reader-source-url",
+      "url": "https://github.com/guojin-yan/ROCm-CSharp-Projects/tree/2f70b96267484b441fa726a3d496b8cc55d47219/projects/DocumentEvidence",
+      "status": 200,
+      "finalUrl": "https://github.com/guojin-yan/ROCm-CSharp-Projects/tree/2f70b96267484b441fa726a3d496b8cc55d47219/projects/DocumentEvidence",
+      "passed": true
+    },
+    {
+      "kind": "reader-source-url",
+      "url": "https://github.com/guojin-yan/ROCm-CSharp-Projects/tree/2f70b96267484b441fa726a3d496b8cc55d47219/projects/IndustrialInspection",
+      "status": 200,
+      "finalUrl": "https://github.com/guojin-yan/ROCm-CSharp-Projects/tree/2f70b96267484b441fa726a3d496b8cc55d47219/projects/IndustrialInspection",
+      "passed": true
+    },
+    {
+      "kind": "reader-source-url",
+      "url": "https://github.com/guojin-yan/ROCm-CSharp-Projects/tree/2f70b96267484b441fa726a3d496b8cc55d47219/projects/SignalDiagnostics",
+      "status": 200,
+      "finalUrl": "https://github.com/guojin-yan/ROCm-CSharp-Projects/tree/2f70b96267484b441fa726a3d496b8cc55d47219/projects/SignalDiagnostics",
+      "passed": true
+    },
+    {
+      "kind": "reader-source-url",
+      "url": "https://github.com/guojin-yan/ROCm-CSharp-Projects/tree/2f70b96267484b441fa726a3d496b8cc55d47219/projects/VideoEventSearch",
+      "status": 200,
+      "finalUrl": "https://github.com/guojin-yan/ROCm-CSharp-Projects/tree/2f70b96267484b441fa726a3d496b8cc55d47219/projects/VideoEventSearch",
+      "passed": true
+    },
+    {
+      "kind": "reader-source-url",
+      "url": "https://images.nasa.gov/details/KSC-20200530-MH-AJW02-0003-SpaceX_Demo-2_Walkout_Hallway_and_C7_Exit_4K",
+      "status": 200,
+      "finalUrl": "https://images.nasa.gov/details/KSC-20200530-MH-AJW02-0003-SpaceX_Demo-2_Walkout_Hallway_and_C7_Exit_4K",
+      "passed": true
+    },
+    {
+      "kind": "reader-source-url",
+      "url": "https://raw.githubusercontent.com/scikit-image/scikit-image/v0.19.3/skimage/data/astronaut.png",
+      "status": 200,
+      "finalUrl": "https://raw.githubusercontent.com/scikit-image/scikit-image/v0.19.3/skimage/data/astronaut.png",
+      "passed": true
+    },
+    {
+      "kind": "reader-source-url",
+      "url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+      "status": 200,
+      "finalUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+      "passed": true
+    }
+  ]
+}

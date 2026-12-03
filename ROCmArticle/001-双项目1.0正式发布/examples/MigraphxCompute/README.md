@@ -36,4 +36,4 @@ pwsh -File './ROCmArticle/001-双项目1.0正式发布/examples/run-windows.ps1'
 
 所有模式均可传 `--output PATH`；输入/输出参数是键值对。`detect` 固定为 YOLOX Nano 416、COCO 80 类 raw 输出，不是任意 ONNX 检测器。Host 参数深拷贝且无原地更新接口，复用组仅固定输入重放。`cache-kind compiled` 当前是失败复现分支，默认 `parsed`。
 
-可复制的照片下载/hash检查、缓存三进程命令、五轮入口和许可见[上级说明](../README.md)。结果与边界见[第二轮修订说明](../../research/issue-2-修订说明.md)。历史 `benchmark` 模式保留三条路径和 Warm API 计时，正文采用新五轮消融结果。
+可复制的照片下载/hash检查、缓存三进程命令、五轮入口和许可见[上级说明](../README.md)。Nano 的 `benchmark` 三路径与 `ablation` 五路径属于[历史实验](../../research/issue-2-修订说明.md)；当前正文的三款 GPU 性能表统一采用 ResNet-152 v2 与 YOLOX-X，见[完整实测](../../06-9070XT与StrixHalo实测.md)。两组计时范围不同，不混算加速比。

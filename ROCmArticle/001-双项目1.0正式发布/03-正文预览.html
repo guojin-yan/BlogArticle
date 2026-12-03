@@ -1,6 +1,6 @@
 <!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>C# 也能玩转 AMD GPU：从自定义计算到 AI 推理，让你的项目也加速起来</title><style>
 :root{--ink:#18243b;--muted:#65738b;--line:#e2e8f2;--violet:#6754d8}*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:28px}body{margin:0;background:#f2f5fa;color:var(--ink);font-family:Segoe UI,Microsoft YaHei,sans-serif;line-height:1.95}.masthead{background:#090e24;color:#aebbdc;padding:16px max(28px,calc((100vw - 1200px)/2));font-size:13px;letter-spacing:1px}.masthead b{color:white}.hero{max-width:1200px;margin:46px auto 32px;padding:0 30px}.eyebrow{font-size:12px;letter-spacing:2px;color:var(--violet);font-weight:700}.hero h1{font-size:clamp(30px,4vw,46px);line-height:1.35;letter-spacing:-1px;margin:14px 0}.meta{font-size:13px;color:var(--muted)}.layout{max-width:1200px;padding:0 30px 70px;margin:auto;display:grid;grid-template-columns:minmax(0,900px) 210px;gap:34px;align-items:start}article{min-width:0;background:white;border:1px solid var(--line);border-radius:18px;padding:38px 44px;box-shadow:0 8px 30px #29376006}article>p:first-child{font-size:19px;line-height:1.8;margin-top:0}p{margin:17px 0}h2{margin:58px 0 20px;font-size:26px;line-height:1.5;border-top:1px solid var(--line);padding-top:34px}h3{font-size:21px;line-height:1.5;margin:34px 0 14px}strong{font-weight:650;color:#202b48}img{display:block;width:100%;height:auto;border-radius:12px;margin:24px auto}p:has(>em:only-child){font-size:13px;line-height:1.7;color:var(--muted);text-align:center;margin-top:-10px}blockquote{margin:24px 0;border-left:4px solid #8977ed;padding:14px 20px;background:#f5f3ff;border-radius:0 9px 9px 0;color:#4d4d71}blockquote p{margin:0}code{font-family:Cascadia Code,Consolas,monospace;font-size:.87em;background:#f0f3f9;color:#545094;border-radius:5px;padding:2px 5px;overflow-wrap:anywhere}pre{overflow:auto;background:#10182c;border-radius:12px;color:#dce9ff;padding:23px 22px;line-height:1.75;font-size:13px}pre code{background:transparent;padding:0;color:inherit;white-space:pre;overflow-wrap:normal}.table-scroll{overflow-x:auto;margin:24px 0;border:1px solid var(--line);border-radius:11px}table{border-collapse:collapse;width:100%;font-size:13px;line-height:1.7}th{background:#edf1f8;color:#40506d;text-align:left;font-weight:650;white-space:nowrap}td,th{padding:12px 14px;border-bottom:1px solid var(--line);vertical-align:top}tr:last-child td{border-bottom:none}td{min-width:130px}td:last-child{overflow-wrap:anywhere}td code{font-size:12px}aside{position:sticky;top:24px;font-size:12px;color:var(--muted);padding-top:12px}aside h4{margin:0 0 12px;color:#3b4661}.toc ul{list-style:none;padding:0;margin:0}.toc li{line-height:1.6;margin:12px 0}.toc a{color:var(--muted);text-decoration:none;display:block;border-left:2px solid transparent;padding-left:12px}.toc a:hover{color:var(--violet);border-color:var(--violet)}.review-tip{border-top:1px solid var(--line);margin-top:24px;padding-top:18px;font-size:12px;line-height:1.75}footer{text-align:center;padding:0 20px 40px;font-size:12px;color:var(--muted)}@media(max-width:1000px){.layout{grid-template-columns:minmax(0,1fr)}aside{display:none}}@media(max-width:600px){.hero{padding:0 18px;margin-top:28px}.hero h1{font-size:29px}.layout{padding:0 10px 30px}article{padding:22px 18px;border-radius:12px}h2{font-size:23px;margin-top:44px}h3{font-size:19px}pre{font-size:11px;padding:20px 13px}td,th{padding:10px}img{border-radius:9px}.masthead{padding:12px 18px}}@media print{.masthead,aside{display:none}.hero,.layout{padding:0;max-width:none;margin:0;display:block}article{border:none;box-shadow:none;padding:0}h2{break-after:avoid}img,pre,table{break-inside:avoid}}
-article a{color:#5145af;text-underline-offset:3px;overflow-wrap:anywhere}article a:hover{color:#352878}a code{color:inherit}</style></head><body><div class="masthead"><b>椒颜皮皮虾</b> / ROCm × C# / ARTICLE 001</div><header class="hero"><div class="eyebrow">OPEN SOURCE · RELEASE 1.0.0</div><h1>C# 也能玩转 AMD GPU：从自定义计算到 AI 推理，让你的项目也加速起来</h1><div class="meta">Guojin Yan · 2026-12-02 · v16，W7900 / 9070 XT / 8060S 三款 GPU 大模型实测</div></header><main class="layout"><article>
+article a{color:#5145af;text-underline-offset:3px;overflow-wrap:anywhere}article a:hover{color:#352878}a code{color:inherit}</style></head><body><div class="masthead"><b>椒颜皮皮虾</b> / ROCm × C# / ARTICLE 001</div><header class="hero"><div class="eyebrow">OPEN SOURCE · RELEASE 1.0.0</div><h1>C# 也能玩转 AMD GPU：从自定义计算到 AI 推理，让你的项目也加速起来</h1><div class="meta">Guojin Yan · 2026-12-03 · v17，三款 GPU 大模型实测与细节复核</div></header><main class="layout"><article>
 <p><strong>用熟悉的 C#/.NET，调用 AMD GPU 做自定义计算、ONNX 推理和模型前后处理。</strong></p>
 <p><img alt="C# 连接 HIP 自定义计算与 MIGraphX ONNX 推理，共同使用 AMD GPU" src="assets/01-cover-v2.png" /></p>
 <p><em>AIGC 概念封面，非实测截图。</em></p>
@@ -125,7 +125,7 @@ https://github.com/guojin-yan/MIGraphX-CSharp-API/tree/v1.0.0/samples
 </tbody>
 </table></div>
 <p>版本分别对应不同组件：<strong>Core/适配器 <code>1.0.0</code>、HIP Runtime <code>10.1.0</code>、MIGraphX Runtime <code>1.0.0</code>（引擎 <code>2.18.0</code>）</strong>。联合工程需一起核对版本，清理输出目录中的旧原生库。</p>
-<p><strong>已发布的 Windows MIGraphX 引擎由我基于 AMD 源码和 Windows 适配补丁构建，设备代码针对 gfx1100</strong>；Ubuntu 引擎采用 AMD 二进制并调整 ELF 加载路径。源码身份、哈希与依赖见包内 <code>native-manifest.json</code>，第三方许可见 <code>licenses/</code>。第六节的 9070 XT / Strix Halo 使用另行构建的多架构验证包，与这里的发布包分别标识。</p>
+<p><strong>已发布的 Windows MIGraphX 引擎由我基于 AMD 源码和 Windows 适配补丁构建，设备代码针对 gfx1100</strong>；Ubuntu 引擎采用 AMD 二进制并调整 ELF 加载路径。源码身份、哈希与依赖见包内 <code>native-manifest.json</code>，第三方许可见 <code>licenses/</code>。第六节的三款 GPU 大模型对照统一使用另行构建的多架构验证包，与这里的发布包分别标识。</p>
 <p>MIGraphX 还需要 <strong>ROCm 10.1 的 HIP/HIPRTC、COMGR、MIOpen、rocBLAS、hipBLASLt、GPU 设备数据和 bitcode</strong>。驱动另装，Windows 另需 VC++ x64 运行库；NuGet 不安装完整 ROCm。同一进程保持同一套原生库。</p>
 <p>安装配置见下方指南。AMD 维护上游 HIP/MIGraphX，我维护 C# 封装与项目分发；项目发布与测试不代表 AMD 官方认证。</p>
 <pre><code class="language-text">MIGraphX 部署指南
@@ -137,7 +137,7 @@ https://github.com/guojin-yan/HIP-CSharp-API/blob/b18bb40ef9b85a4c09747ea8b42e23
 <h2 id="_1">四、从零运行，再验证计算结果</h2>
 <p>本文命令的实际 GPU 基线是 <strong>Radeon PRO W7900 / gfx1100、Windows 11、ROCm 10.1、MIGraphX 2.18</strong>。</p>
 <h3 id="_2">先检查环境，按用途安装</h3>
-<p>示例使用 .NET 10。安装好上述依赖后，先确认 SDK 和设备：</p>
+<p>示例使用 x64 .NET 10 SDK。安装好上述依赖后，先确认 SDK 和设备：</p>
 <pre><code class="language-powershell">dotnet --list-sdks
 Get-CimInstance Win32_VideoController | Select-Object Name, DriverVersion
 </code></pre>
@@ -168,7 +168,7 @@ Get-CimInstance Win32_VideoController | Select-Object Name, DriverVersion
 </tr>
 </tbody>
 </table></div>
-<p>例如先建一个 ONNX 工程：</p>
+<p>例如先建一个 ONNX 工程并安装包：</p>
 <pre><code class="language-powershell">dotnet new console -n MyOnnx -f net10.0
 cd MyOnnx
 dotnet add package JYPPX.ROCm.MIGraphX.CSharp.API --version 1.0.0
@@ -177,7 +177,7 @@ dotnet add package JYPPX.ROCm.MIGraphX.CSharp.API.Runtime.win-x64 --version 1.0.
 dotnet add package JYPPX.ROCm.HIP.CSharp.API --version 1.0.0
 dotnet add package JYPPX.ROCm.MIGraphX.CSharp.API.HIP.Interop --version 1.0.0
 </code></pre>
-<p>也可以直接运行随文示例。在准备存放源码的目录打开 <strong>PowerShell 7</strong>：</p>
+<p>以上先完成建项和选包；模型与推理代码可参考下面的随文示例。在准备存放源码的目录打开 <strong>PowerShell 7</strong>：</p>
 <pre><code class="language-powershell">git clone https://github.com/guojin-yan/BlogArticle.git
 Set-Location './BlogArticle'
 $articleDir = (Resolve-Path './ROCmArticle/001-双项目1.0正式发布').Path
@@ -231,7 +231,7 @@ https://github.com/guojin-yan/BlogArticle/blob/main/ROCmArticle/001-双项目1.0
 <p>想看实际执行记录，在上面的终端继续执行：</p>
 <pre><code class="language-powershell">pwsh -File &quot;$articleDir/examples/run-windows.ps1&quot; -Mode trace
 </code></pre>
-<p>本轮编译图与执行跟踪出现了以下 GPU 指令：</p>
+<p>2026-11-21 的编译图与执行跟踪出现了以下 GPU 执行节点：</p>
 <pre><code class="language-text">gpu::code_object[symbol_name=mul_add_relu_kernel,global=2048,local=1024,...]
 hip::copy_from_gpu
 hip::sync_stream
@@ -302,7 +302,7 @@ https://github.com/guojin-yan/BlogArticle/blob/main/ROCmArticle/001-双项目1.0
 <p>模型跑通后，接下来要处理的是模型之外的工作。例如图片通常需要调整数据布局、归一化，输出还要做数值变换或筛选。HIP 负责这些自定义步骤，MIGraphX 负责模型执行，C# 将它们组织成一条业务流程。</p>
 <p><img alt="C#、两个独立 Core、可选 HIP 适配器与 AMD GPU 的关系" src="assets/02-api-architecture-v3.png" /></p>
 <p><em>AIGC 架构示意图，非实测截图。</em></p>
-<p>联合示例执行 <strong>主机 HWC float → H2D → HIP 转 CHW → MIGraphX → D2D → HIP clamp → D2H → 同步</strong>。HWC、CHW 表示图像按像素或按通道排列；H2D 是主机到设备上传，D2H 是设备到主机下载，D2D 是设备内复制。</p>
+<p>随文 Nano 消融实验的联合路径执行 <strong>主机 HWC float → H2D → HIP 转 CHW → MIGraphX → D2D → HIP clamp → D2H → 同步</strong>。HWC、CHW 表示图像按像素或按通道排列；H2D 是主机到设备上传，D2H 是设备到主机下载，D2D 是设备内复制。</p>
 <p><strong>这条路径的价值在于让中间步骤衔接在设备上</strong>：布局变换后直接交给模型，模型结果继续交给 HIP 处理，最后再取回。HIP.Interop 在同一 Stream 上组织顺序，资源保留到任务完成。其中 <code>RunDeviceIntoAsync</code> 仍会复制输出到调用者缓冲区，有传输和同步成本，不能称为零拷贝。</p>
 <p>下面四个应用展示业务用法，每例附源码与真实数据来源。卡通配图均为 <strong>AIGC 流程示意图，非实测截图</strong>；其后的工作台或报告图来自实际程序。</p>
 <h3 id="surfacelab">SurfaceLab：工业图像检测与复核</h3>
@@ -425,7 +425,7 @@ https://www.nasa.gov/nasa-brand-center/images-and-media/
 </tr>
 </tbody>
 </table></div>
-<p><strong>本机五轮：CPU 与两条 GPU 路径怎么选？</strong> 同机比较如下，完整 P95 和各轮范围放在配套资料中：</p>
+<p><strong>本机五轮：CPU 与两条 GPU 路径怎么选？</strong> Host I/O 由引擎管理主机张量与传输；Device I/O 由应用预分配 HIP 缓冲区并组织拷贝。两条 GPU 路径都计入传输与同步，完整 P95 和各轮范围见配套资料。</p>
 <div class="table-scroll"><table>
 <thead>
 <tr>
@@ -474,9 +474,9 @@ https://www.nasa.gov/nasa-brand-center/images-and-media/
 </tr>
 </tbody>
 </table></div>
-<p>以本机 YOLOX-X 为例，Device I/O 的单张 P50 从 CPU 的 <strong>391.39 ms</strong> 缩短到 <strong>24.28 ms</strong>，在这组负载下约为 <strong>16.1 倍</strong>加速；具体收益仍要结合批量与数据路径判断。</p>
+<p>以本机 YOLOX-X 为例，Device I/O 的单张 P50 从 ORT CPU 的 <strong>391.39 ms</strong> 缩短到 MIGraphX GPU 的 <strong>24.28 ms</strong>，在这组负载下约为 <strong>16.1 倍</strong>加速。这是两种推理引擎与数据路径的整体比较，具体收益还要结合批量和自己的输入判断。</p>
 <p>这组数据把<strong>模型规模、批量和数据路径</strong>放到一起比较。CPU 对照来自各自所在主机；W7900 的 5900XT 与另外两款 GPU 的 Max+ PRO 395 不同，驱动和连接方式也不同，因此三列反映具体整机部署效果，不能把差值全归为 GPU 算力。</p>
-<p><strong>测法与范围</strong>：W7900 实测于 2026-12-02，另外两款为 2026-12-01。每项每轮独立进程、预热 10 次、测量 30 次，共 <strong>132 个正式进程、3,960 个样本</strong>。计时从预处理后的主机 NCHW 张量到主机原始输出，<strong>包含传输、接口所需复制与同步，不含图像预处理、NMS 和编译</strong>；batch 内重复同图，不评业务精度。</p>
+<p><strong>测法与范围</strong>：W7900 实测于 2026-12-02，另外两款为 2026-12-01。每项每轮独立进程、预热 10 次、测量 30 次，共 <strong>132 个正式进程、3,960 个样本</strong>。计时从预处理后的主机 NCHW 张量（批量×通道×高×宽）到主机原始输出，<strong>包含传输、接口所需复制与同步，不含图像预处理、NMS 和编译</strong>；batch 内重复同图，不评业务精度。</p>
 <p><strong>启动成本另计</strong>：Device I/O 初始化的各组中位数为 <strong>33.9–74.8 秒</strong>，各轮首次调用与更慢的首轮也完整保留；未清系统/驱动缓存。长驻应用应复用已编译程序，低频调用要把初始化纳入总成本。</p>
 <p>本次使用 <strong>MIGraphX 2.18 多架构验证包</strong>，设备库包含 <code>gfx1100/gfx1151/gfx1201</code>，结合 ROCm 10.1 计算库与 C# API 1.0.0。它与原 <code>gfx1100</code> 发布 Runtime 分别标识；36 项完整对照、实际输出和原始 ZIP 见配套资料。</p>
 <pre><code class="language-text">三款 GPU 大模型实测
@@ -485,7 +485,7 @@ https://github.com/guojin-yan/BlogArticle/blob/main/ROCmArticle/001-双项目1.0
 <h3 id="_8">接入前留意</h3>
 <ul>
 <li><strong>兼容性</strong>：随文脚本已修正 Windows hipBLASLt 路径分隔符，MatMul、PCB 模型与 OCR 重新通过编译；小 INT8 未复跑，Windows 引擎不含 TensorFlow importer。</li>
-<li><strong>缓存</strong>：未编译图跨进程命中后仍需 <strong>27–32 秒</strong>编译；中文路径保存、已编译 YOLOX 图载入后重编译失败，不能承诺命中即免编译。</li>
+<li><strong>缓存</strong>：历史 Nano 实验的未编译图跨进程命中后仍需 <strong>27–32 秒</strong>编译；中文路径保存、已编译图载入后重编译失败，不能承诺命中即免编译。</li>
 <li><strong>测量限制</strong>：无独立 Kernel Profiler、干净冷启动或进程峰值显存数据，未锁 GPU 时钟与功耗。</li>
 <li><strong>应用验证</strong>：第三轮 264 项测试通过；四案例保留漏检、错字与待复核事件，视频仍有 MIOpen/rocBLAS 候选错误日志。业务精度与生产验收需另验。</li>
 </ul>

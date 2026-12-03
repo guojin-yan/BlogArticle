@@ -1,0 +1,161 @@
+{
+  "schema": "article-detail-review-round15/1",
+  "articleBaseline": "ed1e45a",
+  "createdAt": "2026-12-03T01:08:52.595231+00:00",
+  "articleVersion": "v17",
+  "scope": "Editorial, path and controlled script checks, original measurement recheck and browser observation. No new GPU execution or saved screenshot evidence.",
+  "sources": [
+    {
+      "path": "ROCmArticle/README.md",
+      "bytes": 4339,
+      "sha256": "edfb82e71bce04d4b86247129211c618b164c23a48b84d7e3d2d8bab62f4fec0"
+    },
+    {
+      "path": "ROCmArticle/001-双项目1.0正式发布/00-文章规划.md",
+      "bytes": 12954,
+      "sha256": "148a5ef31aa4e5395df174aa06d103bd00cee698c0d2760bf539a8261eaf8ff7"
+    },
+    {
+      "path": "ROCmArticle/001-双项目1.0正式发布/01-事实与来源.md",
+      "bytes": 34053,
+      "sha256": "28c1ff2fea153c4f621c087dc02c4af3928ffe4a8597f42a0c2c8370d79a38c8"
+    },
+    {
+      "path": "ROCmArticle/001-双项目1.0正式发布/03-正文.md",
+      "bytes": 31147,
+      "sha256": "504d74f1cee93a1f5aa9ed0c22e9b731caff30f5c42a475a29a21ddab8aca4c8"
+    },
+    {
+      "path": "ROCmArticle/001-双项目1.0正式发布/03-正文预览.html",
+      "bytes": 41772,
+      "sha256": "7a9b421b44cbf44ae152721dec6983c8952f11f5faf6edf75aada8370889cb43"
+    },
+    {
+      "path": "ROCmArticle/001-双项目1.0正式发布/04-编辑记录.md",
+      "bytes": 30793,
+      "sha256": "581ed50fdee8f9d444bfe581e3772c3629c19b10aeb2d68099f0274e47dbd19c"
+    },
+    {
+      "path": "ROCmArticle/001-双项目1.0正式发布/05-上手与验证.md",
+      "bytes": 36675,
+      "sha256": "b554fbbe1b565f2bc86ab27e8ff5c63684f0b54f02b3cb655932c1ce7de5b12c"
+    },
+    {
+      "path": "ROCmArticle/001-双项目1.0正式发布/06-9070XT与StrixHalo实测.md",
+      "bytes": 12388,
+      "sha256": "6a8b75035c894cac46b682182d58a6f74b6b88d371f0ae06e156ae60516c1c16"
+    },
+    {
+      "path": "ROCmArticle/001-双项目1.0正式发布/examples/README.md",
+      "bytes": 10918,
+      "sha256": "55251b527a697dd7c7adadc04a5b6ab1fa349d00ac6572f8e01c9feada4fd077"
+    },
+    {
+      "path": "ROCmArticle/001-双项目1.0正式发布/examples/MigraphxCompute/README.md",
+      "bytes": 3064,
+      "sha256": "22fd5a271c21444eb0fab19614806200b46c0e83660a69b9253dc0eed4181865"
+    },
+    {
+      "path": "ROCmArticle/001-双项目1.0正式发布/examples/run-round2.ps1",
+      "bytes": 4005,
+      "sha256": "0b4144b4773b46036fc3a9b750e44b9bf044b4d4a3f323e34d0c2f1e3c5cfafe"
+    },
+    {
+      "path": "ROCmArticle/001-双项目1.0正式发布/portable-validation/README.md",
+      "bytes": 8316,
+      "sha256": "12cfdfd11b2f269e29e46790dc76a8a1a98ca9ba45bdeb2fa11f4ba1cc2ad18c"
+    },
+    {
+      "path": "ROCmArticle/001-双项目1.0正式发布/portable-validation/import-results.py",
+      "bytes": 10369,
+      "sha256": "517a390d35130202677276816a4400bf64c1b54fa65992d9c845d8c9b3c8a913"
+    },
+    {
+      "path": "ROCmArticle/001-双项目1.0正式发布/research/build-preview.py",
+      "bytes": 5325,
+      "sha256": "98ee9c5f181ec43f7141d11bde67a7e814419ad470918ff79f153958528aefcf"
+    },
+    {
+      "path": "ROCmArticle/001-双项目1.0正式发布/research/issue-2-当前验收对照.md",
+      "bytes": 16488,
+      "sha256": "c59173e0c0a1be8bb5641b4b6c80c0e30ba49ac2c01cb6c00b4d753446c731d5"
+    },
+    {
+      "path": "ROCmArticle/001-双项目1.0正式发布/research/review-article-details.py",
+      "bytes": 2465,
+      "sha256": "d05ed46d63217f3c363193b9df23bdc2d0c0b06aee7c385c2aba09bad5ea0ec5"
+    },
+    {
+      "path": "ROCmArticle/001-双项目1.0正式发布/research/recheck-sealed-measurements.py",
+      "bytes": 7015,
+      "sha256": "6ec3a90b579cd5cd0c68f73d301ee0cedb4d362edbd581abc0a0ad69a2365ca5"
+    },
+    {
+      "path": "ROCmArticle/001-双项目1.0正式发布/research/check-reader-paths.ps1",
+      "bytes": 4272,
+      "sha256": "cb5051281febd23704ce477382de46ada15004f6f4082502f1e785918592c47a"
+    },
+    {
+      "path": "ROCmArticle/001-双项目1.0正式发布/research/check-detail-editorial.py",
+      "bytes": 5148,
+      "sha256": "d85e2fc26ca131d532791555e47b4ec67261893ee3f32aadf3a0656f5a250cc3"
+    },
+    {
+      "path": "ROCmArticle/001-双项目1.0正式发布/research/seal-detail-review.py",
+      "bytes": 3409,
+      "sha256": "ffcba2f20860293f5ba8c6b6e834901dbec668a54042763089084fb24c232824"
+    }
+  ],
+  "files": [
+    {
+      "path": ".gitattributes",
+      "bytes": 80,
+      "sha256": "cebd68d85c15fda00295acffa7e57bf38ef738e7220e34a84837f3476e989bb9"
+    },
+    {
+      "path": "browser-observations.json",
+      "bytes": 847,
+      "sha256": "81c3a8e76c33b39787bb9cb8691036e03c72ddf848f09bbd0c38827b3a7e3f44"
+    },
+    {
+      "path": "control-fail.txt",
+      "bytes": 701,
+      "sha256": "ac8083a78d7b166ce619a501cb46e2b948281f78c43485eae8837d0fdaba5237"
+    },
+    {
+      "path": "control-pass.txt",
+      "bytes": 229,
+      "sha256": "20ef435bfc45748803676d28786e891bcef99fdebffc734b33503830f2424d94"
+    },
+    {
+      "path": "editorial-checks.json",
+      "bytes": 627,
+      "sha256": "a2f21f8ac0953f387fed137783800f924800d51d7fcb57a007642ed35749d312"
+    },
+    {
+      "path": "explicit-manifest-import.json",
+      "bytes": 32152,
+      "sha256": "1e500686f312e511c41ef6a698afba756b172cf95fc255fec0d47e4fb7014c1b"
+    },
+    {
+      "path": "measurement-recheck.json",
+      "bytes": 1254,
+      "sha256": "d1347dfdd4c111fa0821af958e5851002efea941c2144c4030ebf2600894ab37"
+    },
+    {
+      "path": "online-checks.json",
+      "bytes": 10100,
+      "sha256": "29f55cdb46632167757acf368c9bf068b4f9c8cf2d17021c91c92b4730283966"
+    },
+    {
+      "path": "reader-command-checks.json",
+      "bytes": 1377,
+      "sha256": "b367bc9c39d175ede2b2959d3f9592eaa379ef7c345d52349a1b593eff40f9db"
+    },
+    {
+      "path": "README.md",
+      "bytes": 4708,
+      "sha256": "b9ffb7f830e07f46e3a3dbcaf08da9571034ee7685e62aafc134d0224fa3b8df"
+    }
+  ]
+}

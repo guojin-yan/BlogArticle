@@ -1,0 +1,39 @@
+{
+  "status": "PASS",
+  "scope": "Offline recheck of immutable original ZIPs, not new GPU execution.",
+  "devices": [
+    {
+      "architecture": "gfx1100",
+      "rounds": 5,
+      "formalProcesses": 60,
+      "samples": 1800,
+      "originalZipSha256": "52432487660fa13e47120430eea4730ebd913517eb66ffdb2565cc78b3681f94",
+      "manifestFilesVerified": 292,
+      "formalApplicationModuleRecordsVerified": 860
+    },
+    {
+      "architecture": "gfx1201",
+      "rounds": 3,
+      "formalProcesses": 36,
+      "samples": 1080,
+      "originalZipSha256": "8ca17f5560aba992079d0113d29dd4d2fe7ec6e2612d26d8af913bef12a44629",
+      "manifestFilesVerified": 196,
+      "formalApplicationModuleRecordsVerified": 516
+    },
+    {
+      "architecture": "gfx1151",
+      "rounds": 3,
+      "formalProcesses": 36,
+      "samples": 1080,
+      "originalZipSha256": "1d8defb100c109eb23acf37f3a2a640ccc97bcdc6a5452d1ef93ed8ebcdad7bc",
+      "manifestFilesVerified": 196,
+      "formalApplicationModuleRecordsVerified": 516
+    }
+  ],
+  "conditions": 36,
+  "formalProcesses": 132,
+  "timingSamples": 3960,
+  "fullReportRowsChecked": 36,
+  "mainArticleDeviceRowsChecked": 4,
+  "sameModelAndInputHashesAcrossAllThreeGpus": true
+}

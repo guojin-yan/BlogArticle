@@ -6,10 +6,10 @@ if (!$HipRoot) { $HipRoot = Read-Host 'ROCm 10.1 HIP root (bin and lib)' }
 $root = (Resolve-Path -LiteralPath $HipRoot).Path
 $env:HIP_PATH = $root
 $env:ROCM_PATH = $root
-$env:PATH = "$root/bin;$root/lib/llvm/bin;$env:PATH"
-$env:HIP_DEVICE_LIB_PATH = "$root/lib/llvm/amdgcn/bitcode"
-$env:ROCBLAS_TENSILE_LIBPATH = "$root/bin/rocblas/library"
-$env:HIPBLASLT_TENSILE_LIBPATH = "$root/bin/hipblaslt/library/gfx1100"
+$env:PATH = "$(Join-Path $root 'bin');$(Join-Path $root 'lib\llvm\bin');$env:PATH"
+$env:HIP_DEVICE_LIB_PATH = Join-Path $root 'lib\llvm\amdgcn\bitcode'
+$env:ROCBLAS_TENSILE_LIBPATH = Join-Path $root 'bin\rocblas\library'
+$env:HIPBLASLT_TENSILE_LIBPATH = Join-Path $root 'bin\hipblaslt\library\gfx1100'
 if (!$OutputRoot) { $OutputRoot = Join-Path (Split-Path -Parent $PSScriptRoot) '.validation/round2' }
 $OutputRoot = [IO.Path]::GetFullPath($OutputRoot)
 New-Item -ItemType Directory -Force -Path "$OutputRoot/logs", "$OutputRoot/results", "$OutputRoot/inputs" | Out-Null
@@ -33,6 +33,7 @@ $environment = [ordered]@{
     baselineCommit = (& git -C (Split-Path -Parent $PSScriptRoot) rev-parse HEAD)
 }
 $environment | ConvertTo-Json -Depth 6 | Set-Content -Encoding utf8 "$OutputRoot/environment.json"
+$failedRounds = @()
 for ($round = 1; $round -le $Rounds; $round++) {
     $seed = 20261120 + $round
     $before = Get-Process | Sort-Object CPU -Descending | Select-Object -First 12 ProcessName,CPU,WorkingSet64
@@ -42,6 +43,10 @@ for ($round = 1; $round -le $Rounds; $round++) {
     & dotnet $assembly --mode ablation --model $model --output "$OutputRoot/results/benchmark-$round.json" --seed $seed *> "$OutputRoot/logs/benchmark-$round.log"
     $code = $LASTEXITCODE
     @{ round = $round; exitCode = $code; finished = (Get-Date).ToString('o') } | ConvertTo-Json | Set-Content "$OutputRoot/results/exit-$round.json"
-    if ($code -ne 0) { Write-Warning "Round $round failed; evidence retained" }
+    if ($code -ne 0) {
+        $failedRounds += $round
+        Write-Warning "Round $round failed; evidence retained"
+    }
 }
 Write-Host 'All requested rounds finished; inspect every result and failure, not only the fastest.'
+if ($failedRounds.Count -gt 0) { throw "Rounds $($failedRounds -join ', ') failed; all logs and exit records retained in $OutputRoot" }

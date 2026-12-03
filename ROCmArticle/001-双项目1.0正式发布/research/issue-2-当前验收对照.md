@@ -1,6 +1,6 @@
 # Issue #2：当前逐项修改与验收对照
 
-对应正文 **v16，2026-12-02**。第十一轮已核对网站展示及 Issue 原文并回复，Issue 保持开放。本轮用原交付包实际完成本机 W7900 两大模型五轮，与 2026-12-01 回传的 9070 XT / 8060S 各三轮统一对照；新增证据见[第十四轮](validation/round14/README.md)。没有重跑远端 GPU 或新增终端截图。本表以保存的 Issue 原文逐条映射，共 **27 条修改任务 + 9 条最小门槛**；历史说明保留。状态为 **可带明确边界进入审阅**，不是全部硬件、模型或生产验收通过。
+对应正文 **v17，2026-12-03**。本轮复核和修正读者运行路径、脚本失败退出与性能解释，见[第十五轮](validation/round15/README.md)；没有新增 GPU 测量或截图。下述第十四轮实测按原日期引用。第十一轮已核对网站展示及 Issue 原文并回复，Issue 保持开放。第十四轮用原交付包实际完成本机 W7900 两大模型五轮，与 2026-12-01 回传的 9070 XT / 8060S 各三轮统一对照；新增证据见[第十四轮](validation/round14/README.md)。没有重跑远端 GPU 或新增终端截图。本表以保存的 Issue 原文逐条映射，共 **27 条修改任务 + 9 条最小门槛**；历史说明保留。状态为 **可带明确边界进入审阅**，不是全部硬件、模型或生产验收通过。
 
 - “已落实”表示要求的修改或取证动作已有证据。
 - “已落实，保留范围”表示按 Issue 要求明确披露实测边界与未执行条件，不将其写成 PASS。
@@ -61,4 +61,4 @@
 
 第八轮新增实际PowerShell终端verify/trace截图，命令工具启动，按已知PID只读采集完整窗口，未回放旧日志。第七轮完成预检、原生C#应用窗口、独立包缓存首次运行、执行跟踪与真实照片检测。当前大模型五轮为第十四轮本机实跑、远端各三轮为第十三轮回传，旧Nano五轮保留第二轮，264项测试仍是第三轮，四案例与简单OCR分别是第五/六轮；没有把历史PASS改写成本轮PASS。原六张概念图按作者要求保留并标识，最新OCR按作者要求保持简单两行，不代表字段核验或总体精度。
 
-原始数据和失败不覆盖；新旧可变文稿按对应提交核验。27项原文逐项复核及已发布回复见[第十一轮记录](validation/round11/README.md)，三款GPU大模型增量见[第十四轮](validation/round14/README.md)，双设备原始回传见[第十三轮](validation/round13/README.md)，产品解释补充见[第十轮](validation/round10/README.md)，截图来源复核见[第九轮](validation/round9/README.md)。终端证据见[第八轮](validation/round8/README.md)，前轮证据见[第七轮](validation/round7/README.md)，逐项原始要求见[结构化对照](validation/round11/issue-2-requirements.json)，Issue只读快照见[来源](validation/round11/issue-2-source.json)。本轮不新增评论或关闭Issue。
+原始数据和失败不覆盖；新旧可变文稿按对应提交核验。27项原文逐项复核及已发布回复见[第十一轮记录](validation/round11/README.md)，三款GPU大模型增量见[第十四轮](validation/round14/README.md)，双设备原始回传见[第十三轮](validation/round13/README.md)，产品解释补充见[第十轮](validation/round10/README.md)，截图来源复核见[第九轮](validation/round9/README.md)。终端证据见[第八轮](validation/round8/README.md)，前轮证据见[第七轮](validation/round7/README.md)，逐项原始要求见[结构化对照](validation/round11/issue-2-requirements.json)，Issue只读快照见[来源](validation/round11/issue-2-source.json)。第十五轮不新增评论或关闭Issue。
